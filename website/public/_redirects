@@ -1,3 +1,8 @@
+# The visitor's browser language picks the home page; English is the default.
+/  /de/  302!  Language=de
+/  /cs/  302!  Language=cs
+/  /sk/  302!  Language=sk
+/footage  /data/  301
 /mandates  /  301
 /for-banks  /  301
 /for-platforms  /  301
