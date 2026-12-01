@@ -1,8 +1,15 @@
 # Gleipnir
 
-> Gleipnir (getgleipnir.com) films skilled people from their own eyes while they do their real jobs, and sells the footage as training data for robots and physical AI. Slogan: "Robots learn real work from real workers." Based in Vienna, Austria; films in Central Europe, starting with professional electricians in Slovakia.
+> Gleipnir (getgleipnir.com) is a Vienna-based startup building a table-top robot cell that inserts wires into terminal strips, for small-series control cabinet (panel) shops. Status, December 2026: test bench in progress; looking for pilot shops in Austria, Germany, the Czech Republic and Slovakia for the first tests in 2027. Gleipnir also offers first-person video of skilled work as training data for robots.
 
-## What we offer
+## Wiring robot
+- Problem: an average control cabinet has about 500 wires and 54 hours of wiring, 49% of the build time (ISW, University of Stuttgart, study "Schaltschrankbau 4.0", 2017).
+- First scope: push-in terminal blocks, one wire size with ferrules, a terminal strip lying flat on a table.
+- Intended workflow: the shop places a populated DIN rail, prepared wires and a connection list; the robot inserts wire by wire, measures force and does a pull test; the electrician does routing, remaining wires and the final test.
+- Planned model: a cell in the shop, billed per inserted wire. No price published.
+- Pages: English https://getgleipnir.com/ , German https://getgleipnir.com/de/ , Czech https://getgleipnir.com/cs/ , Slovak https://getgleipnir.com/sk/
+
+## Training data (https://getgleipnir.com/data/)
 - First-person (egocentric) video of real, paid work. Not staged; mistakes and rework included.
 - Today: electricians. Tasks: pulling cable, wall chasing, setting boxes, stripping and preparing wires, connecting terminals, mounting sockets and switches, installing lights, wiring panels, testing and fault finding. More people, trades and workplaces are being added.
 - Capture: head-mounted camera, 4K 3840x2880, 4:3, 30 fps, both hands in frame.
@@ -18,9 +25,6 @@
 
 ## How to get a sample
 - Email for a sample: ivan.voloshyn@getgleipnir.com
-
-## Roadmap
-Now: trade footage sold by the hour. Next: more workers and trades, stereo camera with IMU, recording to spec, 100 hours on hand. Then: testing robots on the tasks we film with the businesses that let us in. Goal: a robot for one skilled task.
 
 ## Contact
 Ivan Voloshyn, founder. ivan.voloshyn@getgleipnir.com

@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gleipnir: robot, ktorý zapája vodiče</title>
+<meta name="description" content="Vyvíjame stolovú bunku, ktorá zasúva vodiče do svorkovníc, pre malosériovú výrobu rozvádzačov. Hľadáme pilotné dielne na prvé testy.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#08090B">
+<link rel="canonical" href="https://getgleipnir.com/sk/">
+<link rel="alternate" hreflang="en" href="https://getgleipnir.com/"><link rel="alternate" hreflang="de" href="https://getgleipnir.com/de/"><link rel="alternate" hreflang="cs" href="https://getgleipnir.com/cs/"><link rel="alternate" hreflang="sk" href="https://getgleipnir.com/sk/"><link rel="alternate" hreflang="x-default" href="https://getgleipnir.com/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Gleipnir"><meta property="og:url" content="https://getgleipnir.com/sk/"><meta property="og:title" content="Gleipnir: robot, ktorý zapája vodiče"><meta property="og:description" content="Vyvíjame stolovú bunku, ktorá zasúva vodiče do svorkovníc, pre malosériovú výrobu rozvádzačov. Hľadáme pilotné dielne na prvé testy."><meta property="og:image" content="https://getgleipnir.com/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="LLM summary">
+<link rel="preload" href="/assets/fonts/schibsted-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/data.css">
+<link rel="stylesheet" href="/assets/wire.css">
+<script src="/assets/data.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Gleipnir", "url": "https://getgleipnir.com/", "logo": "https://getgleipnir.com/assets/icons/icon-512.png", "email": "ivan.voloshyn@getgleipnir.com", "description": "We are building a table-top robot cell that inserts wires into terminal strips, for small-series control cabinet shops. Looking for pilot shops for the first tests.", "disambiguatingDescription": "Gleipnir (getgleipnir.com) is a Vienna-based startup."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "sk", "mainEntity": [{"@type": "Question", "name": "Ako sa môžem zapojiť?", "acceptedAnswer": {"@type": "Answer", "text": "Staviame skúšobné pracovisko a hľadáme pilotné dielne. Na začiatku je krátky rozhovor. Prvý test s vašimi dielmi je zadarmo."}}, {"@type": "Question", "name": "Aké svorky a vodiče?", "acceptedAnswer": {"@type": "Answer", "text": "Začíname so svorkami push-in a jedným prierezom s dutinkou. Ďalšie typy pridáme, keď prvý pobeží spoľahlivo."}}, {"@type": "Question", "name": "Potrebujem Eplan alebo 3D dáta?", "acceptedAnswer": {"@type": "Answer", "text": "Na prvý test nie. Stačí zoznam spojov (vodič, svorka). Napíšte nám, ako vaše dáta vyzerajú dnes, aj keď je to PDF."}}, {"@type": "Question", "name": "Nahradí to mojich elektrikárov?", "acceptedAnswer": {"@type": "Answer", "text": "Nie. Robot má prevziať opakované zasúvanie. Uloženie, kontrola a všetko neobvyklé zostáva na odborníkoch."}}, {"@type": "Question", "name": "Čím sa to líši od dostupných zapájacích strojov?", "acceptedAnswer": {"@type": "Answer", "text": "Dostupné zariadenia sú stavané pre väčšie objemy. My mierime na malé série: stolová bunka, jednoduchý zoznam spojov, platba za vodič."}}, {"@type": "Question", "name": "Kto stojí za Gleipnirom?", "acceptedAnswer": {"@type": "Answer", "text": "Ivan Voloshyn, zakladateľ, Viedeň. Gleipnir začal nakrúcaním elektrikárov pri práci na trénovanie robotov. Tieto zábery ponúkame ďalej."}}, {"@type": "Question", "name": "Kde sídlite?", "acceptedAnswer": {"@type": "Answer", "text": "Viedeň, Rakúsko. Prvé dielne: Rakúsko, Nemecko, Česko, Slovensko."}}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Prejsť na obsah</a>
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="brand" href="/sk/" aria-label="Gleipnir"><svg viewBox="0 0 34 30" aria-hidden="true"><g fill="none" stroke="#FF6B1A" stroke-linecap="round"><path d="M3 23 C 9 5, 16 30, 21 13 S 31 8, 31 8" stroke-width="3"/><path d="M3 27 C 9 11, 16 34, 21 18 S 31 13, 31 13" stroke-opacity=".5" stroke-width="1.8"/></g></svg>GLEIPNIR</a>
+    <nav class="nav" aria-label="Main"><a href="#problem">Problém</a><a href="#how">Postup</a><a href="#scope">Rozsah</a><a href="#road">Plán</a><a href="#faq">FAQ</a></nav>
+    <div class="top-r">
+      <nav class="langs" aria-label="Language"><a href="/de/" lang="de" hreflang="de">DE</a><a href="/en/" lang="en" hreflang="en">EN</a><a href="/cs/" lang="cs" hreflang="cs">CZ</a><a href="/sk/" lang="sk" hreflang="sk" aria-current="page">SK</a></nav>
+      <a class="btn btn-hv btn-sm" href="mailto:ivan.voloshyn@getgleipnir.com?subject=Rozhovor%20o%20zap%C3%A1jan%C3%AD">Rozhovor</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="hero" aria-label="Intro">
+  <div class="hero-media">
+    <video muted loop playsinline preload="none" poster="/assets/media/cover.jpg" aria-hidden="true" data-src="/assets/media/demo.mp4"></video>
+  </div>
+  <div class="hero-grid" aria-hidden="true"></div>
+  <div class="vf" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div class="hud" aria-hidden="true">
+    <span class="rec">REC <span id="tc">00:00:00:00</span></span>
+    <span class="hud-r">RUČNÉ ZAPÁJANIE · DNES<br>VLASTNÉ <b>ZÁBERY</b> · SLOVENSKO</span>
+  </div>
+  <div class="wrap hero-body">
+    <p class="kicker">Robot na zapájanie vodičov pre malosériovú výrobu rozvádzačov</p>
+    <h1>Robot, ktorý<br><span class="hv">zapája vodiče</span></h1>
+    <div class="hero-row">
+      <p>Pri výrobe rozvádzača pripadá približne polovica času na zapájanie. Vyvíjame stolovú bunku, ktorá zasúva vodiče do svorkovníc. Pre dielne, kde je každý rozvádzač iný.</p>
+      <div class="cta">
+        <a class="btn btn-hv" href="mailto:ivan.voloshyn@getgleipnir.com?subject=Rozhovor%20o%20zap%C3%A1jan%C3%AD">Dohodnúť rozhovor <span class="arrow">→</span></a>
+        <a class="btn btn-ghost" href="#how">Ako to má fungovať</a>
+      </div>
+    </div>
+    <p class="status">Stav v decembri 2026: staviame skúšobné pracovisko. Hľadáme pilotné dielne na prvé testy v roku 2027.</p>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track"><span>radové svorky</span><span>push-in</span><span>dutinky</span><span>svorkovnice</span><span>malé série</span><span>kusová výroba</span><span>zoznam spojov</span><span>schéma v PDF</span><span>DIN lišta</span><span>skúška ťahom</span><span>vodič po vodiči</span><span>radové svorky</span><span>push-in</span><span>dutinky</span><span>svorkovnice</span><span>malé série</span><span>kusová výroba</span><span>zoznam spojov</span><span>schéma v PDF</span><span>DIN lišta</span><span>skúška ťahom</span><span>vodič po vodiči</span></div></div>
+
+<section id="problem">
+  <div class="wrap">
+    <p class="kicker rv">Prečo zapájanie</p>
+    <h2 class="h2 rv">Polovica rozvádzača je <em>ručné zapájanie.</em></h2>
+    <div class="stats rv"><div><b>500</b><span>vodičov v priemernom rozvádzači</span></div><div><b>54<small>h</small></b><span>zapájania na jeden rozvádzač</span></div><div><b>49<small>%</small></b><span>celkového času výroby</span></div><div><b>~6,5<small>min</small></b><span>na vodič, vypočítané z oboch údajov</span></div></div>
+    <p class="source rv">Zdroj: ISW, Univerzita Stuttgart, štúdia „Schaltschrankbau 4.0“, 2017. Čas na vodič: vlastný výpočet.</p>
+    <ol class="facts3"><li class="rv"><span class="n">01</span><h3>Každý rozvádzač je iný</h3><p>Malé série a kusová výroba. Klasická automatizácia potrebuje opakovanie, preto práca zostáva ručná.</p></li><li class="rv"><span class="n">02</span><h3>Dostupné stroje sú stavané pre veľkých výrobcov</h3><p>Stroje na prípravu vodičov aj zapájacie roboty existujú. Veľkosťou aj cenou sú určené pre veľké objemy.</p></li><li class="rv"><span class="n">03</span><h3>Dáta často prichádzajú ako PDF</h3><p>Mnohé riešenia vyžadujú kompletné 3D dáta. My začíname s jednoduchým zoznamom spojov.</p></li></ol>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <p class="kicker rv">Ako to má fungovať</p>
+    <h2 class="h2 rv">Svorkovnica na stole, <em>vodič po vodiči.</em></h2>
+    <p class="lede rv">Takto má pracovať prvá bunka.</p>
+    <figure class="console rv">
+      <div class="console-bar">
+        <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>bunka_01 / svorkovnica / push-in</span>
+        <span class="pills"><span class="pill">schéma</span></span>
+      </div>
+      <div class="cellbox"><svg class="cell" viewBox="0 0 960 400" role="img" aria-label="Schéma: chápadlo robota postupne zasúva vodiče do svorkovnice"><line class="c-table" x1="40" y1="352" x2="920" y2="352"/><rect class="c-beam" x="70" y="34" width="820" height="14" rx="4"/><rect class="c-post" x="70" y="34" width="12" height="318"/><rect class="c-post" x="878" y="34" width="12" height="318"/><rect class="c-rail" x="121" y="300" width="718" height="14" rx="2"/><g class="c-term"><rect x="138" y="238" width="46" height="64" rx="5"/><rect class="c-hole" x="153" y="238" width="16" height="9" rx="2"/><circle class="c-led c-led-0" cx="161" cy="282" r="4.5"/></g><g class="c-term"><rect x="196" y="238" width="46" height="64" rx="5"/><rect class="c-hole" x="211" y="238" width="16" height="9" rx="2"/><circle class="c-led c-led-1" cx="219" cy="282" r="4.5"/></g><g class="c-term"><rect x="254" y="238" width="46" height="64" rx="5"/><rect class="c-hole" x="269" y="238" width="16" height="9" rx="2"/><circle class="c-led c-led-2" cx="277" cy="282" r="4.5"/></g><g class="c-term"><rect x="312" y="238" width="46" height="64" rx="5"/><rect class="c-hole" x="327" y="238" width="16" height="9" rx="2"/><circle class="c-led c-led-3" cx="335" cy="282" r="4.5"/></g><g class="c-term"><rect x="370" y="238" width="46" height="64" rx="5"/><rect class="c-hole" x="385" y="238" width="16" height="9" rx="2"/><circle class="c-led c-led-4" cx="393" cy="282" r="4.5"/></g><g class="c-term"><rect x="428" y="238" width="46" height="64" rx="5"/><rect class="c-hole" x="443" y="238" width="16" height="9" rx="2"/><circle class="c-led c-led-5" cx="451" cy="282" r="4.5"/></g><g class="c-term"><rect x="486" y="238" width="46" height="64" rx="5"/><rect class="c-hole" x="501" y="238" width="16" height="9" rx="2"/><circle class="c-led c-led-6" cx="509" cy="282" r="4.5"/></g><g class="c-term"><rect x="544" y="238" width="46" height="64" rx="5"/><rect class="c-hole" x="559" y="238" width="16" height="9" rx="2"/><circle class="c-led c-led-7" cx="567" cy="282" r="4.5"/></g><g class="c-term"><rect x="602" y="238" width="46" height="64" rx="5"/><rect class="c-hole" x="617" y="238" width="16" height="9" rx="2"/><circle class="c-led c-led-8" cx="625" cy="282" r="4.5"/></g><g class="c-term"><rect x="660" y="238" width="46" height="64" rx="5"/><rect class="c-hole" x="675" y="238" width="16" height="9" rx="2"/><circle class="c-led c-led-9" cx="683" cy="282" r="4.5"/></g><g class="c-term"><rect x="718" y="238" width="46" height="64" rx="5"/><rect class="c-hole" x="733" y="238" width="16" height="9" rx="2"/><circle class="c-led c-led-10" cx="741" cy="282" r="4.5"/></g><g class="c-term"><rect x="776" y="238" width="46" height="64" rx="5"/><rect class="c-hole" x="791" y="238" width="16" height="9" rx="2"/><circle class="c-led c-led-11" cx="799" cy="282" r="4.5"/></g><g class="c-wire c-wire-0"><path d="M161 244 V150 q0 -46 34 -62" stroke="#FF6B1A"/><rect class="c-ferrule" x="157" y="226" width="7" height="20" rx="1.5"/></g><g class="c-wire c-wire-1"><path d="M219 244 V150 q0 -46 -34 -62" stroke="#B9B6AF"/><rect class="c-ferrule" x="215" y="226" width="7" height="20" rx="1.5"/></g><g class="c-wire c-wire-2"><path d="M277 244 V150 q0 -46 34 -62" stroke="#FF6B1A"/><rect class="c-ferrule" x="273" y="226" width="7" height="20" rx="1.5"/></g><g class="c-wire c-wire-3"><path d="M335 244 V150 q0 -46 -34 -62" stroke="#7CE0A3"/><rect class="c-ferrule" x="331" y="226" width="7" height="20" rx="1.5"/></g><g class="c-wire c-wire-4"><path d="M393 244 V150 q0 -46 34 -62" stroke="#B9B6AF"/><rect class="c-ferrule" x="389" y="226" width="7" height="20" rx="1.5"/></g><g class="c-wire c-wire-5"><path d="M451 244 V150 q0 -46 -34 -62" stroke="#FF6B1A"/><rect class="c-ferrule" x="447" y="226" width="7" height="20" rx="1.5"/></g><g class="c-wire c-wire-6"><path d="M509 244 V150 q0 -46 34 -62" stroke="#B9B6AF"/><rect class="c-ferrule" x="505" y="226" width="7" height="20" rx="1.5"/></g><g class="c-wire c-wire-7"><path d="M567 244 V150 q0 -46 -34 -62" stroke="#7CE0A3"/><rect class="c-ferrule" x="563" y="226" width="7" height="20" rx="1.5"/></g><g class="c-wire c-wire-8"><path d="M625 244 V150 q0 -46 34 -62" stroke="#FF6B1A"/><rect class="c-ferrule" x="621" y="226" width="7" height="20" rx="1.5"/></g><g class="c-wire c-wire-9"><path d="M683 244 V150 q0 -46 -34 -62" stroke="#B9B6AF"/><rect class="c-ferrule" x="679" y="226" width="7" height="20" rx="1.5"/></g><g class="c-wire c-wire-10"><path d="M741 244 V150 q0 -46 34 -62" stroke="#FF6B1A"/><rect class="c-ferrule" x="737" y="226" width="7" height="20" rx="1.5"/></g><g class="c-wire c-wire-11"><path d="M799 244 V150 q0 -46 -34 -62" stroke="#B9B6AF"/><rect class="c-ferrule" x="795" y="226" width="7" height="20" rx="1.5"/></g><g class="c-grip"><rect class="c-car" x="-26" y="26" width="52" height="30" rx="6"/><rect class="c-arm" x="-5" y="56" width="10" height="74"/><path class="c-jaw" d="M-16 130 h32 v10 h-8 v22 h-5 v-22 h-6 v22 h-5 v-22 h-8z"/><circle class="c-cam" cx="17" cy="41" r="4"/></g></svg></div>
+    </figure>
+    <ol class="steps"><li class="rv"><span class="n">01 / VLOŽIŤ</span><h3>Položíte lištu</h3><p>Osadená DIN lišta na stôl, pripravené vodiče do zásobníka a zoznam: ktorý vodič do ktorej svorky.</p></li><li class="rv"><span class="n">02 / ZASUNÚŤ</span><h3>Robot zasúva</h3><p>Uchopí vodič, kamerou nájde svorku a zasunie ho. Silu meria pri každom zasunutí.</p></li><li class="rv"><span class="n">03 / SKONTROLOVAŤ</span><h3>Každý vodič sa kontroluje</h3><p>Krátka skúška ťahom po každom zasunutí. Čo nedrží, ide do osobitného zásobníka.</p></li><li class="rv"><span class="n">04 / DOKONČIŤ</span><h3>Váš elektrikár dokončí</h3><p>Uloženie do žľabov, zvyšné vodiče a záverečná skúška zostávajú na vašich ľuďoch.</p></li></ol>
+  </div>
+</section>
+
+<section id="scope">
+  <div class="wrap">
+    <p class="kicker rv">Čím začíname</p>
+    <h2 class="h2 rv">Najprv jedna vec, <em>zato spoľahlivo.</em></h2>
+    <div class="plans"><div class="plan rv"><span class="t">Rozsah</span><b>Svorkovnice</b><p>Svorky push-in, jeden prierez, lišta naplocho na stole.</p></div><div class="plan feat rv"><span class="t">Čo od vás potrebujeme</span><b>20 minút</b><p>Rozhovor o tom, ako u vás zapájanie prebieha: objemy, dáta, čo ste už skúšali. Neskôr vzorovú lištu a vodiče.</p></div><div class="plan rv"><span class="t">Čo vás to stojí</span><b>Nič</b><p>Prvý test je zadarmo. Chceme zistiť, či to funguje s vašimi dielmi.</p></div></div>
+  </div>
+</section>
+
+<section id="footage">
+  <div class="wrap">
+    <p class="kicker rv">Odkiaľ prichádzame</p>
+    <h2 class="h2 rv">Prácu sme sa učili od tých, <em>ktorí ju robia.</em></h2>
+    <p class="lede rv">Skôr než sme začali stavať robota, nakrúcali sme elektrikárov pri práci, z ich vlastného pohľadu. Toto sú naše vlastné zábery: ručná príprava a pripájanie vodičov.</p>
+    <div class="clips clips-wide rv"><figure class="clip" data-src="/assets/media/clip_1.mp4"><video muted loop playsinline preload="none"></video><span class="corner">01</span><span class="ph">…</span><figcaption class="cap"><b>01</b> odizolovanie koncov vodičov</figcaption></figure><figure class="clip" data-src="/assets/media/clip_3.mp4"><video muted loop playsinline preload="none"></video><span class="corner">02</span><span class="ph">…</span><figcaption class="cap"><b>02</b> príprava vodičov</figcaption></figure><figure class="clip" data-src="/assets/media/clip_5.mp4"><video muted loop playsinline preload="none"></video><span class="corner">03</span><span class="ph">…</span><figcaption class="cap"><b>03</b> pripojenie vodičov do svoriek</figcaption></figure></div>
+    <a class="more rv" href="/data/">Pre robotické tímy: tieto zábery ponúkame ako trénovacie dáta <span class="arrow">→</span></a>
+  </div>
+</section>
+
+<section id="road">
+  <div class="wrap">
+    <p class="kicker rv">Plán</p>
+    <h2 class="h2 rv">Od skúšobného pracoviska k bunke <em>vo vašej dielni.</em></h2>
+    <div class="ladder"><div class="rung now rv"><span class="when">Teraz</span><div><h3>Skúšobné pracovisko</h3><p>Jeden typ svorky, jeden prierez. Meriame zasúvaciu silu, čas na vodič a úspešnosť.</p></div><span class="st">staviame</span></div><div class="rung rv"><span class="when">Ďalej</span><div><h3>Prvý test s dielňou</h3><p>Vaše svorkovnice a vaše vodiče na našom pracovisku. Cieľ: deväť z desiatich vodičov zasunutých bez zásahu človeka.</p></div><span class="st">hľadáme partnerov</span></div><div class="rung rv"><span class="when">Potom</span><div><h3>Bunka v dielni</h3><p>Stolová bunka, účtovaná za zasunutý vodič namiesto nákupu stroja.</p></div><span class="st">plánované</span></div><div class="rung rv"><span class="when">Cieľ</span><div><h3>Celý vodič</h3><p>Oba konce, uloženie do žľabu, príprava vodičov.</p></div><span class="st">vízia</span></div></div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap faq">
+    <div><p class="kicker rv">FAQ</p><h2 class="h2 rv">Časté otázky.</h2></div>
+    <div class="faq-list"><details class="rv"><summary>Ako sa môžem zapojiť?</summary><p>Staviame skúšobné pracovisko a hľadáme pilotné dielne. Na začiatku je krátky rozhovor. Prvý test s vašimi dielmi je zadarmo.</p></details><details class="rv"><summary>Aké svorky a vodiče?</summary><p>Začíname so svorkami push-in a jedným prierezom s dutinkou. Ďalšie typy pridáme, keď prvý pobeží spoľahlivo.</p></details><details class="rv"><summary>Potrebujem Eplan alebo 3D dáta?</summary><p>Na prvý test nie. Stačí zoznam spojov (vodič, svorka). Napíšte nám, ako vaše dáta vyzerajú dnes, aj keď je to PDF.</p></details><details class="rv"><summary>Nahradí to mojich elektrikárov?</summary><p>Nie. Robot má prevziať opakované zasúvanie. Uloženie, kontrola a všetko neobvyklé zostáva na odborníkoch.</p></details><details class="rv"><summary>Čím sa to líši od dostupných zapájacích strojov?</summary><p>Dostupné zariadenia sú stavané pre väčšie objemy. My mierime na malé série: stolová bunka, jednoduchý zoznam spojov, platba za vodič.</p></details><details class="rv"><summary>Kto stojí za Gleipnirom?</summary><p>Ivan Voloshyn, zakladateľ, Viedeň. Gleipnir začal nakrúcaním elektrikárov pri práci na trénovanie robotov. Tieto zábery ponúkame ďalej.</p></details><details class="rv"><summary>Kde sídlite?</summary><p>Viedeň, Rakúsko. Prvé dielne: Rakúsko, Nemecko, Česko, Slovensko.</p></details></div>
+  </div>
+</section>
+
+<section class="final" id="contact">
+  <div class="wrap">
+    <h2 class="rv">Koľko vodičov<br>zapojíte <span>za týždeň?</span></h2>
+    <p class="rv">Napíšte nám dva riadky. Odpovieme do jedného dňa.</p>
+    <div class="cta rv">
+      <a class="btn btn-hv" href="mailto:ivan.voloshyn@getgleipnir.com?subject=Rozhovor%20o%20zap%C3%A1jan%C3%AD">Napíšte nám <span class="arrow">→</span></a>
+      <a class="btn btn-ghost" href="mailto:ivan.voloshyn@getgleipnir.com">ivan.voloshyn@getgleipnir.com</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>© 2026 Gleipnir · Vienna</span>
+    <nav aria-label="Footer"><a href="/data/">Trénovacie dáta</a><a href="/imprint">Tiráž</a><a href="/privacy">Súkromie</a></nav>
+  </div>
+</footer>
+</body>
+</html>

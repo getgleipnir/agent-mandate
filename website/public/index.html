@@ -3,30 +3,34 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gleipnir: robots learn real work from real workers</title>
-<meta name="description" content="We film skilled workers from their own eyes while they do their real jobs. Robot companies use the footage to teach robots how the work is actually done.">
+<title>Gleipnir: the robot that inserts the wires</title>
+<meta name="description" content="We are building a table-top robot cell that inserts wires into terminal strips, for small-series control cabinet shops. Looking for pilot shops for the first tests.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#08090B">
 <link rel="canonical" href="https://getgleipnir.com/">
-<meta property="og:type" content="website"><meta property="og:site_name" content="Gleipnir"><meta property="og:url" content="https://getgleipnir.com/"><meta property="og:title" content="Gleipnir: robots learn real work from real workers"><meta property="og:description" content="First-person video of skilled people doing their real jobs. Consented, blurred, cut into tasks."><meta property="og:image" content="https://getgleipnir.com/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<link rel="alternate" hreflang="en" href="https://getgleipnir.com/"><link rel="alternate" hreflang="de" href="https://getgleipnir.com/de/"><link rel="alternate" hreflang="cs" href="https://getgleipnir.com/cs/"><link rel="alternate" hreflang="sk" href="https://getgleipnir.com/sk/"><link rel="alternate" hreflang="x-default" href="https://getgleipnir.com/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Gleipnir"><meta property="og:url" content="https://getgleipnir.com/"><meta property="og:title" content="Gleipnir: the robot that inserts the wires"><meta property="og:description" content="We are building a table-top robot cell that inserts wires into terminal strips, for small-series control cabinet shops. Looking for pilot shops for the first tests."><meta property="og:image" content="https://getgleipnir.com/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest">
 <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM summary">
 <link rel="preload" href="/assets/fonts/schibsted-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/data.css">
+<link rel="stylesheet" href="/assets/wire.css">
 <script src="/assets/data.js"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Gleipnir","url":"https://getgleipnir.com/","logo":"https://getgleipnir.com/assets/icons/icon-512.png","email":"ivan.voloshyn@getgleipnir.com","slogan":"Robots learn real work from real workers","description":"First-person video of skilled people doing their real jobs, for robot learning.","disambiguatingDescription":"Gleipnir (getgleipnir.com) is a Vienna-based startup."}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is first-person (egocentric) video for robots?", "acceptedAnswer": {"@type": "Answer", "text": "Video recorded from a camera on the worker’s head, so it shows exactly what the worker sees and does with their hands. Robot and AI teams use it to teach models how real tasks are done."}}, {"@type": "Question", "name": "What do you record today?", "acceptedAnswer": {"@type": "Answer", "text": "Professional electricians doing paid work in Slovakia: pulling cable, chasing walls, setting boxes, preparing and connecting wires, mounting sockets and switches, wiring panels, testing and rework. More people, trades and workplaces are being added."}}, {"@type": "Question", "name": "What does the data look like?", "acceptedAnswer": {"@type": "Answer", "text": "4K video (3840×2880, 4:3, 30 fps) from a head-mounted camera, both hands in frame. Full sessions plus clips cut per task, each with a JSON card (task, duration, hands, rework). MP4 (HEVC) by default."}}, {"@type": "Question", "name": "How do you handle privacy and consent?", "acceptedAnswer": {"@type": "Answer", "text": "Every worker signs a written release for every session and is paid for every recorded hour. Faces and readable text are blurred and audio is removed before delivery."}}, {"@type": "Question", "name": "How much does it cost?", "acceptedAnswer": {"@type": "Answer", "text": "Samples are free. Non-exclusive footage starts at $25 per hour of footage that passes our checks, cheaper above 100 hours. Exclusive sets and recording to your task list are priced on request."}}, {"@type": "Question", "name": "Can you record custom tasks?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Send the task list, volume and format. We can film to your spec, add other trades and workplaces, and move to stereo cameras with motion sensors."}}, {"@type": "Question", "name": "How do I get a sample?", "acceptedAnswer": {"@type": "Answer", "text": "Write to us for a free sample. We reply within a day."}}, {"@type": "Question", "name": "Where are you based?", "acceptedAnswer": {"@type": "Answer", "text": "Vienna, Austria. We film in Central Europe, starting in Slovakia."}}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "First-person video of a professional electrician at work (sample)", "description": "Head-mounted 4K first-person video of a professional electrician doing paid work in Slovakia, cut into tasks (strip wire ends, prepare wires, connect wires to terminals, mount and tighten, rework) with a JSON card per clip. Faces and readable text blurred, written consent per session. For robot learning and video pretraining.", "url": "https://getgleipnir.com/#data", "keywords": ["egocentric video", "first-person video", "robot learning", "imitation learning", "electrician", "skilled trades", "hand manipulation", "physical AI", "training data", "Europe"], "creator": {"@type": "Organization", "name": "Gleipnir", "url": "https://getgleipnir.com/"}, "license": "https://getgleipnir.com/#pricing", "isAccessibleForFree": false, "spatialCoverage": "Slovakia", "encodingFormat": ["video/mp4", "application/json"], "measurementTechnique": "Head-mounted action camera, 4K 3840x2880, 30 fps", "distribution": [{"@type": "DataDownload", "encodingFormat": "video/mp4", "contentUrl": "https://getgleipnir.com/assets/media/clip_5.mp4"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Gleipnir", "url": "https://getgleipnir.com/", "logo": "https://getgleipnir.com/assets/icons/icon-512.png", "email": "ivan.voloshyn@getgleipnir.com", "description": "We are building a table-top robot cell that inserts wires into terminal strips, for small-series control cabinet shops. Looking for pilot shops for the first tests.", "disambiguatingDescription": "Gleipnir (getgleipnir.com) is a Vienna-based startup."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "How can I take part?", "acceptedAnswer": {"@type": "Answer", "text": "We are building the test bench and looking for pilot shops. It starts with a short conversation. The first test with your parts is free."}}, {"@type": "Question", "name": "Which terminals and wires?", "acceptedAnswer": {"@type": "Answer", "text": "We start with push-in terminal blocks and one wire size with ferrules. More types follow once the first one runs reliably."}}, {"@type": "Question", "name": "Do I need Eplan or 3D data?", "acceptedAnswer": {"@type": "Answer", "text": "Not for the first test. A connection list (wire, terminal) is enough. Tell us what your data looks like today, even if it is a PDF."}}, {"@type": "Question", "name": "Does it replace my electricians?", "acceptedAnswer": {"@type": "Answer", "text": "No. The robot is meant to take over repetitive insertion. Routing, checking and everything unusual stays with skilled people."}}, {"@type": "Question", "name": "How is it different from existing wiring machines?", "acceptedAnswer": {"@type": "Answer", "text": "Existing systems are built for higher volumes. We aim at small series: a table-top cell, a simple connection list, billing per wire."}}, {"@type": "Question", "name": "Who is behind Gleipnir?", "acceptedAnswer": {"@type": "Answer", "text": "Ivan Voloshyn, founder, Vienna. Gleipnir started by filming electricians at work for robot training. We still offer that footage."}}, {"@type": "Question", "name": "Where are you based?", "acceptedAnswer": {"@type": "Answer", "text": "Vienna, Austria. First shops: Austria, Germany, Czech Republic, Slovakia."}}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="top" id="top">
   <div class="wrap">
-    <a class="brand" href="/" aria-label="Gleipnir home"><svg viewBox="0 0 34 30" aria-hidden="true"><g fill="none" stroke="#FF6B1A" stroke-linecap="round"><path d="M3 23 C 9 5, 16 30, 21 13 S 31 8, 31 8" stroke-width="3"/><path d="M3 27 C 9 11, 16 34, 21 18 S 31 13, 31 13" stroke-opacity=".5" stroke-width="1.8"/></g></svg>GLEIPNIR</a>
-    <nav class="nav" aria-label="Main"><a href="#data">Footage</a><a href="#mission">Why</a><a href="#how">How it works</a><a href="#faq">FAQ</a><a href="#road">Roadmap</a><a href="#pricing">Pricing</a></nav>
-    <a class="btn btn-hv btn-sm" href="mailto:ivan.voloshyn@getgleipnir.com?subject=Sample%20request">Get a sample</a>
+    <a class="brand" href="/en/" aria-label="Gleipnir"><svg viewBox="0 0 34 30" aria-hidden="true"><g fill="none" stroke="#FF6B1A" stroke-linecap="round"><path d="M3 23 C 9 5, 16 30, 21 13 S 31 8, 31 8" stroke-width="3"/><path d="M3 27 C 9 11, 16 34, 21 18 S 31 13, 31 13" stroke-opacity=".5" stroke-width="1.8"/></g></svg>GLEIPNIR</a>
+    <nav class="nav" aria-label="Main"><a href="#problem">Problem</a><a href="#how">How it works</a><a href="#scope">Scope</a><a href="#road">Roadmap</a><a href="#faq">FAQ</a></nav>
+    <div class="top-r">
+      <nav class="langs" aria-label="Language"><a href="/de/" lang="de" hreflang="de">DE</a><a href="/en/" lang="en" hreflang="en" aria-current="page">EN</a><a href="/cs/" lang="cs" hreflang="cs">CZ</a><a href="/sk/" lang="sk" hreflang="sk">SK</a></nav>
+      <a class="btn btn-hv btn-sm" href="mailto:ivan.voloshyn@getgleipnir.com?subject=Wiring%20conversation">Talk to us</a>
+    </div>
   </div>
 </header>
 
@@ -40,159 +44,90 @@
   <div class="vf" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
   <div class="hud" aria-hidden="true">
     <span class="rec">REC <span id="tc">00:00:00:00</span></span>
-    <span class="hud-r">4K · 3840×2880 · 30 FPS<br>HANDS <b>2/2</b> · FACES <b>BLURRED</b><br>REAL JOB · NOT STAGED</span>
+    <span class="hud-r">WIRING BY HAND · TODAY<br>FOOTAGE <b>OUR OWN</b> · SLOVAKIA</span>
   </div>
   <div class="wrap hero-body">
-    <p class="kicker">First-person training data for robots</p>
-    <h1>Robots learn real work<br>from <span class="hv">real workers</span></h1>
+    <p class="kicker">Wiring robot for small-series panel shops</p>
+    <h1>The robot that<br>inserts <span class="hv">the wires</span></h1>
     <div class="hero-row">
-      <p>We film skilled people from their own eyes while they do their real jobs. Robot companies use the footage to teach robots how the work is actually done. We started with electricians.</p>
+      <p>In a control cabinet, about half of the build time goes into wiring. We are building a table-top robot cell that inserts wires into terminal strips, for shops where every cabinet is different.</p>
       <div class="cta">
-        <a class="btn btn-hv" href="mailto:ivan.voloshyn@getgleipnir.com?subject=Sample%20request">Get a sample <span class="arrow">→</span></a>
-        <a class="btn btn-ghost" href="#data">Watch the footage</a>
+        <a class="btn btn-hv" href="mailto:ivan.voloshyn@getgleipnir.com?subject=Wiring%20conversation">Talk to us <span class="arrow">→</span></a>
+        <a class="btn btn-ghost" href="#how">How it should work</a>
       </div>
     </div>
-  </div>
-  <p class="task-now" aria-hidden="true">TASK <span id="task">03 · connect wires to terminals</span></p>
-</section>
-
-<div class="marquee" aria-hidden="true"><div class="marquee-track">
-  <span>pulling cable through ceilings</span><span>wall chasing</span><span>setting boxes</span><span>stripping wires</span><span>connecting terminals</span><span>mounting sockets</span><span>installing lights</span><span>wiring panels</span><span>testing circuits</span><span>fault finding</span><span>rework</span>
-  <span>pulling cable through ceilings</span><span>wall chasing</span><span>setting boxes</span><span>stripping wires</span><span>connecting terminals</span><span>mounting sockets</span><span>installing lights</span><span>wiring panels</span><span>testing circuits</span><span>fault finding</span><span>rework</span>
-</div></div>
-
-<section id="data">
-  <div class="wrap">
-    <p class="kicker rv">The footage</p>
-    <h2 class="h2 rv">See exactly what the worker sees, <em>task by task.</em></h2>
-    <p class="lede rv">One working session from our first sample: an electrician wiring a new home in Slovakia. Each clip is one task with a clear start and end. Hover to play.</p>
-
-    <div class="console rv" role="group" aria-label="Sample set viewer">
-      <div class="console-bar">
-        <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
-        <span>sample_set / electrician_sk / session_15d33fc59952</span>
-        <span class="pills"><span class="pill on">blur ✓</span><span class="pill on">consent ✓</span><span class="pill">4K HEVC</span><span class="pill">QC passed</span></span>
-      </div>
-      <div class="console-body">
-        <div class="viewer">
-          <div class="clips">
-            <figure class="clip" data-src="/assets/media/clip_1.mp4"><video muted loop playsinline preload="none"></video><span class="corner">s01</span><span class="ph">strip</span><figcaption class="cap"><b>01</b> strip wire ends at wall box · 21.6s</figcaption></figure>
-            <figure class="clip" data-src="/assets/media/clip_3.mp4"><video muted loop playsinline preload="none"></video><span class="corner">s02</span><span class="ph">prepare</span><figcaption class="cap"><b>02</b> prepare wires · 54.5s</figcaption></figure>
-            <figure class="clip" data-src="/assets/media/clip_5.mp4"><video muted loop playsinline preload="none"></video><span class="corner">s03</span><span class="ph">connect</span><figcaption class="cap"><b>03</b> connect wires to terminals · 99.3s</figcaption></figure>
-            <figure class="clip" data-src="/assets/media/clip_7.mp4"><video muted loop playsinline preload="none"></video><span class="corner">s04</span><span class="ph">mount</span><figcaption class="cap"><b>04</b> mount and tighten screws · 35.6s</figcaption></figure>
-            <figure class="clip" data-src="/assets/media/clip_9.mp4"><video muted loop playsinline preload="none"></video><span class="corner">s05</span><span class="ph">rework</span><figcaption class="cap"><b>05</b> rework terminals, remount · 90.5s</figcaption></figure>
-            <figure class="clip" data-src="/assets/media/clip_6.mp4"><video muted loop playsinline preload="none"></video><span class="corner">s03</span><span class="ph">detail</span><figcaption class="cap"><b>03</b> terminals, later in the task</figcaption></figure>
-          </div>
-          <div class="timeline">
-            <div class="tl-head"><span>session timeline · 5 tasks · 5 min 01 s</span><span>rework marked</span></div>
-            <div class="tl" aria-label="Task timeline">
-              <span class="g1" title="strip wire ends, 21.6 s">strip</span>
-              <span class="g2" title="prepare wires, 54.5 s">prepare</span>
-              <span class="g3" title="connect to terminals, 99.3 s">connect to terminals</span>
-              <span class="g4" title="mount and tighten, 35.6 s">mount</span>
-              <span class="g5 rw" title="rework and remount, 90.5 s">rework · remount</span>
-            </div>
-          </div>
-        </div>
-<pre class="card-json" aria-label="Clip card"><code><span class="c">// clip card, one per task</span>
-{
-  <span class="k">"clip_id"</span>: <span class="s">"15d33fc59952_s03"</span>,
-  <span class="k">"task"</span>: <span class="s">"connect wires to terminals"</span>,
-  <span class="k">"trade"</span>: <span class="s">"electrician"</span>,
-  <span class="k">"site"</span>: <span class="s">"residential fit-out"</span>,
-  <span class="k">"country"</span>: <span class="s">"SK"</span>,
-  <span class="k">"duration_s"</span>: 99.3,
-  <span class="k">"resolution"</span>: <span class="s">"3840x2880"</span>,
-  <span class="k">"fps"</span>: 30,
-  <span class="k">"camera"</span>: <span class="s">"head-mounted, wide"</span>,
-  <span class="k">"hands"</span>: <span class="s">"both, gloved"</span>,
-  <span class="k">"rework"</span>: false,
-  <span class="k">"faces_blurred"</span>: true,
-  <span class="k">"text_blurred"</span>: true,
-  <span class="k">"consent"</span>: <span class="s">"written, per session"</span>,
-  <span class="k">"licence"</span>: <span class="s">"commercial, non-exclusive"</span>
-}</code></pre>
-      </div>
-    </div>
-
-    <div class="stats rv">
-      <div><b>4K</b><span>3840×2880, 4:3, 30 fps, wide view of both hands</span></div>
-      <div><b>100%<small>checked</small></b><span>every clip reviewed for blur, focus and hands in frame</span></div>
-      <div><b>9</b><span>tasks in our first trade, from cable pulling to testing</span></div>
-      <div><b>12<small>h/wk</small></b><span>usable footage today, growing with every new site</span></div>
-    </div>
+    <p class="status">Status, December 2026: test bench in progress. We are looking for pilot shops for the first tests in 2027.</p>
   </div>
 </section>
 
-<section id="mission">
+<div class="marquee" aria-hidden="true"><div class="marquee-track"><span>terminal blocks</span><span>push-in</span><span>ferrules</span><span>terminal strips</span><span>small series</span><span>batch size 1</span><span>connection list</span><span>circuit diagram as PDF</span><span>DIN rail</span><span>pull test</span><span>wire by wire</span><span>terminal blocks</span><span>push-in</span><span>ferrules</span><span>terminal strips</span><span>small series</span><span>batch size 1</span><span>connection list</span><span>circuit diagram as PDF</span><span>DIN rail</span><span>pull test</span><span>wire by wire</span></div></div>
+
+<section id="problem">
   <div class="wrap">
-    <p class="kicker rv">Why we exist</p>
-    <h2 class="h2 rv">A robot can’t learn a job it has <em>never seen.</em></h2>
-    <ol class="why">
-      <li class="rv"><span class="q">Why</span><p>Robots are coming to real jobs. But almost nobody films skilled people at work, <span>so robots learn from staged demos and household chores.</span></p></li>
-      <li class="rv"><span class="q">How</span><p>A small camera on the worker’s head during a normal paid job. A signed agreement and pay for every hour. <span>Faces blurred, video cut into single tasks.</span></p></li>
-      <li class="rv"><span class="q">What</span><p>Clear first-person video of real work, with a label for every task, <span>ready for robot training.</span></p></li>
-    </ol>
-    <div class="manifest">
-      <article class="rv"><p class="label">Vision</p><p class="big">Robots that can do real jobs, <span>learned from the people who do them best.</span></p></article>
-      <article class="rv"><p class="label">Mission</p><p class="big">Film how skilled people really work and turn it into data robots can learn from, <span>fairly for the people on camera.</span></p></article>
-    </div>
+    <p class="kicker rv">Why wiring</p>
+    <h2 class="h2 rv">Half of the cabinet is <em>wiring by hand.</em></h2>
+    <div class="stats rv"><div><b>500</b><span>wires in an average control cabinet</span></div><div><b>54<small>h</small></b><span>of wiring per cabinet</span></div><div><b>49<small>%</small></b><span>of the total build time</span></div><div><b>~6.5<small>min</small></b><span>per wire, calculated from the two figures</span></div></div>
+    <p class="source rv">Source: ISW, University of Stuttgart, study “Schaltschrankbau 4.0”, 2017. Time per wire is our own calculation.</p>
+    <ol class="facts3"><li class="rv"><span class="n">01</span><h3>Every cabinet is different</h3><p>Small series and one-offs. Classic automation needs repetition, so the work stays manual.</p></li><li class="rv"><span class="n">02</span><h3>Existing machines are built for large shops</h3><p>Wire processing machines and wiring robots exist. They are sized and priced for high volumes.</p></li><li class="rv"><span class="n">03</span><h3>Data often arrives as a PDF</h3><p>Many solutions expect complete 3D data. We start with a simple connection list.</p></li></ol>
   </div>
 </section>
 
 <section id="how">
   <div class="wrap">
-    <p class="kicker rv">How it works</p>
-    <h2 class="h2 rv">From a normal working day to training data.</h2>
-    <ol class="steps">
-      <li class="rv"><span class="n">01 / RECORD</span><h3>On the job</h3><p>A head-mounted camera on a professional during paid work. Both hands in frame, a signed release per session.</p></li>
-      <li class="rv"><span class="n">02 / CLEAN</span><h3>Privacy and QC</h3><p>Faces and readable text blurred, audio removed, blurry or empty footage dropped. Processed locally; raw video never leaves our machines.</p></li>
-      <li class="rv"><span class="n">03 / CUT</span><h3>Tasks and cards</h3><p>Full sessions cut into tasks with start and end times, plus a JSON card per clip: task, hands, rework.</p></li>
-      <li class="rv"><span class="n">04 / DELIVER</span><h3>In your format</h3><p>MP4 (HEVC) and JSON by default. Non-exclusive licence, or exclusive sets and recording to your task list.</p></li>
-    </ol>
+    <p class="kicker rv">How it should work</p>
+    <h2 class="h2 rv">A terminal strip on the table, <em>wire by wire.</em></h2>
+    <p class="lede rv">This is how the first cell is meant to work.</p>
+    <figure class="console rv">
+      <div class="console-bar">
+        <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>cell_01 / terminal_strip / push-in</span>
+        <span class="pills"><span class="pill">schematic</span></span>
+      </div>
+      <div class="cellbox"><svg class="cell" viewBox="0 0 960 400" role="img" aria-label="Schematic of a robot gripper inserting wires into a terminal strip one by one"><line class="c-table" x1="40" y1="352" x2="920" y2="352"/><rect class="c-beam" x="70" y="34" width="820" height="14" rx="4"/><rect class="c-post" x="70" y="34" width="12" height="318"/><rect class="c-post" x="878" y="34" width="12" height="318"/><rect class="c-rail" x="121" y="300" width="718" height="14" rx="2"/><g class="c-term"><rect x="138" y="238" width="46" height="64" rx="5"/><rect class="c-hole" x="153" y="238" width="16" height="9" rx="2"/><circle class="c-led c-led-0" cx="161" cy="282" r="4.5"/></g><g class="c-term"><rect x="196" y="238" width="46" height="64" rx="5"/><rect class="c-hole" x="211" y="238" width="16" height="9" rx="2"/><circle class="c-led c-led-1" cx="219" cy="282" r="4.5"/></g><g class="c-term"><rect x="254" y="238" width="46" height="64" rx="5"/><rect class="c-hole" x="269" y="238" width="16" height="9" rx="2"/><circle class="c-led c-led-2" cx="277" cy="282" r="4.5"/></g><g class="c-term"><rect x="312" y="238" width="46" height="64" rx="5"/><rect class="c-hole" x="327" y="238" width="16" height="9" rx="2"/><circle class="c-led c-led-3" cx="335" cy="282" r="4.5"/></g><g class="c-term"><rect x="370" y="238" width="46" height="64" rx="5"/><rect class="c-hole" x="385" y="238" width="16" height="9" rx="2"/><circle class="c-led c-led-4" cx="393" cy="282" r="4.5"/></g><g class="c-term"><rect x="428" y="238" width="46" height="64" rx="5"/><rect class="c-hole" x="443" y="238" width="16" height="9" rx="2"/><circle class="c-led c-led-5" cx="451" cy="282" r="4.5"/></g><g class="c-term"><rect x="486" y="238" width="46" height="64" rx="5"/><rect class="c-hole" x="501" y="238" width="16" height="9" rx="2"/><circle class="c-led c-led-6" cx="509" cy="282" r="4.5"/></g><g class="c-term"><rect x="544" y="238" width="46" height="64" rx="5"/><rect class="c-hole" x="559" y="238" width="16" height="9" rx="2"/><circle class="c-led c-led-7" cx="567" cy="282" r="4.5"/></g><g class="c-term"><rect x="602" y="238" width="46" height="64" rx="5"/><rect class="c-hole" x="617" y="238" width="16" height="9" rx="2"/><circle class="c-led c-led-8" cx="625" cy="282" r="4.5"/></g><g class="c-term"><rect x="660" y="238" width="46" height="64" rx="5"/><rect class="c-hole" x="675" y="238" width="16" height="9" rx="2"/><circle class="c-led c-led-9" cx="683" cy="282" r="4.5"/></g><g class="c-term"><rect x="718" y="238" width="46" height="64" rx="5"/><rect class="c-hole" x="733" y="238" width="16" height="9" rx="2"/><circle class="c-led c-led-10" cx="741" cy="282" r="4.5"/></g><g class="c-term"><rect x="776" y="238" width="46" height="64" rx="5"/><rect class="c-hole" x="791" y="238" width="16" height="9" rx="2"/><circle class="c-led c-led-11" cx="799" cy="282" r="4.5"/></g><g class="c-wire c-wire-0"><path d="M161 244 V150 q0 -46 34 -62" stroke="#FF6B1A"/><rect class="c-ferrule" x="157" y="226" width="7" height="20" rx="1.5"/></g><g class="c-wire c-wire-1"><path d="M219 244 V150 q0 -46 -34 -62" stroke="#B9B6AF"/><rect class="c-ferrule" x="215" y="226" width="7" height="20" rx="1.5"/></g><g class="c-wire c-wire-2"><path d="M277 244 V150 q0 -46 34 -62" stroke="#FF6B1A"/><rect class="c-ferrule" x="273" y="226" width="7" height="20" rx="1.5"/></g><g class="c-wire c-wire-3"><path d="M335 244 V150 q0 -46 -34 -62" stroke="#7CE0A3"/><rect class="c-ferrule" x="331" y="226" width="7" height="20" rx="1.5"/></g><g class="c-wire c-wire-4"><path d="M393 244 V150 q0 -46 34 -62" stroke="#B9B6AF"/><rect class="c-ferrule" x="389" y="226" width="7" height="20" rx="1.5"/></g><g class="c-wire c-wire-5"><path d="M451 244 V150 q0 -46 -34 -62" stroke="#FF6B1A"/><rect class="c-ferrule" x="447" y="226" width="7" height="20" rx="1.5"/></g><g class="c-wire c-wire-6"><path d="M509 244 V150 q0 -46 34 -62" stroke="#B9B6AF"/><rect class="c-ferrule" x="505" y="226" width="7" height="20" rx="1.5"/></g><g class="c-wire c-wire-7"><path d="M567 244 V150 q0 -46 -34 -62" stroke="#7CE0A3"/><rect class="c-ferrule" x="563" y="226" width="7" height="20" rx="1.5"/></g><g class="c-wire c-wire-8"><path d="M625 244 V150 q0 -46 34 -62" stroke="#FF6B1A"/><rect class="c-ferrule" x="621" y="226" width="7" height="20" rx="1.5"/></g><g class="c-wire c-wire-9"><path d="M683 244 V150 q0 -46 -34 -62" stroke="#B9B6AF"/><rect class="c-ferrule" x="679" y="226" width="7" height="20" rx="1.5"/></g><g class="c-wire c-wire-10"><path d="M741 244 V150 q0 -46 34 -62" stroke="#FF6B1A"/><rect class="c-ferrule" x="737" y="226" width="7" height="20" rx="1.5"/></g><g class="c-wire c-wire-11"><path d="M799 244 V150 q0 -46 -34 -62" stroke="#B9B6AF"/><rect class="c-ferrule" x="795" y="226" width="7" height="20" rx="1.5"/></g><g class="c-grip"><rect class="c-car" x="-26" y="26" width="52" height="30" rx="6"/><rect class="c-arm" x="-5" y="56" width="10" height="74"/><path class="c-jaw" d="M-16 130 h32 v10 h-8 v22 h-5 v-22 h-6 v22 h-5 v-22 h-8z"/><circle class="c-cam" cx="17" cy="41" r="4"/></g></svg></div>
+    </figure>
+    <ol class="steps"><li class="rv"><span class="n">01 / LOAD</span><h3>You place the strip</h3><p>A populated DIN rail on the table, prepared wires in the tray, and a list: which wire goes into which terminal.</p></li><li class="rv"><span class="n">02 / INSERT</span><h3>The robot inserts</h3><p>It picks a wire, finds the terminal with a camera and pushes the wire in. Force is measured on every insertion.</p></li><li class="rv"><span class="n">03 / CHECK</span><h3>Every wire is checked</h3><p>A short pull test after each insertion. Anything that does not hold goes to a separate tray.</p></li><li class="rv"><span class="n">04 / FINISH</span><h3>Your electrician finishes</h3><p>Routing in the duct, the remaining wires and the final test stay with your people.</p></li></ol>
   </div>
 </section>
 
-<section id="faq">
-  <div class="wrap faq">
-    <div><p class="kicker rv">FAQ</p><h2 class="h2 rv">Questions buyers ask.</h2></div>
-    <div class="faq-list"><details class="rv"><summary>What is first-person (egocentric) video for robots?</summary><p>Video recorded from a camera on the worker’s head, so it shows exactly what the worker sees and does with their hands. Robot and AI teams use it to teach models how real tasks are done.</p></details><details class="rv"><summary>What do you record today?</summary><p>Professional electricians doing paid work in Slovakia: pulling cable, chasing walls, setting boxes, preparing and connecting wires, mounting sockets and switches, wiring panels, testing and rework. More people, trades and workplaces are being added.</p></details><details class="rv"><summary>What does the data look like?</summary><p>4K video (3840×2880, 4:3, 30 fps) from a head-mounted camera, both hands in frame. Full sessions plus clips cut per task, each with a JSON card (task, duration, hands, rework). MP4 (HEVC) by default.</p></details><details class="rv"><summary>How do you handle privacy and consent?</summary><p>Every worker signs a written release for every session and is paid for every recorded hour. Faces and readable text are blurred and audio is removed before delivery.</p></details><details class="rv"><summary>How much does it cost?</summary><p>Samples are free. Non-exclusive footage starts at $25 per hour of footage that passes our checks, cheaper above 100 hours. Exclusive sets and recording to your task list are priced on request.</p></details><details class="rv"><summary>Can you record custom tasks?</summary><p>Yes. Send the task list, volume and format. We can film to your spec, add other trades and workplaces, and move to stereo cameras with motion sensors.</p></details><details class="rv"><summary>How do I get a sample?</summary><p>Write to us for a free sample. We reply within a day.</p></details><details class="rv"><summary>Where are you based?</summary><p>Vienna, Austria. We film in Central Europe, starting in Slovakia.</p></details></div>
+<section id="scope">
+  <div class="wrap">
+    <p class="kicker rv">Where we start</p>
+    <h2 class="h2 rv">One thing first, <em>done reliably.</em></h2>
+    <div class="plans"><div class="plan rv"><span class="t">Scope</span><b>Terminal strips</b><p>Push-in terminal blocks, one wire size, strip lying flat on the table.</p></div><div class="plan feat rv"><span class="t">What we need from you</span><b>20 minutes</b><p>A conversation about how wiring works in your shop: volumes, data, what you have already tried. Later, a sample strip and wires.</p></div><div class="plan rv"><span class="t">What it costs you</span><b>Nothing</b><p>The first test is free. We want to learn whether it works with your parts.</p></div></div>
+  </div>
+</section>
+
+<section id="footage">
+  <div class="wrap">
+    <p class="kicker rv">Where we come from</p>
+    <h2 class="h2 rv">We learned the work from the people <em>who do it.</em></h2>
+    <p class="lede rv">Before building a robot, we filmed electricians at work, from their own eyes. This is our own footage: preparing and connecting wires by hand.</p>
+    <div class="clips clips-wide rv"><figure class="clip" data-src="/assets/media/clip_1.mp4"><video muted loop playsinline preload="none"></video><span class="corner">01</span><span class="ph">…</span><figcaption class="cap"><b>01</b> strip wire ends</figcaption></figure><figure class="clip" data-src="/assets/media/clip_3.mp4"><video muted loop playsinline preload="none"></video><span class="corner">02</span><span class="ph">…</span><figcaption class="cap"><b>02</b> prepare wires</figcaption></figure><figure class="clip" data-src="/assets/media/clip_5.mp4"><video muted loop playsinline preload="none"></video><span class="corner">03</span><span class="ph">…</span><figcaption class="cap"><b>03</b> connect wires to terminals</figcaption></figure></div>
+    <a class="more rv" href="/data/">For robot teams: this footage is available as training data <span class="arrow">→</span></a>
   </div>
 </section>
 
 <section id="road">
   <div class="wrap">
     <p class="kicker rv">Roadmap</p>
-    <h2 class="h2 rv">Data is the first step, not the last.</h2>
-    <p class="lede rv">Every hour we film shows which tasks repeat and where a robot would help most. That is how we get from data to robots.</p>
-    <div class="ladder">
-      <div class="rung now rv"><span class="when">Now</span><div><h3>Trade footage, sold by the hour</h3><p>Electricians at work in Slovakia. Samples available on request.</p></div><span class="st">live</span></div>
-      <div class="rung rv"><span class="when">Next</span><div><h3>Stereo, IMU and recording to spec</h3><p>More people, trades and workplaces. Stereo camera with motion sensors, filming to a lab’s task list. 100 hours on hand.</p></div><span class="st">building</span></div>
-      <div class="rung rv"><span class="when">Then</span><div><h3>Robots on our sites</h3><p>Test robots on the tasks we film, with the businesses that already let us in.</p></div><span class="st">planned</span></div>
-      <div class="rung rv"><span class="when">Goal</span><div><h3>A robot for one trade task</h3><p>Pick the operation the data says is first to go, and build for it with the people who do it today.</p></div><span class="st">vision</span></div>
-    </div>
+    <h2 class="h2 rv">From a test bench to a cell <em>in your shop.</em></h2>
+    <div class="ladder"><div class="rung now rv"><span class="when">Now</span><div><h3>Test bench</h3><p>One terminal type, one wire size. We measure insertion force, time per wire and success rate.</p></div><span class="st">in progress</span></div><div class="rung rv"><span class="when">Next</span><div><h3>First test with a shop</h3><p>Your terminal strips and your wires on our bench. Target: nine out of ten wires inserted without a human.</p></div><span class="st">looking for partners</span></div><div class="rung rv"><span class="when">Then</span><div><h3>A cell in the shop</h3><p>A table-top cell, billed per inserted wire instead of a machine purchase.</p></div><span class="st">planned</span></div><div class="rung rv"><span class="when">Goal</span><div><h3>The whole wire</h3><p>Both ends, routing in the duct, wire preparation.</p></div><span class="st">vision</span></div></div>
   </div>
 </section>
 
-<section id="pricing">
-  <div class="wrap">
-    <p class="kicker rv">Pricing</p>
-    <h2 class="h2 rv">You pay only for footage that passes our checks.</h2>
-    <div class="plans">
-      <div class="plan rv"><span class="t">Sample</span><b>Free</b><p>A few minutes of task clips and cards, to check quality and fit.</p></div>
-      <div class="plan feat rv"><span class="t">Non-exclusive</span><b>from $25/h</b><p>Use it to train your own models. Existing footage plus new hours every week. Cheaper above 100 hours.</p></div>
-      <div class="plan rv"><span class="t">Custom</span><b>On request</b><p>Footage only for you, filmed to your task list, other trades, stereo cameras and extra sensors.</p></div>
-    </div>
+<section id="faq">
+  <div class="wrap faq">
+    <div><p class="kicker rv">FAQ</p><h2 class="h2 rv">Common questions.</h2></div>
+    <div class="faq-list"><details class="rv"><summary>How can I take part?</summary><p>We are building the test bench and looking for pilot shops. It starts with a short conversation. The first test with your parts is free.</p></details><details class="rv"><summary>Which terminals and wires?</summary><p>We start with push-in terminal blocks and one wire size with ferrules. More types follow once the first one runs reliably.</p></details><details class="rv"><summary>Do I need Eplan or 3D data?</summary><p>Not for the first test. A connection list (wire, terminal) is enough. Tell us what your data looks like today, even if it is a PDF.</p></details><details class="rv"><summary>Does it replace my electricians?</summary><p>No. The robot is meant to take over repetitive insertion. Routing, checking and everything unusual stays with skilled people.</p></details><details class="rv"><summary>How is it different from existing wiring machines?</summary><p>Existing systems are built for higher volumes. We aim at small series: a table-top cell, a simple connection list, billing per wire.</p></details><details class="rv"><summary>Who is behind Gleipnir?</summary><p>Ivan Voloshyn, founder, Vienna. Gleipnir started by filming electricians at work for robot training. We still offer that footage.</p></details><details class="rv"><summary>Where are you based?</summary><p>Vienna, Austria. First shops: Austria, Germany, Czech Republic, Slovakia.</p></details></div>
   </div>
 </section>
-
 
 <section class="final" id="contact">
   <div class="wrap">
-    <h2 class="rv">Need hands<br>that <span>know the job?</span></h2>
-    <p class="rv">Tell us the tasks, the volume and the format. We send a sample within a day.</p>
+    <h2 class="rv">How many wires<br>do you insert <span>per week?</span></h2>
+    <p class="rv">Write us two lines. We reply within a day.</p>
     <div class="cta rv">
-      <a class="btn btn-hv" href="mailto:ivan.voloshyn@getgleipnir.com?subject=Sample%20request">Get a sample <span class="arrow">→</span></a>
+      <a class="btn btn-hv" href="mailto:ivan.voloshyn@getgleipnir.com?subject=Wiring%20conversation">Write to us <span class="arrow">→</span></a>
       <a class="btn btn-ghost" href="mailto:ivan.voloshyn@getgleipnir.com">ivan.voloshyn@getgleipnir.com</a>
     </div>
   </div>
@@ -202,7 +137,7 @@
 <footer class="foot">
   <div class="wrap">
     <span>© 2026 Gleipnir · Vienna</span>
-    <nav aria-label="Footer"><a href="/imprint">Imprint</a><a href="/privacy">Privacy</a></nav>
+    <nav aria-label="Footer"><a href="/data/">Training data</a><a href="/imprint">Imprint</a><a href="/privacy">Privacy</a></nav>
   </div>
 </footer>
 </body>
