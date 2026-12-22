@@ -23,7 +23,7 @@ T["en"] = dict(
     skip="Skip to content",
     nav=["Problem", "How it works", "Scope", "Roadmap", "FAQ"],
     btn="Talk to us", subject="Wiring conversation",
-    hud="WIRING BY HAND · TODAY<br>FOOTAGE <b>OUR OWN</b> · SLOVAKIA",
+    hud="ONE WIRE, BOTH ENDS<br>ARM SHOWN: <b>FRANKA</b>",
     kicker="Wiring robot for small-series panel shops",
     h1="The robot that<br>inserts <span class=\"hv\">the wires</span>",
     lead="In a control cabinet, about half of the build time goes into wiring. We are building a table-top robot cell that inserts wires into terminal strips, for shops where every cabinet is different.",
@@ -37,8 +37,10 @@ T["en"] = dict(
            ("Existing machines are built for large shops", "Wire processing machines and wiring robots exist. They are sized and priced for high volumes."),
            ("Data often arrives as a PDF", "Many solutions expect complete 3D data. We start with a simple connection list.")],
     h_k="How it should work", h_h="A terminal strip on the table, <em>wire by wire.</em>",
-    h_l="This is how the first cell is meant to work.",
-    bar="cell_01 / terminal_strip / push-in", pill="schematic", svg_label="Schematic of a robot gripper inserting wires into a terminal strip one by one",
+    h_l="This is how the cell is meant to work, shown in a simulation: one wire, both ends, laid into the duct.",
+    bar="cell_01 / one wire / both ends", pill="simulation", sim_label="Simulation: a robot arm connects one wire at both ends and lays it into the cable duct",
+    sim_note="Simulation, not a recording of a real robot. The arm shown is a Franka. The movement of the wire is calculated and has not been checked against a real wire yet. The video shows the goal. The first cell starts with push-in terminals.",
+    sim_caps=["push-in terminal", "screw terminal on a contactor", "laying the wire into the duct"],
     steps=[("01 / LOAD", "You place the strip", "A populated DIN rail on the table, prepared wires in the tray, and a list: which wire goes into which terminal."),
            ("02 / INSERT", "The robot inserts", "It picks a wire, finds the terminal with a camera and pushes the wire in. Force is measured on every insertion."),
            ("03 / CHECK", "Every wire is checked", "A short pull test after each insertion. Anything that does not hold goes to a separate tray."),
@@ -74,7 +76,7 @@ T["de"] = dict(
     skip="Zum Inhalt",
     nav=["Problem", "Ablauf", "Umfang", "Fahrplan", "FAQ"],
     btn="Gespräch", subject="Gespräch Verdrahtung",
-    hud="HANDVERDRAHTUNG · HEUTE<br>EIGENES <b>MATERIAL</b> · SLOWAKEI",
+    hud="EIN DRAHT, BEIDE ENDEN<br>GEZEIGTER ARM: <b>FRANKA</b>",
     kicker="Verdrahtungsroboter für den Kleinserien-Schaltschrankbau",
     h1="Der Roboter, der<br><span class=\"hv\">Drähte steckt</span>",
     lead="Im Schaltschrankbau entfällt rund die Hälfte der Fertigungszeit auf das Verdrahten. Wir entwickeln eine Tischzelle, die Drähte in Klemmleisten steckt. Für Betriebe, in denen jeder Schrank anders ist.",
@@ -88,8 +90,10 @@ T["de"] = dict(
            ("Vorhandene Maschinen sind für große Betriebe gebaut", "Drahtkonfektionierung und Verdrahtungsroboter gibt es. Ausgelegt und bepreist sind sie für hohe Stückzahlen."),
            ("Daten kommen oft als PDF", "Viele Lösungen setzen vollständige 3D-Daten voraus. Wir beginnen mit einer einfachen Verbindungsliste.")],
     h_k="So soll es funktionieren", h_h="Eine Klemmleiste auf dem Tisch, <em>Draht für Draht.</em>",
-    h_l="So soll die erste Zelle arbeiten.",
-    bar="zelle_01 / klemmleiste / push-in", pill="Schema", svg_label="Schema: Ein Robotergreifer steckt Drähte nacheinander in eine Klemmleiste",
+    h_l="So soll die Zelle arbeiten, hier als Simulation: ein Draht, beide Enden, verlegt im Kanal.",
+    bar="zelle_01 / ein Draht / beide Enden", pill="Simulation", sim_label="Simulation: Ein Roboterarm schließt einen Draht an beiden Enden an und legt ihn in den Verdrahtungskanal",
+    sim_note="Simulation, keine Aufnahme eines echten Roboters. Gezeigt ist ein Arm von Franka. Die Bewegung des Drahts ist berechnet und noch nicht mit einem echten Draht abgeglichen. Das Video zeigt das Ziel. Die erste Zelle beginnt mit Push-in-Klemmen.",
+    sim_caps=["Push-in-Klemme", "Schraubklemme am Schütz", "Draht in den Kanal legen"],
     steps=[("01 / EINLEGEN", "Sie legen die Leiste ein", "Bestückte Tragschiene auf den Tisch, vorbereitete Drähte in die Ablage, dazu eine Liste: welcher Draht in welche Klemme."),
            ("02 / STECKEN", "Der Roboter steckt", "Er greift einen Draht, findet die Klemme per Kamera und steckt ihn. Die Kraft wird bei jedem Stecken gemessen."),
            ("03 / PRÜFEN", "Jeder Draht wird geprüft", "Kurze Auszugsprüfung nach jedem Stecken. Was nicht hält, kommt in eine eigene Ablage."),
@@ -125,7 +129,7 @@ T["cs"] = dict(
     skip="Přejít na obsah",
     nav=["Problém", "Postup", "Rozsah", "Plán", "FAQ"],
     btn="Rozhovor", subject="Rozhovor o zapojování",
-    hud="RUČNÍ ZAPOJOVÁNÍ · DNES<br>VLASTNÍ <b>ZÁBĚRY</b> · SLOVENSKO",
+    hud="JEDEN VODIČ, OBA KONCE<br>ZOBRAZENÉ RAMENO: <b>FRANKA</b>",
     kicker="Robot na zapojování vodičů pro malosériovou výrobu rozváděčů",
     h1="Robot, který<br><span class=\"hv\">zapojuje vodiče</span>",
     lead="Při výrobě rozváděče připadá zhruba polovina času na zapojování. Vyvíjíme stolní buňku, která zasouvá vodiče do svorkovnic. Pro dílny, kde je každý rozváděč jiný.",
@@ -139,8 +143,10 @@ T["cs"] = dict(
            ("Dostupné stroje jsou stavěné pro velké výrobce", "Stroje na přípravu vodičů i zapojovací roboty existují. Velikostí i cenou jsou určené pro velké objemy."),
            ("Data často přicházejí jako PDF", "Mnoho řešení vyžaduje kompletní 3D data. My začínáme s jednoduchým seznamem spojů.")],
     h_k="Jak to má fungovat", h_h="Svorkovnice na stole, <em>vodič po vodiči.</em>",
-    h_l="Takto má pracovat první buňka.",
-    bar="bunka_01 / svorkovnice / push-in", pill="schéma", svg_label="Schéma: chapadlo robota postupně zasouvá vodiče do svorkovnice",
+    h_l="Takto má buňka pracovat, zde jako simulace: jeden vodič, oba konce, uložený do žlabu.",
+    bar="bunka_01 / jeden vodič / oba konce", pill="simulace", sim_label="Simulace: rameno robota připojí jeden vodič na obou koncích a uloží ho do žlabu",
+    sim_note="Simulace, ne záznam skutečného robota. Zobrazené rameno je Franka. Pohyb vodiče je vypočítaný a zatím není ověřený se skutečným vodičem. Video ukazuje cíl. První buňka začíná se svorkami push-in.",
+    sim_caps=["svorka push-in", "šroubová svorka na stykači", "uložení vodiče do žlabu"],
     steps=[("01 / VLOŽIT", "Položíte lištu", "Osazená DIN lišta na stůl, připravené vodiče do zásobníku a seznam: který vodič do které svorky."),
            ("02 / ZASUNOUT", "Robot zasouvá", "Uchopí vodič, kamerou najde svorku a zasune ho. Sílu měří při každém zasunutí."),
            ("03 / ZKONTROLOVAT", "Každý vodič se kontroluje", "Krátká zkouška tahem po každém zasunutí. Co nedrží, jde do zvláštního zásobníku."),
@@ -176,7 +182,7 @@ T["sk"] = dict(
     skip="Prejsť na obsah",
     nav=["Problém", "Postup", "Rozsah", "Plán", "FAQ"],
     btn="Rozhovor", subject="Rozhovor o zapájaní",
-    hud="RUČNÉ ZAPÁJANIE · DNES<br>VLASTNÉ <b>ZÁBERY</b> · SLOVENSKO",
+    hud="JEDEN VODIČ, OBA KONCE<br>ZOBRAZENÉ RAMENO: <b>FRANKA</b>",
     kicker="Robot na zapájanie vodičov pre malosériovú výrobu rozvádzačov",
     h1="Robot, ktorý<br><span class=\"hv\">zapája vodiče</span>",
     lead="Pri výrobe rozvádzača pripadá približne polovica času na zapájanie. Vyvíjame stolovú bunku, ktorá zasúva vodiče do svorkovníc. Pre dielne, kde je každý rozvádzač iný.",
@@ -190,8 +196,10 @@ T["sk"] = dict(
            ("Dostupné stroje sú stavané pre veľkých výrobcov", "Stroje na prípravu vodičov aj zapájacie roboty existujú. Veľkosťou aj cenou sú určené pre veľké objemy."),
            ("Dáta často prichádzajú ako PDF", "Mnohé riešenia vyžadujú kompletné 3D dáta. My začíname s jednoduchým zoznamom spojov.")],
     h_k="Ako to má fungovať", h_h="Svorkovnica na stole, <em>vodič po vodiči.</em>",
-    h_l="Takto má pracovať prvá bunka.",
-    bar="bunka_01 / svorkovnica / push-in", pill="schéma", svg_label="Schéma: chápadlo robota postupne zasúva vodiče do svorkovnice",
+    h_l="Takto má bunka pracovať, tu ako simulácia: jeden vodič, oba konce, uložený do žľabu.",
+    bar="bunka_01 / jeden vodič / oba konce", pill="simulácia", sim_label="Simulácia: rameno robota pripojí jeden vodič na oboch koncoch a uloží ho do žľabu",
+    sim_note="Simulácia, nie záznam skutočného robota. Zobrazené rameno je Franka. Pohyb vodiča je vypočítaný a zatiaľ nie je overený so skutočným vodičom. Video ukazuje cieľ. Prvá bunka začína so svorkami push-in.",
+    sim_caps=["svorka push-in", "skrutková svorka na stýkači", "uloženie vodiča do žľabu"],
     steps=[("01 / VLOŽIŤ", "Položíte lištu", "Osadená DIN lišta na stôl, pripravené vodiče do zásobníka a zoznam: ktorý vodič do ktorej svorky."),
            ("02 / ZASUNÚŤ", "Robot zasúva", "Uchopí vodič, kamerou nájde svorku a zasunie ho. Silu meria pri každom zasunutí."),
            ("03 / SKONTROLOVAŤ", "Každý vodič sa kontroluje", "Krátka skúška ťahom po každom zasunutí. Čo nedrží, ide do osobitného zásobníka."),
@@ -220,63 +228,6 @@ T["sk"] = dict(
     c_h="Koľko vodičov<br>zapojíte <span>za týždeň?</span>", c_p="Napíšte nám dva riadky. Odpovieme do jedného dňa.", c_btn="Napíšte nám",
     foot=["Trénovacie dáta", "Tiráž", "Súkromie"],
 )
-
-# ---------- schematic ----------
-N = 12
-PITCH, X0, TW = 58, 161, 46          # terminal centres start at X0
-STEP = 1.15                           # seconds per wire
-PAUSE = 2.6
-CYCLE = N * STEP + PAUSE
-DROP = 78
-COLORS = ["#FF6B1A", "#B9B6AF", "#FF6B1A", "#7CE0A3", "#B9B6AF", "#FF6B1A", "#B9B6AF", "#7CE0A3", "#FF6B1A", "#B9B6AF", "#FF6B1A", "#B9B6AF"]
-
-
-def cx(i):
-    return X0 + i * PITCH
-
-
-def svg():
-    o = ['<svg class="cell" viewBox="0 0 960 400" role="img" aria-label="%s">']
-    o.append('<line class="c-table" x1="40" y1="352" x2="920" y2="352"/>')
-    o.append('<rect class="c-beam" x="70" y="34" width="820" height="14" rx="4"/>')
-    o.append('<rect class="c-post" x="70" y="34" width="12" height="318"/><rect class="c-post" x="878" y="34" width="12" height="318"/>')
-    o.append('<rect class="c-rail" x="%d" y="300" width="%d" height="14" rx="2"/>' % (cx(0) - 40, (N - 1) * PITCH + 80))
-    for i in range(N):
-        x = cx(i)
-        o.append('<g class="c-term"><rect x="%d" y="238" width="%d" height="64" rx="5"/><rect class="c-hole" x="%d" y="238" width="16" height="9" rx="2"/><circle class="c-led c-led-%d" cx="%d" cy="282" r="4.5"/></g>' % (x - TW // 2, TW, x - 8, i, x))
-    for i in range(N):
-        x = cx(i)
-        bend = 34 if i % 2 == 0 else -34
-        o.append('<g class="c-wire c-wire-%d"><path d="M%d 244 V150 q0 -46 %d -62" stroke="%s"/><rect class="c-ferrule" x="%d" y="226" width="7" height="20" rx="1.5"/></g>' % (i, x, bend, COLORS[i], x - 3.5))
-    o.append('<g class="c-grip"><rect class="c-car" x="-26" y="26" width="52" height="30" rx="6"/><rect class="c-arm" x="-5" y="56" width="10" height="74"/><path class="c-jaw" d="M-16 130 h32 v10 h-8 v22 h-5 v-22 h-6 v22 h-5 v-22 h-8z"/><circle class="c-cam" cx="17" cy="41" r="4"/></g>')
-    o.append("</svg>")
-    return "".join(o)
-
-
-def keyframes():
-    def pct(t):
-        return "%.2f%%" % (100 * t / CYCLE)
-    css = []
-    # gripper
-    k = ["0%%{transform:translate(%dpx,0)}" % cx(0)]
-    for i in range(N):
-        t0 = i * STEP
-        k.append("%s{transform:translate(%dpx,0)}" % (pct(t0 + STEP * .30), cx(i)))
-        k.append("%s{transform:translate(%dpx,%dpx)}" % (pct(t0 + STEP * .62), cx(i), DROP))
-        k.append("%s{transform:translate(%dpx,0)}" % (pct(t0 + STEP * .95), cx(i)))
-    k.append("%s{transform:translate(%dpx,0)}" % (pct(N * STEP + PAUSE * .5), cx(N - 1)))
-    k.append("100%%{transform:translate(%dpx,0)}" % cx(0))
-    css.append("@keyframes grip{%s}" % "".join(k))
-    for i in range(N):
-        t0 = i * STEP
-        a, b, c = pct(t0 + STEP * .29), pct(t0 + STEP * .30), pct(t0 + STEP * .62)
-        css.append("@keyframes wire%d{0%%,%s{opacity:0;transform:translateY(-%dpx)}%s{opacity:1;transform:translateY(-%dpx)}%s,96%%{opacity:1;transform:none}100%%{opacity:0;transform:none}}" % (i, a, DROP, b, DROP, c))
-        d, e = pct(t0 + STEP * .80), pct(t0 + STEP * .90)
-        css.append("@keyframes led%d{0%%,%s{fill:#2E343C}%s,96%%{fill:#7CE0A3}100%%{fill:#2E343C}}" % (i, d, e))
-        css.append(".c-wire-%d{animation:wire%d %.2fs linear infinite}.c-led-%d{animation:led%d %.2fs linear infinite}" % (i, i, CYCLE, i, i, CYCLE))
-    css.append(".c-grip{animation:grip %.2fs cubic-bezier(.45,0,.55,1) infinite}" % CYCLE)
-    return "\n".join(css)
-
 
 CSS = """/* Gleipnir wiring-robot pages: additions on top of data.css */
 @font-face{font-family:"Schibsted Grotesk";src:url("fonts/schibsted-grotesk-latin-ext-wght-normal.woff2") format("woff2");font-weight:400 900;font-style:normal;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
@@ -308,26 +259,20 @@ CSS = """/* Gleipnir wiring-robot pages: additions on top of data.css */
 .facts3 h3{font-size:1.25rem;font-weight:700;margin-top:18px;letter-spacing:-.01em;line-height:1.2}
 .facts3 p{color:var(--fg-2);margin-top:10px;font-size:.98rem}
 
-/* schematic */
-.cellbox{padding:10px 10px 0}
-.cell{width:100%;height:auto}
-.c-table{stroke:var(--line-2);stroke-width:2}
-.c-beam{fill:var(--bg-3);stroke:var(--line-2)}
-.c-post{fill:var(--bg-3)}
-.c-rail{fill:#3A4049}
-.c-term rect{fill:var(--bg-3);stroke:var(--line-2);stroke-width:1.5}
-.c-term .c-hole{fill:#08090B;stroke:none}
-.c-led{fill:#2E343C}
-.c-wire path{fill:none;stroke-width:5;stroke-linecap:round}
-.c-ferrule{fill:#D9D6CF}
-.c-car{fill:var(--hv)}
-.c-arm{fill:#3A4049}
-.c-jaw{fill:#D9D6CF}
-.c-cam{fill:#08090B}
-.c-grip{transform:translate(161px,0)}
-.note{padding:12px 18px 16px;font-family:var(--mono);font-size:.72rem;color:var(--fg-3);letter-spacing:.04em}
-__KEYFRAMES__
-@media(prefers-reduced-motion:reduce){.c-grip,.c-wire,.c-led{animation:none!important}.c-led{fill:#7CE0A3}}
+/* simulation videos */
+.hero.has-video .hero-media video{opacity:.9}
+.hero-media video{object-position:70% 50%}
+.hero-media::after{background:linear-gradient(180deg,rgba(8,9,11,.95) 4%,transparent 24%),linear-gradient(90deg,rgba(8,9,11,.82) 18%,transparent 62%),linear-gradient(0deg,var(--bg),transparent 30%)}
+@media(max-width:760px){.hero.has-video .hero-media video{opacity:.42}}
+.hud-sim{justify-content:flex-start;align-items:baseline;gap:34px}
+.hud-sim .hud-r{text-align:left}
+.langs a{color:var(--fg-2)}
+.hud .rec.sim::before{background:var(--hv);animation:none}
+.simvid{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#08090B}
+.note{padding:14px 18px 16px;border-top:1px solid var(--line);font-size:.86rem;line-height:1.55;color:var(--fg-2)}
+.clips-sim{margin-top:14px}
+.clips-sim .clip .corner{background:rgba(8,9,11,.72);border-radius:6px;padding:4px 7px;color:var(--fg)}
+.clips-sim .clip .corner::before{background:var(--hv)}
 
 /* own footage */
 .clips-wide{margin-top:56px;gap:14px}
@@ -360,6 +305,7 @@ def page(lang, canonical_path):
     steps = "".join('<li class="rv"><span class="n">%s</span><h3>%s</h3><p>%s</p></li>' % (e(n), e(h), e(p)) for n, h, p in t["steps"])
     plans = "".join('<div class="plan%s rv"><span class="t">%s</span><b>%s</b><p>%s</p></div>' % (" feat" if i == 1 else "", e(a), e(b), e(c)) for i, (a, b, c) in enumerate(t["plans"]))
     clips = "".join('<figure class="clip" data-src="/assets/media/clip_%d.mp4"><video muted loop playsinline preload="none"></video><span class="corner">0%d</span><span class="ph">…</span><figcaption class="cap"><b>0%d</b> %s</figcaption></figure>' % (n, i + 1, i + 1, e(c)) for i, (n, c) in enumerate(zip([1, 3, 5], t["caps"])))
+    sims = "".join('<figure class="clip ready"><video muted loop playsinline preload="none" poster="/assets/media/sim_%s.jpg" data-inview data-src="/assets/media/sim_%s.mp4"></video><span class="corner">%s</span><figcaption class="cap"><b>0%d</b> %s</figcaption></figure>' % (n, n, e(t["pill"]), i + 1, e(c)) for i, (n, c) in enumerate(zip(["pushin", "screw", "duct"], t["sim_caps"])))
     rungs = "".join('<div class="rung%s rv"><span class="when">%s</span><div><h3>%s</h3><p>%s</p></div><span class="st">%s</span></div>' % (" now" if i == 0 else "", e(w), e(h), e(p), e(s)) for i, (w, h, p, s) in enumerate(t["rungs"]))
     faq = "".join('<details class="rv"><summary>%s</summary><p>%s</p></details>' % (e(q), e(a)) for q, a in t["faq"])
     org = {"@context": "https://schema.org", "@type": "Organization", "name": "Gleipnir", "url": BASE + "/", "logo": BASE + "/assets/icons/icon-512.png", "email": MAIL,
@@ -406,12 +352,12 @@ def page(lang, canonical_path):
 
 <section class="hero" id="hero" aria-label="Intro">
   <div class="hero-media">
-    <video muted loop playsinline preload="none" poster="/assets/media/cover.jpg" aria-hidden="true" data-src="/assets/media/demo.mp4"></video>
+    <video muted loop playsinline preload="none" poster="/assets/media/sim_hero.jpg" aria-hidden="true" data-src="/assets/media/sim_hero.mp4"></video>
   </div>
   <div class="hero-grid" aria-hidden="true"></div>
   <div class="vf" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-  <div class="hud" aria-hidden="true">
-    <span class="rec">REC <span id="tc">00:00:00:00</span></span>
+  <div class="hud hud-sim">
+    <span class="rec sim">{e(t['pill'].upper())}</span>
     <span class="hud-r">{t['hud']}</span>
   </div>
   <div class="wrap hero-body">
@@ -451,8 +397,10 @@ def page(lang, canonical_path):
         <span>{e(t['bar'])}</span>
         <span class="pills"><span class="pill">{e(t['pill'])}</span></span>
       </div>
-      <div class="cellbox">{svg() % e(t['svg_label'])}</div>
+      <video class="simvid" controls muted loop playsinline preload="none" poster="/assets/media/sim_main.jpg" aria-label="{e(t['sim_label'])}" data-inview data-src="/assets/media/sim_main.mp4"></video>
+      <figcaption class="note">{e(t['sim_note'])}</figcaption>
     </figure>
+    <div class="clips clips-wide clips-sim rv">{sims}</div>
     <ol class="steps">{steps}</ol>
   </div>
 </section>
@@ -514,7 +462,7 @@ def page(lang, canonical_path):
 
 
 def main():
-    (PUB / "assets" / "wire.css").write_text(CSS.replace("__KEYFRAMES__", keyframes()), encoding="utf-8")
+    (PUB / "assets" / "wire.css").write_text(CSS, encoding="utf-8")
     (PUB / "index.html").write_text(page("en", "/"), encoding="utf-8")
     for l in LANGS:
         d = PUB / l
