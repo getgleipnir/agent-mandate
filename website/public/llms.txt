@@ -3,16 +3,17 @@
 > Gleipnir (getgleipnir.com) is a company in Vienna, Austria, that builds a robot cell for wiring control cabinets (electrical panels). The cell is designed to connect both ends of a wire, lay it into the wire duct and check every connection. It is made for panel shops with small series and one-offs. Tests with pilot shops in Austria, Germany, the Czech Republic and Slovakia are planned for 2027.
 
 ## Robot cell for control cabinet wiring
-- Problem: an average control cabinet has about 500 wires and 54 hours of wiring, 49% of the build time (ISW, University of Stuttgart, study "Schaltschrankbau 4.0", 2017).
+- Problem: an average control cabinet has about 500 wires and 54 hours of wiring, 49% of the build time (ISW, University of Stuttgart, study ["Schaltschrankbau 4.0"](https://www.rittal.com/imf/none/24_3105), 2017).
 - How it works: the shop places a populated mounting plate or DIN rail, prepared wires and a connection list. The robot connects the first end, lays the wire into the duct, connects the second end and does a pull test. Unusual wires and the final test stay with the electrician.
 - Data needed for the first test: a connection list (which wire goes from where to where). No Eplan or 3D data.
 - First scope: push-in terminal blocks and one wire size with ferrules.
 - Stage: test bench in Vienna and a full simulation. The videos on the site are simulations.
 - Commercial model: the cell is rented by the month. The first test with a shop's own parts is free. No price published.
 - Company: Gleipnir e.U., Vienna, FN 694892a, founded in 2026 by Ivan Voloshyn.
-- Pages: English https://getgleipnir.com/ , German https://getgleipnir.com/de/ , Czech https://getgleipnir.com/cs/ , Slovak https://getgleipnir.com/sk/
+- Pages: [English](https://getgleipnir.com/), [German](https://getgleipnir.com/de/), [Czech](https://getgleipnir.com/cs/), [Slovak](https://getgleipnir.com/sk/), [Imprint](https://getgleipnir.com/imprint), [LinkedIn](https://www.linkedin.com/company/getgleipnir)
 
-## Training data (https://getgleipnir.com/data/)
+## Training data
+- Page: [Training data](https://getgleipnir.com/data/)
 - First-person (egocentric) video of real, paid work. Not staged; mistakes and rework included.
 - Today: electricians. Tasks: pulling cable, wall chasing, setting boxes, stripping and preparing wires, connecting terminals, mounting sockets and switches, installing lights, wiring panels, testing and fault finding. More people, trades and workplaces are being added.
 - Capture: head-mounted camera, 4K 3840x2880, 4:3, 30 fps, both hands in frame.

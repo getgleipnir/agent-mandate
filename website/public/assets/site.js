@@ -301,6 +301,20 @@
     else near(svg, function (on) { if (on && !seen) { seen = true; auto(true); next(); } else if (!on && playing) auto(false); }, "-25% 0px");
   })();
 
+  /* ---------- mail links: many office computers have no mail program, so the address is copied too ---------- */
+  var toast, gone;
+  all('a[href^="mailto:"]').forEach(function (a) {
+    a.addEventListener("click", function () {
+      var mail = a.href.slice(7).split("?")[0];
+      if (!navigator.clipboard) return;
+      navigator.clipboard.writeText(mail).then(function () {
+        if (!toast) { toast = document.createElement("p"); toast.className = "toast"; toast.setAttribute("role", "status"); document.body.appendChild(toast); }
+        toast.textContent = ui.copied + ": " + mail; toast.hidden = false;
+        clearTimeout(gone); gone = setTimeout(function () { toast.hidden = true; }, 6000);
+      }, function () {});
+    });
+  });
+
   /* ---------- sizes ---------- */
   var width = 0, high = 0;
   function layout() {
