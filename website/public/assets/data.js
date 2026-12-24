@@ -71,6 +71,23 @@
       }
     });
 
+    // simulation videos: load when they come into view, play only while visible
+    var sims = document.querySelectorAll("video[data-inview]");
+    if (sims.length && "IntersectionObserver" in window) {
+      var vio = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          var v = e.target;
+          if (!e.isIntersecting) { v.pause(); return; }
+          if (!v.src) v.src = v.dataset.src;
+          if (!reduce) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+        });
+      }, { threshold: 0.25 });
+      Array.prototype.forEach.call(sims, function (v) { vio.observe(v); });
+    } else {
+      Array.prototype.forEach.call(sims, function (v) { v.controls = true; v.src = v.dataset.src; });
+    }
+    if (reduce) Array.prototype.forEach.call(sims, function (v) { v.controls = true; });
+
     // reveal on scroll
     var items = document.querySelectorAll(".rv");
     if (!("IntersectionObserver" in window) || reduce) {
