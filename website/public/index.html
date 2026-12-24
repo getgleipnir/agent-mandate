@@ -6,170 +6,114 @@
 <title>Gleipnir: the robot cell that wires control cabinets</title>
 <meta name="description" content="We are building a robot cell that wires control cabinets: both ends of the wire, laid into the duct and checked. We are looking for pilot shops for the first tests in 2027.">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="theme-color" content="#08090B">
+<meta name="theme-color" content="#101314">
 <link rel="canonical" href="https://getgleipnir.com/">
 <link rel="alternate" hreflang="en" href="https://getgleipnir.com/"><link rel="alternate" hreflang="de" href="https://getgleipnir.com/de/"><link rel="alternate" hreflang="cs" href="https://getgleipnir.com/cs/"><link rel="alternate" hreflang="sk" href="https://getgleipnir.com/sk/"><link rel="alternate" hreflang="x-default" href="https://getgleipnir.com/">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Gleipnir"><meta property="og:url" content="https://getgleipnir.com/"><meta property="og:title" content="Gleipnir: the robot cell that wires control cabinets"><meta property="og:description" content="We are building a robot cell that wires control cabinets: both ends of the wire, laid into the duct and checked. We are looking for pilot shops for the first tests in 2027."><meta property="og:image" content="https://getgleipnir.com/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest">
 <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM summary">
-<link rel="preload" href="/assets/fonts/schibsted-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/data.css">
-<link rel="stylesheet" href="/assets/wire.css">
-<script src="/assets/data.js"></script>
+<link rel="preload" href="/assets/fonts/barlow-semi-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
 <script src="/assets/film.js" defer></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Gleipnir", "url": "https://getgleipnir.com/", "logo": "https://getgleipnir.com/assets/icons/icon-512.png", "email": "ivan.voloshyn@getgleipnir.com", "description": "We are building a robot cell that wires control cabinets: both ends of the wire, laid into the duct and checked. We are looking for pilot shops for the first tests in 2027.", "disambiguatingDescription": "Gleipnir (getgleipnir.com) is a Vienna-based startup."}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "How can I take part?", "acceptedAnswer": {"@type": "Answer", "text": "We are building the test bench and looking for pilot shops. It starts with a short conversation. The first test with your parts is free."}}, {"@type": "Question", "name": "Which terminals and wires?", "acceptedAnswer": {"@type": "Answer", "text": "We start with push-in terminal blocks and one wire size with ferrules. More types follow once the first one runs reliably."}}, {"@type": "Question", "name": "Do I need Eplan or 3D data?", "acceptedAnswer": {"@type": "Answer", "text": "Not for the first test. A connection list (wire, terminal) is enough. Tell us what your data looks like today, even if it is a PDF."}}, {"@type": "Question", "name": "Does it replace my electricians?", "acceptedAnswer": {"@type": "Answer", "text": "No. The robot is meant to take over the repetitive wires. Everything unusual and the final test stay with skilled people."}}, {"@type": "Question", "name": "How is it different from existing wiring machines?", "acceptedAnswer": {"@type": "Answer", "text": "Existing systems are built for higher volumes. We aim at small series: a compact cell, a simple connection list, monthly rent."}}, {"@type": "Question", "name": "Who is behind Gleipnir?", "acceptedAnswer": {"@type": "Answer", "text": "Ivan Voloshyn, founder, Vienna. Gleipnir started by filming electricians at work for robot training. We still offer that footage."}}, {"@type": "Question", "name": "Where are you based?", "acceptedAnswer": {"@type": "Answer", "text": "Vienna, Austria. First shops: Austria, Germany, Czech Republic, Slovakia."}}]}</script>
 </head>
-<body>
+<body data-ui="{&quot;play&quot;: &quot;Keep laying&quot;, &quot;pause&quot;: &quot;Pause&quot;, &quot;laid&quot;: &quot;laid&quot;, &quot;wire&quot;: &quot;Wire&quot;, &quot;of&quot;: &quot;of&quot;, &quot;hour&quot;: &quot;Hour&quot;, &quot;lang&quot;: &quot;en&quot;}">
 <a class="skip" href="#main">Skip to content</a>
-
+<svg width="0" height="0" class="defs" aria-hidden="true"><defs>
+<linearGradient id="g-body" x1="0" x2="1"><stop offset="0" stop-color="#F4F5F2"/><stop offset=".12" stop-color="#E4E6E2"/><stop offset=".9" stop-color="#D6D9D4"/><stop offset="1" stop-color="#A9ADA8"/></linearGradient>
+<radialGradient id="g-hole" cx=".5" cy=".38" r=".62"><stop offset="0" stop-color="#15181A"/><stop offset=".62" stop-color="#2B2F31"/><stop offset="1" stop-color="#8E938F"/></radialGradient>
+<g id="tb"><rect x="1" y="1" width="58" height="218" rx="3" fill="url(#g-body)"/>
+<rect x="8" y="88" width="44" height="44" rx="2" fill="#FBFBF9" stroke="#B9BDB8"/>
+<circle cx="30" cy="30" r="17" fill="url(#g-hole)"/><rect x="17" y="56" width="26" height="20" rx="2" fill="#F26A1B"/><rect x="22" y="64" width="16" height="4" fill="#8A3506"/>
+<circle cx="30" cy="190" r="17" fill="url(#g-hole)"/><rect x="17" y="144" width="26" height="20" rx="2" fill="#F26A1B"/><rect x="22" y="152" width="16" height="4" fill="#8A3506"/></g>
+</defs></svg>
 <header class="top" id="top">
   <div class="wrap">
-    <a class="brand" href="/en/" aria-label="Gleipnir"><svg viewBox="0 0 34 30" aria-hidden="true"><g fill="none" stroke="#FF6B1A" stroke-linecap="round"><path d="M3 23 C 9 5, 16 30, 21 13 S 31 8, 31 8" stroke-width="3"/><path d="M3 27 C 9 11, 16 34, 21 18 S 31 13, 31 13" stroke-opacity=".5" stroke-width="1.8"/></g></svg>GLEIPNIR</a>
-    <nav class="nav" aria-label="Main"><a href="#problem">Problem</a><a href="#how">How it works</a><a href="#scope">Scope</a><a href="#about">About</a><a href="#road">Roadmap</a><a href="#faq">FAQ</a></nav>
-    <div class="top-r">
-      <nav class="langs" aria-label="Language"><a href="/de/" lang="de" hreflang="de">DE</a><a href="/en/" lang="en" hreflang="en" aria-current="page">EN</a><a href="/cs/" lang="cs" hreflang="cs">CZ</a><a href="/sk/" lang="sk" hreflang="sk">SK</a></nav>
-      <a class="btn btn-hv btn-sm" href="mailto:ivan.voloshyn@getgleipnir.com?subject=Wiring%20conversation">Talk to us</a>
-    </div>
+    <a class="brand" href="/en/"><svg viewBox="0 0 34 30" aria-hidden="true"><g fill="none" stroke="#F26A1B" stroke-linecap="round"><path d="M3 23 C 9 5, 16 30, 21 13 S 31 8, 31 8" stroke-width="3"/><path d="M3 27 C 9 11, 16 34, 21 18 S 31 13, 31 13" stroke-opacity=".5" stroke-width="1.8"/></g></svg>Gleipnir</a>
+    <nav class="nav" aria-label="Main"><a href="#why">Why</a><a href="#how">How it works</a><a href="#list">Example</a><a href="#start">Take part</a><a href="#about">About</a><a href="#faq">Questions</a></nav>
+    <nav class="langs" aria-label="Language"><a href="/de/" lang="de" hreflang="de">DE</a><a href="/en/" lang="en" hreflang="en" aria-current="page">EN</a><a href="/cs/" lang="cs" hreflang="cs">CZ</a><a href="/sk/" lang="sk" hreflang="sk">SK</a></nav>
+    <a class="btn btn-sm" href="mailto:ivan.voloshyn@getgleipnir.com?subject=Wiring%20conversation">Talk to us</a>
+    <details class="menu"><summary>Menu</summary><div><a href="#why">Why</a><a href="#how">How it works</a><a href="#list">Example</a><a href="#start">Take part</a><a href="#about">About</a><a href="#faq">Questions</a><a href="mailto:ivan.voloshyn@getgleipnir.com?subject=Wiring%20conversation">Talk to us</a></div></details>
   </div>
 </header>
 
 <main id="main">
-
-<section class="hero" id="hero" aria-label="Intro">
-  <div class="hero-media">
-    <video muted loop playsinline preload="none" poster="/assets/media/sim_hero.jpg" aria-hidden="true" data-src="/assets/media/sim_hero.mp4"></video>
-  </div>
-  <div class="hero-grid" aria-hidden="true"></div>
-  <div class="vf" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-  <div class="hud hud-sim">
-    <span class="rec sim">SIMULATION</span>
-    <span class="hud-r">ONE WIRE, BOTH ENDS<br>ARM SHOWN: <b>FRANKA</b></span>
-  </div>
-  <div class="wrap hero-body">
-    <p class="kicker">Robot cell for control cabinet wiring</p>
-    <h1>The robot cell<br>that wires<br><span class="hv">control cabinets</span></h1>
-    <div class="hero-row hero-stack">
-      <p>About half of the build time of a control cabinet goes into wiring. We are building a robot cell for this work. It should connect both ends of a wire, lay it into the duct and check it.</p>
-      <div class="cta">
-        <a class="btn btn-hv" href="mailto:ivan.voloshyn@getgleipnir.com?subject=Wiring%20conversation">Talk to us <span class="arrow">→</span></a>
-        <a class="btn btn-ghost" href="#how">How it should work</a>
-      </div>
-    </div>
+<section class="hero">
+  <div class="hero-media"><video muted loop playsinline preload="none" poster="/assets/media/sim_hero.jpg" aria-hidden="true" data-src="/assets/media/sim_hero.mp4"></video></div>
+  <div class="wrap">
+    <h1>The robot cell that wires control cabinets</h1>
+    <p class="lead">It is meant to connect both ends of a wire, lay it into the duct and check every connection.</p>
+    <div class="cta"><a class="btn" href="mailto:ivan.voloshyn@getgleipnir.com?subject=Wiring%20conversation">Talk to us</a><a class="link" href="#how">How it should work</a></div>
     <p class="status">Status, December 2026: test bench in progress. We are looking for pilot shops for the first tests in 2027.</p>
   </div>
+  <p class="simnote">Simulation. The arm shown is a Franka.</p>
 </section>
 
-<div class="marquee" aria-hidden="true"><div class="marquee-track"><span>terminal blocks</span><span>push-in</span><span>ferrules</span><span>terminal strips</span><span>small series</span><span>batch size 1</span><span>connection list</span><span>circuit diagram as PDF</span><span>DIN rail</span><span>pull test</span><span>wire by wire</span><span>terminal blocks</span><span>push-in</span><span>ferrules</span><span>terminal strips</span><span>small series</span><span>batch size 1</span><span>connection list</span><span>circuit diagram as PDF</span><span>DIN rail</span><span>pull test</span><span>wire by wire</span></div></div>
-
-<section id="problem">
-  <div class="wrap">
-    <p class="kicker rv">Why wiring</p>
-    <h2 class="h2 rv">Half of the cabinet is <em>wiring by hand.</em></h2>
-    <div class="stats rv"><div><b>500</b><span>wires in an average control cabinet</span></div><div><b>54<small>h</small></b><span>of wiring per cabinet</span></div><div><b>49<small>%</small></b><span>of the total build time</span></div><div><b>~6.5<small>min</small></b><span>per wire, calculated from the two figures</span></div></div>
-    <p class="source rv">Source: ISW, University of Stuttgart, study “Schaltschrankbau 4.0”, 2017. Time per wire is our own calculation.</p>
-    <ol class="facts3"><li class="rv"><span class="n">01</span><h3>Every cabinet is different</h3><p>Small series and one-offs. Classic automation needs repetition, so the work stays manual.</p></li><li class="rv"><span class="n">02</span><h3>Existing machines are built for large shops</h3><p>Wire processing machines and wiring robots exist. They are sized and priced for high volumes.</p></li><li class="rv"><span class="n">03</span><h3>Data often arrives as a PDF</h3><p>Many solutions expect complete 3D data. We start with a simple connection list.</p></li></ol>
+<section class="why" id="why">
+  <div class="wrap why-top">
+    <h2>This is what 500 wires look like.</h2>
+    <p class="lede">That is how many sit in an average control cabinet. Connecting them takes around 54 hours, about half of the total build time.</p>
   </div>
+  <div class="curtain" role="img" aria-label="500 wires being connected one after another between a duct and a terminal strip"><canvas></canvas></div>
+  <div class="wrap why-count"><p class="count"><span id="n-wire">Wire 500 of 500</span><span id="n-hour">Hour 54 of 54</span></p><p class="fine">Source: ISW, University of Stuttgart, study “Schaltschrankbau 4.0”, 2017. Time per wire is our own calculation.</p></div>
+  <div class="wrap"><ul class="facts"><li><h3>Every cabinet is different</h3><p>Small series and one-offs. Classic automation needs repetition, so the work stays manual.</p></li><li><h3>Existing machines are built for large shops</h3><p>Wire processing machines and wiring robots exist. They are sized and priced for high volumes.</p></li><li><h3>Data often arrives as a PDF</h3><p>Many solutions expect complete 3D data. We start with a simple connection list.</p></li></ul></div>
 </section>
 
-<section id="how">
-  <div class="wrap">
-    <p class="kicker rv">How it should work</p>
-    <h2 class="h2 rv">A panel on the table, <em>wire by wire.</em></h2>
-    <p class="lede rv">This is how the cell is meant to work, shown in a simulation: one wire, both ends, laid into the duct.</p>
+<section class="how" id="how">
+  <div class="wrap"><h2>Wire by wire, from the tray to the pull test</h2></div>
+  <div class="film" id="film"><div class="film-in">
+    <canvas role="img" aria-label="Simulation: a robot arm connects one wire at both ends and lays it into the cable duct"></canvas>
+    <video class="film-plain" controls muted playsinline preload="none" poster="/assets/media/sim_main_en.jpg" aria-label="Simulation: a robot arm connects one wire at both ends and lays it into the cable duct" src="/assets/media/sim_main_en.mp4"></video>
+    <div class="wrap film-text"><ol class="steps"><li><h3>You place the panel</h3><p>The populated mounting plate or DIN rail, prepared wires in the tray, and a list: which wire goes from where to where.</p></li><li><h3>The robot connects</h3><p>It picks a wire, finds the terminal with a camera and connects the first end. Force is measured every time.</p></li><li><h3>It lays the wire</h3><p>The wire goes into the duct and along to the second terminal. Then the second end is connected.</p></li><li><h3>Every wire is checked</h3><p>A short pull test at each end. Unusual wires and the final test stay with your electrician.</p></li></ol><div class="film-bar" aria-hidden="true"><i></i><i></i><i></i><i></i></div></div>
+    <span class="film-tag">simulation</span>
+  </div></div>
+  <div class="wrap lapse">
+    <div><h2>And then the next one.</h2><p class="lede">A small panel with 129 wires, row by row.</p></div>
+    <figure><video muted loop playsinline preload="none" poster="/assets/media/sim_lapse_en.jpg" aria-label="Time-lapse simulation: the arm wires a whole small panel, 129 wires, row by row" data-src="/assets/media/sim_lapse_en.mp4"></video></figure>
+    <p class="fine">Time-lapse simulation of a whole small panel with 129 wires. The movement of the arm is simplified and only the last wire is calculated. The length of the video says nothing about the real build time.</p>
   </div>
-  <div class="film" id="film">
-    <div class="film-in">
-      <canvas role="img" aria-label="Simulation: a robot arm connects one wire at both ends and lays it into the cable duct"></canvas>
-      <span class="film-tag">simulation</span>
-      <div class="wrap film-text">
-        <ol class="steps"><li><span class="n">01 / LOAD</span><h3>You place the panel</h3><p>The populated mounting plate or DIN rail, prepared wires in the tray, and a list: which wire goes from where to where.</p></li><li><span class="n">02 / CONNECT</span><h3>The robot connects</h3><p>It picks a wire, finds the terminal with a camera and connects the first end. Force is measured every time.</p></li><li><span class="n">03 / LAY</span><h3>It lays the wire</h3><p>The wire goes into the duct and along to the second terminal. Then the second end is connected.</p></li><li><span class="n">04 / CHECK</span><h3>Every wire is checked</h3><p>A short pull test at each end. Unusual wires and the final test stay with your electrician.</p></li></ol>
-        <div class="film-bar" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-      </div>
-    </div>
-  </div>
-  <div class="wrap">
-    <figure class="console rv">
-      <div class="console-bar">
-        <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
-        <span>cell_01 / one wire / both ends</span>
-        <span class="pills"><span class="pill">simulation</span></span>
-      </div>
-      <video class="simvid" controls muted loop playsinline preload="none" poster="/assets/media/sim_main_en.jpg" aria-label="Simulation: a robot arm connects one wire at both ends and lays it into the cable duct" data-inview data-src="/assets/media/sim_main_en.mp4"></video>
-      <figcaption class="note">Simulation, not a recording of a real robot. The arm shown is a Franka. The movement of the wire is calculated and has not been checked against a real wire yet. The video shows the goal. The first cell starts with push-in terminals.</figcaption>
-    </figure>
-    <div class="clips clips-wide clips-sim rv"><figure class="clip ready"><video muted loop playsinline preload="none" poster="/assets/media/sim_pushin.jpg" data-inview data-src="/assets/media/sim_pushin.mp4"></video><span class="corner">simulation</span><figcaption class="cap"><b>01</b> push-in terminal</figcaption></figure><figure class="clip ready"><video muted loop playsinline preload="none" poster="/assets/media/sim_screw.jpg" data-inview data-src="/assets/media/sim_screw.mp4"></video><span class="corner">simulation</span><figcaption class="cap"><b>02</b> screw terminal on a contactor</figcaption></figure><figure class="clip ready"><video muted loop playsinline preload="none" poster="/assets/media/sim_duct.jpg" data-inview data-src="/assets/media/sim_duct.mp4"></video><span class="corner">simulation</span><figcaption class="cap"><b>03</b> laying the wire into the duct</figcaption></figure></div>
-    <figure class="console console-lapse rv">
-      <div class="console-bar">
-        <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
-        <span>time-lapse / whole panel</span>
-        <span class="pills"><span class="pill">simulation</span></span>
-      </div>
-      <video class="simvid" controls muted loop playsinline preload="none" poster="/assets/media/sim_lapse_en.jpg" aria-label="Time-lapse simulation: the arm wires a whole small panel, 129 wires, row by row" data-inview data-src="/assets/media/sim_lapse_en.mp4"></video>
-      <figcaption class="note">Time-lapse simulation of a whole small panel with 129 wires. The movement of the arm is simplified and only the last wire is calculated. The length of the video says nothing about the real build time.</figcaption>
-    </figure>
-  </div>
+  <div class="wrap close"><h2>Three places where it gets difficult</h2><figure class="shot shot-pushin"><video muted loop playsinline preload="none" poster="/assets/media/sim_pushin.jpg" data-src="/assets/media/sim_pushin.mp4" aria-label="simulation: Push-in terminal"></video><figcaption><b>Push-in terminal</b> The ferrule has to meet the opening. This is where the first cell starts.</figcaption></figure><figure class="shot shot-screw"><video muted loop playsinline preload="none" poster="/assets/media/sim_screw.jpg" data-src="/assets/media/sim_screw.mp4" aria-label="simulation: Screw terminal on a contactor"></video><figcaption><b>Screw terminal on a contactor</b> Two movements at once: hold the wire and tighten the screw.</figcaption></figure><figure class="shot shot-duct"><video muted loop playsinline preload="none" poster="/assets/media/sim_duct.jpg" data-src="/assets/media/sim_duct.mp4" aria-label="simulation: Wire duct"></video><figcaption><b>Wire duct</b> The wire bends, and still has to stay where it belongs.</figcaption></figure><p class="fine">Simulation, not a recording of a real robot. The arm shown is a Franka. The movement of the wire is calculated and has not been checked against a real wire yet. The video shows the goal. The first cell starts with push-in terminals.</p></div>
 </section>
 
-<section id="scope">
-  <div class="wrap">
-    <p class="kicker rv">Where we start</p>
-    <h2 class="h2 rv">One thing first, <em>done reliably.</em></h2>
-    <div class="plans"><div class="plan rv"><span class="t">Scope</span><b>Terminal strips</b><p>Push-in terminal blocks, one wire size, strip lying flat on the table.</p></div><div class="plan feat rv"><span class="t">What we need from you</span><b>20 minutes</b><p>A conversation about how wiring works in your shop: volumes, data, what you have already tried. Later, a sample strip and wires.</p></div><div class="plan rv"><span class="t">What it costs you</span><b>Nothing</b><p>The first test is free. We want to learn whether it works with your parts.</p></div></div>
-  </div>
-</section>
-
-<section id="footage">
-  <div class="wrap">
-    <p class="kicker rv">Where we come from</p>
-    <h2 class="h2 rv">We learned the work from the people <em>who do it.</em></h2>
-    <p class="lede rv">Before building a robot, we filmed electricians at work, from their own eyes. This is our own footage: preparing and connecting wires by hand.</p>
-    <div class="clips clips-wide rv"><figure class="clip" data-src="/assets/media/clip_1.mp4"><video muted loop playsinline preload="none"></video><span class="corner">01</span><span class="ph">…</span><figcaption class="cap"><b>01</b> strip wire ends</figcaption></figure><figure class="clip" data-src="/assets/media/clip_3.mp4"><video muted loop playsinline preload="none"></video><span class="corner">02</span><span class="ph">…</span><figcaption class="cap"><b>02</b> prepare wires</figcaption></figure><figure class="clip" data-src="/assets/media/clip_5.mp4"><video muted loop playsinline preload="none"></video><span class="corner">03</span><span class="ph">…</span><figcaption class="cap"><b>03</b> connect wires to terminals</figcaption></figure></div>
-    <a class="more rv" href="/data/">For robot teams: this footage is available as training data <span class="arrow">→</span></a>
-  </div>
-</section>
-
-<section id="about">
-  <div class="wrap">
-    <p class="kicker rv">About us</p>
-    <h2 class="h2 rv">We are from Vienna and we build <em>the wiring cell.</em></h2>
-    <ul class="about4"><li class="rv"><h3>Who we are</h3><p>Gleipnir was founded in Vienna in 2026 by Ivan Voloshyn. We work on one thing: a robot cell that wires control cabinets.</p></li><li class="rv"><h3>Why wiring</h3><p>Panel shops keep telling us the same: every cabinet is different, and there are not enough people to wire them. Ordinary automation does not fit this work.</p></li><li class="rv"><h3>What we have so far</h3><p>More than 12 hours of our own footage of electrical work, labelled in over 10,000 steps. A simulation of the whole wire. The test bench is being set up.</p></li><li class="rv"><h3>Who we talk to</h3><p>Panel shops, robot manufacturers and research institutes in Austria, Germany and Switzerland. What we hear there decides what the cell learns first.</p></li></ul>
-  </div>
-</section>
-
-<section id="road">
-  <div class="wrap">
-    <p class="kicker rv">Roadmap</p>
-    <h2 class="h2 rv">From a test bench to a cell <em>in your shop.</em></h2>
-    <div class="ladder"><div class="rung now rv"><span class="when">Now</span><div><h3>Test bench</h3><p>One terminal type, one wire size. We measure insertion force, time per wire and success rate.</p></div><span class="st">in progress</span></div><div class="rung rv"><span class="when">Next</span><div><h3>First test with a shop</h3><p>Your terminal strips and your wires on our bench. Target: nine out of ten wires inserted without a human.</p></div><span class="st">looking for partners</span></div><div class="rung rv"><span class="when">Then</span><div><h3>A cell in the shop</h3><p>Both ends and the duct, starting with simple panels. Rented by the month instead of a machine purchase.</p></div><span class="st">planned</span></div><div class="rung rv"><span class="when">Goal</span><div><h3>The whole cabinet</h3><p>All common terminals and wire sizes, including wire preparation.</p></div><span class="st">vision</span></div></div>
-  </div>
-</section>
-
-<section id="faq">
-  <div class="wrap faq">
-    <div><p class="kicker rv">FAQ</p><h2 class="h2 rv">Common questions.</h2></div>
-    <div class="faq-list"><details class="rv"><summary>How can I take part?</summary><p>We are building the test bench and looking for pilot shops. It starts with a short conversation. The first test with your parts is free.</p></details><details class="rv"><summary>Which terminals and wires?</summary><p>We start with push-in terminal blocks and one wire size with ferrules. More types follow once the first one runs reliably.</p></details><details class="rv"><summary>Do I need Eplan or 3D data?</summary><p>Not for the first test. A connection list (wire, terminal) is enough. Tell us what your data looks like today, even if it is a PDF.</p></details><details class="rv"><summary>Does it replace my electricians?</summary><p>No. The robot is meant to take over the repetitive wires. Everything unusual and the final test stay with skilled people.</p></details><details class="rv"><summary>How is it different from existing wiring machines?</summary><p>Existing systems are built for higher volumes. We aim at small series: a compact cell, a simple connection list, monthly rent.</p></details><details class="rv"><summary>Who is behind Gleipnir?</summary><p>Ivan Voloshyn, founder, Vienna. Gleipnir started by filming electricians at work for robot training. We still offer that footage.</p></details><details class="rv"><summary>Where are you based?</summary><p>Vienna, Austria. First shops: Austria, Germany, Czech Republic, Slovakia.</p></details></div>
-  </div>
-</section>
-
-<section class="final" id="contact">
-  <div class="wrap">
-    <h2 class="rv">How many wires<br>do you insert <span>per week?</span></h2>
-    <p class="rv">Write us two lines. We reply within a day.</p>
-    <div class="cta rv">
-      <a class="btn btn-hv" href="mailto:ivan.voloshyn@getgleipnir.com?subject=Wiring%20conversation">Write to us <span class="arrow">→</span></a>
-      <a class="btn btn-ghost" href="mailto:ivan.voloshyn@getgleipnir.com">ivan.voloshyn@getgleipnir.com</a>
+<div class="run" id="run">
+<svg class="long" aria-hidden="true"><path class="l0"/><path class="l1"/><path class="l2"/></svg>
+<div class="duct" data-duct="in" aria-hidden="true"><canvas></canvas></div>
+<section class="list" id="list">
+  <div class="wrap list-grid">
+    <div class="list-text"><h2>A connection list is enough</h2><p class="lede">Which wire goes from where to where: the first test needs no other data. Tap a row and that wire is laid.</p></div>
+    <div class="plate" role="img" aria-label="Mounting plate from above with power supply, controller, relays and terminal strip"><svg id="plate" viewBox="0 0 600 600" aria-hidden="true"></svg></div>
+    <div class="list-side">
+      <div class="scroller" tabindex="0" role="region" aria-label="A connection list is enough"><table><thead><tr><th scope="col">Wire</th><th scope="col">from</th><th scope="col">to</th><th scope="col">Length</th></tr></thead><tbody id="rows"></tbody></table></div>
+      <div class="ctl"><button type="button" class="btn btn-sm" id="play">Keep laying</button><button type="button" class="link" id="reset">Clear the plate</button><span id="laid" class="fine"></span></div>
+      <p class="fine">Simplified example, no customer data. The length is calculated from the route drawn here.</p>
     </div>
   </div>
 </section>
+<div class="duct" data-duct="left" aria-hidden="true"><canvas></canvas></div>
+<section class="start" id="start">
+  <div class="wrap start-grid"><div><h2>We are looking for shops for the first tests</h2><p class="lede">The first test with your terminal strips is free. We want to learn whether it works with your parts.</p><a class="btn" href="mailto:ivan.voloshyn@getgleipnir.com?subject=Wiring%20conversation">Talk to us</a></div><ol><li><h3>First a conversation</h3><p>20 minutes about how wiring works in your shop: volumes, data, what you have already tried.</p></li><li><h3>Then a sample strip</h3><p>You send us a terminal strip and wires. We start with push-in terminals and one wire size.</p></li><li><h3>Then the result</h3><p>You get the measurements: insertion force, time per wire and how many wires went in without help.</p></li></ol></div>
+  <div class="wrap"><h2 class="h-road">Where we are</h2></div>
+  <div class="rail"><ol class="wrap"><li class="now"><svg class="block" viewBox="0 0 60 220" aria-hidden="true"><use href="#tb"/></svg><div><span class="when">Now</span><h3>Test bench</h3><p>One terminal type, one wire size. We measure insertion force, time per wire and success rate.</p></div></li><li><svg class="block" viewBox="0 0 60 220" aria-hidden="true"><use href="#tb"/></svg><div><span class="when">Next</span><h3>First test with a shop</h3><p>Your terminal strips and your wires on our bench. Target: nine out of ten wires inserted without a human.</p></div></li><li><svg class="block" viewBox="0 0 60 220" aria-hidden="true"><use href="#tb"/></svg><div><span class="when">Then</span><h3>A cell in the shop</h3><p>Both ends and the duct, starting with simple panels. Rented by the month instead of a machine purchase.</p></div></li><li><svg class="block" viewBox="0 0 60 220" aria-hidden="true"><use href="#tb"/></svg><div><span class="when">Goal</span><h3>The whole cabinet</h3><p>All common terminals and wire sizes, including wire preparation.</p></div></li></ol></div>
+</section>
+<div class="duct" data-duct="right" aria-hidden="true"><canvas></canvas></div>
+<section class="foot-age" id="footage">
+  <div class="wrap fgrid"><div><h2>First we watched electricians</h2><p class="lede">Before building a robot, we filmed electricians at work, from their own eyes. That is how we know what the hands really do.</p><dl><div><dt>of our own footage</dt><dd>12 hours</dd></div><div><dt>labelled work steps</dt><dd>10,479</dd></div></dl><a class="link" href="/data/">For robot teams: this footage is available as training data</a></div><div class="clips"><figure><video muted loop playsinline preload="none" poster="/assets/media/clip_1.jpg" data-src="/assets/media/clip_1.mp4" aria-label="strip wire ends"></video><figcaption>strip wire ends</figcaption></figure><figure><video muted loop playsinline preload="none" poster="/assets/media/clip_3.jpg" data-src="/assets/media/clip_3.mp4" aria-label="prepare wires"></video><figcaption>prepare wires</figcaption></figure><figure><video muted loop playsinline preload="none" poster="/assets/media/clip_5.jpg" data-src="/assets/media/clip_5.mp4" aria-label="connect wires to terminals"></video><figcaption>connect wires to terminals</figcaption></figure></div></div>
+</section>
+<section class="about" id="about">
+  <div class="wrap"><h2>In Vienna, Gleipnir is building a cell for exactly this work</h2><p class="lede">Ivan Voloshyn founded Gleipnir in 2026. We work on one thing: a robot cell that wires control cabinets.</p><div class="about-grid"><div><h3>Why wiring</h3><p>Panel shops keep telling us the same: every cabinet is different, and there are not enough people to wire them. Ordinary automation does not fit this work.</p></div><div><h3>What we have so far</h3><p>More than 12 hours of our own footage of electrical work, labelled in over 10,000 steps. A simulation of the whole wire. The test bench is being set up.</p></div><div><h3>Who we talk to</h3><p>Panel shops, robot manufacturers and research institutes in Austria, Germany and Switzerland. What we hear there decides what the cell learns first.</p></div><div><h3>Where the name comes from</h3><p>In Norse myth, Gleipnir is the ribbon that holds the wolf Fenrir. It is as thin as silk and still does not break.</p></div></div></div>
+</section>
+<div class="duct" data-duct="left" aria-hidden="true"><canvas></canvas></div>
+<section class="faq" id="faq"><div class="wrap faq-grid"><h2>Common questions</h2><div><details><summary>How can I take part?</summary><p>We are building the test bench and looking for pilot shops. It starts with a short conversation. The first test with your parts is free.</p></details><details><summary>Which terminals and wires?</summary><p>We start with push-in terminal blocks and one wire size with ferrules. More types follow once the first one runs reliably.</p></details><details><summary>Do I need Eplan or 3D data?</summary><p>Not for the first test. A connection list (wire, terminal) is enough. Tell us what your data looks like today, even if it is a PDF.</p></details><details><summary>Does it replace my electricians?</summary><p>No. The robot is meant to take over the repetitive wires. Everything unusual and the final test stay with skilled people.</p></details><details><summary>How is it different from existing wiring machines?</summary><p>Existing systems are built for higher volumes. We aim at small series: a compact cell, a simple connection list, monthly rent.</p></details><details><summary>Who is behind Gleipnir?</summary><p>Ivan Voloshyn, founder, Vienna. Gleipnir started by filming electricians at work for robot training. We still offer that footage.</p></details><details><summary>Where are you based?</summary><p>Vienna, Austria. First shops: Austria, Germany, Czech Republic, Slovakia.</p></details></div></div></section>
+<section class="end" id="contact">
+  <div class="wrap"><h2>How many wires do you insert per week?</h2><p class="lede">Write us two lines. We reply within a day.</p><div class="cta"><a class="btn" href="mailto:ivan.voloshyn@getgleipnir.com?subject=Wiring%20conversation">Write an email</a><span class="addr">ivan.voloshyn@getgleipnir.com</span></div></div>
+  <div class="strip" id="strip" aria-hidden="true"><canvas></canvas></div>
+</section>
+</div>
 </main>
-
-<footer class="foot">
-  <div class="wrap">
-    <span>© 2026 Gleipnir · Vienna</span>
-    <nav aria-label="Footer"><a href="/data/">Training data</a><a href="/imprint">Imprint</a><a href="/privacy">Privacy</a></nav>
-  </div>
-</footer>
+<footer class="foot"><div class="wrap"><span>© 2026 Gleipnir e.U., Vienna</span><nav aria-label="Footer"><a href="/data/">Training data</a><a href="/imprint">Imprint</a><a href="/privacy">Privacy</a></nav></div></footer>
 </body>
 </html>

@@ -28,7 +28,7 @@
     }
     function follow() {
       var p = state.f / (count - 1) * steps.length, s = Math.min(steps.length - 1, Math.floor(p));
-      bars.forEach(function (b, i) { b.style.transform = "scaleX(" + Math.max(0, Math.min(1, p - i)) + ")"; });
+      bars.forEach(function (b, i) { b.style.setProperty("--p", Math.max(0, Math.min(1, p - i))); });
       if (s !== step) { step = s; steps.forEach(function (li, i) { li.classList.toggle("on", i === s); }); }
       draw();
     }
