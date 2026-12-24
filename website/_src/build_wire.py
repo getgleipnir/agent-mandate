@@ -41,6 +41,8 @@ T["en"] = dict(
     bar="cell_01 / one wire / both ends", pill="simulation", sim_label="Simulation: a robot arm connects one wire at both ends and lays it into the cable duct",
     sim_note="Simulation, not a recording of a real robot. The arm shown is a Franka. The movement of the wire is calculated and has not been checked against a real wire yet. The video shows the goal. The first cell starts with push-in terminals.",
     sim_caps=["push-in terminal", "screw terminal on a contactor", "laying the wire into the duct"],
+    lapse_bar="time-lapse / whole panel", lapse_label="Time-lapse simulation: the arm wires a whole small panel, 129 wires, row by row",
+    lapse_note="Time-lapse simulation of a whole small panel with 129 wires. The movement of the arm is simplified and only the last wire is calculated. The length of the video says nothing about the real build time.",
     steps=[("01 / LOAD", "You place the strip", "A populated DIN rail on the table, prepared wires in the tray, and a list: which wire goes into which terminal."),
            ("02 / INSERT", "The robot inserts", "It picks a wire, finds the terminal with a camera and pushes the wire in. Force is measured on every insertion."),
            ("03 / CHECK", "Every wire is checked", "A short pull test after each insertion. Anything that does not hold goes to a separate tray."),
@@ -94,6 +96,8 @@ T["de"] = dict(
     bar="zelle_01 / ein Draht / beide Enden", pill="Simulation", sim_label="Simulation: Ein Roboterarm schließt einen Draht an beiden Enden an und legt ihn in den Verdrahtungskanal",
     sim_note="Simulation, keine Aufnahme eines echten Roboters. Gezeigt ist ein Arm von Franka. Die Bewegung des Drahts ist berechnet und noch nicht mit einem echten Draht abgeglichen. Das Video zeigt das Ziel. Die erste Zelle beginnt mit Push-in-Klemmen.",
     sim_caps=["Push-in-Klemme", "Schraubklemme am Schütz", "Draht in den Kanal legen"],
+    lapse_bar="Zeitraffer / ganze Platte", lapse_label="Simulation im Zeitraffer: Der Arm verdrahtet eine ganze kleine Platte mit 129 Drähten, Reihe für Reihe",
+    lapse_note="Simulation im Zeitraffer: eine ganze kleine Platte mit 129 Drähten. Die Bewegung des Arms ist vereinfacht, berechnet ist nur der letzte Draht. Die Länge des Videos sagt nichts über die echte Bauzeit.",
     steps=[("01 / EINLEGEN", "Sie legen die Leiste ein", "Bestückte Tragschiene auf den Tisch, vorbereitete Drähte in die Ablage, dazu eine Liste: welcher Draht in welche Klemme."),
            ("02 / STECKEN", "Der Roboter steckt", "Er greift einen Draht, findet die Klemme per Kamera und steckt ihn. Die Kraft wird bei jedem Stecken gemessen."),
            ("03 / PRÜFEN", "Jeder Draht wird geprüft", "Kurze Auszugsprüfung nach jedem Stecken. Was nicht hält, kommt in eine eigene Ablage."),
@@ -147,6 +151,8 @@ T["cs"] = dict(
     bar="bunka_01 / jeden vodič / oba konce", pill="simulace", sim_label="Simulace: rameno robota připojí jeden vodič na obou koncích a uloží ho do žlabu",
     sim_note="Simulace, ne záznam skutečného robota. Zobrazené rameno je Franka. Pohyb vodiče je vypočítaný a zatím není ověřený se skutečným vodičem. Video ukazuje cíl. První buňka začíná se svorkami push-in.",
     sim_caps=["svorka push-in", "šroubová svorka na stykači", "uložení vodiče do žlabu"],
+    lapse_bar="časosběr / celá deska", lapse_label="Časosběrná simulace: rameno zapojí celou malou desku se 129 vodiči, řadu po řadě",
+    lapse_note="Časosběrná simulace celé malé desky se 129 vodiči. Pohyb ramene je zjednodušený a vypočítaný je jen poslední vodič. Délka videa neříká nic o skutečné době výroby.",
     steps=[("01 / VLOŽIT", "Položíte lištu", "Osazená DIN lišta na stůl, připravené vodiče do zásobníku a seznam: který vodič do které svorky."),
            ("02 / ZASUNOUT", "Robot zasouvá", "Uchopí vodič, kamerou najde svorku a zasune ho. Sílu měří při každém zasunutí."),
            ("03 / ZKONTROLOVAT", "Každý vodič se kontroluje", "Krátká zkouška tahem po každém zasunutí. Co nedrží, jde do zvláštního zásobníku."),
@@ -200,6 +206,8 @@ T["sk"] = dict(
     bar="bunka_01 / jeden vodič / oba konce", pill="simulácia", sim_label="Simulácia: rameno robota pripojí jeden vodič na oboch koncoch a uloží ho do žľabu",
     sim_note="Simulácia, nie záznam skutočného robota. Zobrazené rameno je Franka. Pohyb vodiča je vypočítaný a zatiaľ nie je overený so skutočným vodičom. Video ukazuje cieľ. Prvá bunka začína so svorkami push-in.",
     sim_caps=["svorka push-in", "skrutková svorka na stýkači", "uloženie vodiča do žľabu"],
+    lapse_bar="časozber / celá doska", lapse_label="Časozberná simulácia: rameno zapojí celú malú dosku so 129 vodičmi, rad po rade",
+    lapse_note="Časozberná simulácia celej malej dosky so 129 vodičmi. Pohyb ramena je zjednodušený a vypočítaný je len posledný vodič. Dĺžka videa nehovorí nič o skutočnom čase výroby.",
     steps=[("01 / VLOŽIŤ", "Položíte lištu", "Osadená DIN lišta na stôl, pripravené vodiče do zásobníka a zoznam: ktorý vodič do ktorej svorky."),
            ("02 / ZASUNÚŤ", "Robot zasúva", "Uchopí vodič, kamerou nájde svorku a zasunie ho. Silu meria pri každom zasunutí."),
            ("03 / SKONTROLOVAŤ", "Každý vodič sa kontroluje", "Krátka skúška ťahom po každom zasunutí. Čo nedrží, ide do osobitného zásobníka."),
@@ -271,6 +279,7 @@ CSS = """/* Gleipnir wiring-robot pages: additions on top of data.css */
 .simvid{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#08090B}
 .note{padding:14px 18px 16px;border-top:1px solid var(--line);font-size:.86rem;line-height:1.55;color:var(--fg-2)}
 .clips-sim{margin-top:14px}
+.console-lapse{margin-top:14px}
 .clips-sim .clip .corner{background:rgba(8,9,11,.72);border-radius:6px;padding:4px 7px;color:var(--fg)}
 .clips-sim .clip .corner::before{background:var(--hv)}
 
@@ -305,6 +314,7 @@ def page(lang, canonical_path):
     steps = "".join('<li class="rv"><span class="n">%s</span><h3>%s</h3><p>%s</p></li>' % (e(n), e(h), e(p)) for n, h, p in t["steps"])
     plans = "".join('<div class="plan%s rv"><span class="t">%s</span><b>%s</b><p>%s</p></div>' % (" feat" if i == 1 else "", e(a), e(b), e(c)) for i, (a, b, c) in enumerate(t["plans"]))
     clips = "".join('<figure class="clip" data-src="/assets/media/clip_%d.mp4"><video muted loop playsinline preload="none"></video><span class="corner">0%d</span><span class="ph">…</span><figcaption class="cap"><b>0%d</b> %s</figcaption></figure>' % (n, i + 1, i + 1, e(c)) for i, (n, c) in enumerate(zip([1, 3, 5], t["caps"])))
+    vl = "de" if lang == "de" else "en"    # the captions inside the videos exist in German and English
     sims = "".join('<figure class="clip ready"><video muted loop playsinline preload="none" poster="/assets/media/sim_%s.jpg" data-inview data-src="/assets/media/sim_%s.mp4"></video><span class="corner">%s</span><figcaption class="cap"><b>0%d</b> %s</figcaption></figure>' % (n, n, e(t["pill"]), i + 1, e(c)) for i, (n, c) in enumerate(zip(["pushin", "screw", "duct"], t["sim_caps"])))
     rungs = "".join('<div class="rung%s rv"><span class="when">%s</span><div><h3>%s</h3><p>%s</p></div><span class="st">%s</span></div>' % (" now" if i == 0 else "", e(w), e(h), e(p), e(s)) for i, (w, h, p, s) in enumerate(t["rungs"]))
     faq = "".join('<details class="rv"><summary>%s</summary><p>%s</p></details>' % (e(q), e(a)) for q, a in t["faq"])
@@ -397,10 +407,19 @@ def page(lang, canonical_path):
         <span>{e(t['bar'])}</span>
         <span class="pills"><span class="pill">{e(t['pill'])}</span></span>
       </div>
-      <video class="simvid" controls muted loop playsinline preload="none" poster="/assets/media/sim_main.jpg" aria-label="{e(t['sim_label'])}" data-inview data-src="/assets/media/sim_main.mp4"></video>
+      <video class="simvid" controls muted loop playsinline preload="none" poster="/assets/media/sim_main_{vl}.jpg" aria-label="{e(t['sim_label'])}" data-inview data-src="/assets/media/sim_main_{vl}.mp4"></video>
       <figcaption class="note">{e(t['sim_note'])}</figcaption>
     </figure>
     <div class="clips clips-wide clips-sim rv">{sims}</div>
+    <figure class="console console-lapse rv">
+      <div class="console-bar">
+        <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>{e(t['lapse_bar'])}</span>
+        <span class="pills"><span class="pill">{e(t['pill'])}</span></span>
+      </div>
+      <video class="simvid" controls muted loop playsinline preload="none" poster="/assets/media/sim_lapse_{vl}.jpg" aria-label="{e(t['lapse_label'])}" data-inview data-src="/assets/media/sim_lapse_{vl}.mp4"></video>
+      <figcaption class="note">{e(t['lapse_note'])}</figcaption>
+    </figure>
     <ol class="steps">{steps}</ol>
   </div>
 </section>

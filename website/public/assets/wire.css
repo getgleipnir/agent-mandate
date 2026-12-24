@@ -40,6 +40,7 @@
 .simvid{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#08090B}
 .note{padding:14px 18px 16px;border-top:1px solid var(--line);font-size:.86rem;line-height:1.55;color:var(--fg-2)}
 .clips-sim{margin-top:14px}
+.console-lapse{margin-top:14px}
 .clips-sim .clip .corner{background:rgba(8,9,11,.72);border-radius:6px;padding:4px 7px;color:var(--fg)}
 .clips-sim .clip .corner::before{background:var(--hv)}
 
