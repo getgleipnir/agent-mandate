@@ -17,6 +17,7 @@
 <link rel="stylesheet" href="/assets/data.css">
 <link rel="stylesheet" href="/assets/wire.css">
 <script src="/assets/data.js"></script>
+<script src="/assets/film.js" defer></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Gleipnir", "url": "https://getgleipnir.com/", "logo": "https://getgleipnir.com/assets/icons/icon-512.png", "email": "ivan.voloshyn@getgleipnir.com", "description": "We are building a robot cell that wires control cabinets: both ends of the wire, laid into the duct and checked. We are looking for pilot shops for the first tests in 2027.", "disambiguatingDescription": "Gleipnir (getgleipnir.com) is a Vienna-based startup."}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "How can I take part?", "acceptedAnswer": {"@type": "Answer", "text": "We are building the test bench and looking for pilot shops. It starts with a short conversation. The first test with your parts is free."}}, {"@type": "Question", "name": "Which terminals and wires?", "acceptedAnswer": {"@type": "Answer", "text": "We start with push-in terminal blocks and one wire size with ferrules. More types follow once the first one runs reliably."}}, {"@type": "Question", "name": "Do I need Eplan or 3D data?", "acceptedAnswer": {"@type": "Answer", "text": "Not for the first test. A connection list (wire, terminal) is enough. Tell us what your data looks like today, even if it is a PDF."}}, {"@type": "Question", "name": "Does it replace my electricians?", "acceptedAnswer": {"@type": "Answer", "text": "No. The robot is meant to take over the repetitive wires. Everything unusual and the final test stay with skilled people."}}, {"@type": "Question", "name": "How is it different from existing wiring machines?", "acceptedAnswer": {"@type": "Answer", "text": "Existing systems are built for higher volumes. We aim at small series: a compact cell, a simple connection list, monthly rent."}}, {"@type": "Question", "name": "Who is behind Gleipnir?", "acceptedAnswer": {"@type": "Answer", "text": "Ivan Voloshyn, founder, Vienna. Gleipnir started by filming electricians at work for robot training. We still offer that footage."}}, {"@type": "Question", "name": "Where are you based?", "acceptedAnswer": {"@type": "Answer", "text": "Vienna, Austria. First shops: Austria, Germany, Czech Republic, Slovakia."}}]}</script>
 </head>
@@ -75,8 +76,20 @@
 <section id="how">
   <div class="wrap">
     <p class="kicker rv">How it should work</p>
-    <h2 class="h2 rv">A terminal strip on the table, <em>wire by wire.</em></h2>
+    <h2 class="h2 rv">A panel on the table, <em>wire by wire.</em></h2>
     <p class="lede rv">This is how the cell is meant to work, shown in a simulation: one wire, both ends, laid into the duct.</p>
+  </div>
+  <div class="film" id="film">
+    <div class="film-in">
+      <canvas role="img" aria-label="Simulation: a robot arm connects one wire at both ends and lays it into the cable duct"></canvas>
+      <span class="film-tag">simulation</span>
+      <div class="wrap film-text">
+        <ol class="steps"><li><span class="n">01 / LOAD</span><h3>You place the panel</h3><p>The populated mounting plate or DIN rail, prepared wires in the tray, and a list: which wire goes from where to where.</p></li><li><span class="n">02 / CONNECT</span><h3>The robot connects</h3><p>It picks a wire, finds the terminal with a camera and connects the first end. Force is measured every time.</p></li><li><span class="n">03 / LAY</span><h3>It lays the wire</h3><p>The wire goes into the duct and along to the second terminal. Then the second end is connected.</p></li><li><span class="n">04 / CHECK</span><h3>Every wire is checked</h3><p>A short pull test at each end. Unusual wires and the final test stay with your electrician.</p></li></ol>
+        <div class="film-bar" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      </div>
+    </div>
+  </div>
+  <div class="wrap">
     <figure class="console rv">
       <div class="console-bar">
         <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
@@ -96,7 +109,6 @@
       <video class="simvid" controls muted loop playsinline preload="none" poster="/assets/media/sim_lapse_en.jpg" aria-label="Time-lapse simulation: the arm wires a whole small panel, 129 wires, row by row" data-inview data-src="/assets/media/sim_lapse_en.mp4"></video>
       <figcaption class="note">Time-lapse simulation of a whole small panel with 129 wires. The movement of the arm is simplified and only the last wire is calculated. The length of the video says nothing about the real build time.</figcaption>
     </figure>
-    <ol class="steps"><li class="rv"><span class="n">01 / LOAD</span><h3>You place the panel</h3><p>The populated mounting plate or DIN rail, prepared wires in the tray, and a list: which wire goes from where to where.</p></li><li class="rv"><span class="n">02 / CONNECT</span><h3>The robot connects</h3><p>It picks a wire, finds the terminal with a camera and connects the first end. Force is measured every time.</p></li><li class="rv"><span class="n">03 / LAY</span><h3>It lays the wire</h3><p>The wire goes into the duct and along to the second terminal. Then the second end is connected.</p></li><li class="rv"><span class="n">04 / CHECK</span><h3>Every wire is checked</h3><p>A short pull test at each end. Unusual wires and the final test stay with your electrician.</p></li></ol>
   </div>
 </section>
 

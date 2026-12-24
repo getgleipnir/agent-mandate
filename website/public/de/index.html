@@ -17,6 +17,7 @@
 <link rel="stylesheet" href="/assets/data.css">
 <link rel="stylesheet" href="/assets/wire.css">
 <script src="/assets/data.js"></script>
+<script src="/assets/film.js" defer></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Gleipnir", "url": "https://getgleipnir.com/", "logo": "https://getgleipnir.com/assets/icons/icon-512.png", "email": "ivan.voloshyn@getgleipnir.com", "description": "We are building a robot cell that wires control cabinets: both ends of the wire, laid into the duct and checked. We are looking for pilot shops for the first tests in 2027.", "disambiguatingDescription": "Gleipnir (getgleipnir.com) is a Vienna-based startup."}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "de", "mainEntity": [{"@type": "Question", "name": "Wie kann ich mitmachen?", "acceptedAnswer": {"@type": "Answer", "text": "Wir bauen den Prüfstand auf und suchen Pilotbetriebe. Am Anfang steht ein kurzes Gespräch. Der erste Test mit Ihren Teilen ist kostenlos."}}, {"@type": "Question", "name": "Welche Klemmen und Drähte?", "acceptedAnswer": {"@type": "Answer", "text": "Wir beginnen mit Push-in-Reihenklemmen und einem Querschnitt mit Aderendhülse. Weitere Typen folgen, sobald der erste zuverlässig läuft."}}, {"@type": "Question", "name": "Brauche ich Eplan oder 3D-Daten?", "acceptedAnswer": {"@type": "Answer", "text": "Für den ersten Test nicht. Eine Verbindungsliste (Draht, Klemme) genügt. Sagen Sie uns, wie Ihre Daten heute aussehen, auch wenn es ein PDF ist."}}, {"@type": "Question", "name": "Ersetzt das meine Fachkräfte?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Der Roboter soll die Drähte übernehmen, die sich wiederholen. Alles Ungewöhnliche und die Endprüfung bleiben bei Fachkräften."}}, {"@type": "Question", "name": "Was ist anders als bei vorhandenen Verdrahtungsanlagen?", "acceptedAnswer": {"@type": "Answer", "text": "Vorhandene Anlagen sind für höhere Stückzahlen gebaut. Wir zielen auf Kleinserien: eine kompakte Zelle, eine einfache Verbindungsliste, monatliche Miete."}}, {"@type": "Question", "name": "Wer steht hinter Gleipnir?", "acceptedAnswer": {"@type": "Answer", "text": "Ivan Voloshyn, Gründer, Wien. Gleipnir hat damit begonnen, Elektriker bei der Arbeit für das Robotertraining zu filmen. Dieses Material bieten wir weiterhin an."}}, {"@type": "Question", "name": "Wo sind Sie?", "acceptedAnswer": {"@type": "Answer", "text": "Wien, Österreich. Erste Betriebe: Österreich, Deutschland, Tschechien, Slowakei."}}]}</script>
 </head>
@@ -75,8 +76,20 @@
 <section id="how">
   <div class="wrap">
     <p class="kicker rv">So soll es funktionieren</p>
-    <h2 class="h2 rv">Eine Klemmleiste auf dem Tisch, <em>Draht für Draht.</em></h2>
+    <h2 class="h2 rv">Eine Platte auf dem Tisch, <em>Draht für Draht.</em></h2>
     <p class="lede rv">So soll die Zelle arbeiten, hier als Simulation: ein Draht, beide Enden, verlegt im Kanal.</p>
+  </div>
+  <div class="film" id="film">
+    <div class="film-in">
+      <canvas role="img" aria-label="Simulation: Ein Roboterarm schließt einen Draht an beiden Enden an und legt ihn in den Verdrahtungskanal"></canvas>
+      <span class="film-tag">Simulation</span>
+      <div class="wrap film-text">
+        <ol class="steps"><li><span class="n">01 / EINLEGEN</span><h3>Sie legen die Platte ein</h3><p>Bestückte Montageplatte oder Tragschiene, vorbereitete Drähte in der Ablage, dazu eine Liste: welcher Draht von wo nach wo.</p></li><li><span class="n">02 / ANSCHLIESSEN</span><h3>Der Roboter schließt an</h3><p>Er greift einen Draht, findet die Klemme per Kamera und schließt das erste Ende an. Die Kraft wird jedes Mal gemessen.</p></li><li><span class="n">03 / VERLEGEN</span><h3>Er verlegt den Draht</h3><p>Der Draht kommt in den Kanal und läuft bis zur zweiten Klemme. Dort wird das zweite Ende angeschlossen.</p></li><li><span class="n">04 / PRÜFEN</span><h3>Jeder Draht wird geprüft</h3><p>Kurze Auszugsprüfung an beiden Enden. Ungewöhnliche Drähte und die Endprüfung bleiben bei Ihrer Fachkraft.</p></li></ol>
+        <div class="film-bar" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      </div>
+    </div>
+  </div>
+  <div class="wrap">
     <figure class="console rv">
       <div class="console-bar">
         <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
@@ -96,7 +109,6 @@
       <video class="simvid" controls muted loop playsinline preload="none" poster="/assets/media/sim_lapse_de.jpg" aria-label="Simulation im Zeitraffer: Der Arm verdrahtet eine ganze kleine Platte mit 129 Drähten, Reihe für Reihe" data-inview data-src="/assets/media/sim_lapse_de.mp4"></video>
       <figcaption class="note">Simulation im Zeitraffer: eine ganze kleine Platte mit 129 Drähten. Die Bewegung des Arms ist vereinfacht, berechnet ist nur der letzte Draht. Die Länge des Videos sagt nichts über die echte Bauzeit.</figcaption>
     </figure>
-    <ol class="steps"><li class="rv"><span class="n">01 / EINLEGEN</span><h3>Sie legen die Platte ein</h3><p>Bestückte Montageplatte oder Tragschiene, vorbereitete Drähte in der Ablage, dazu eine Liste: welcher Draht von wo nach wo.</p></li><li class="rv"><span class="n">02 / ANSCHLIESSEN</span><h3>Der Roboter schließt an</h3><p>Er greift einen Draht, findet die Klemme per Kamera und schließt das erste Ende an. Die Kraft wird jedes Mal gemessen.</p></li><li class="rv"><span class="n">03 / VERLEGEN</span><h3>Er verlegt den Draht</h3><p>Der Draht kommt in den Kanal und läuft bis zur zweiten Klemme. Dort wird das zweite Ende angeschlossen.</p></li><li class="rv"><span class="n">04 / PRÜFEN</span><h3>Jeder Draht wird geprüft</h3><p>Kurze Auszugsprüfung an beiden Enden. Ungewöhnliche Drähte und die Endprüfung bleiben bei Ihrer Fachkraft.</p></li></ol>
   </div>
 </section>
 

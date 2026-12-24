@@ -17,6 +17,7 @@
 <link rel="stylesheet" href="/assets/data.css">
 <link rel="stylesheet" href="/assets/wire.css">
 <script src="/assets/data.js"></script>
+<script src="/assets/film.js" defer></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Gleipnir", "url": "https://getgleipnir.com/", "logo": "https://getgleipnir.com/assets/icons/icon-512.png", "email": "ivan.voloshyn@getgleipnir.com", "description": "We are building a robot cell that wires control cabinets: both ends of the wire, laid into the duct and checked. We are looking for pilot shops for the first tests in 2027.", "disambiguatingDescription": "Gleipnir (getgleipnir.com) is a Vienna-based startup."}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "cs", "mainEntity": [{"@type": "Question", "name": "Jak se můžu zapojit?", "acceptedAnswer": {"@type": "Answer", "text": "Stavíme zkušební stanoviště a hledáme pilotní dílny. Na začátku je krátký rozhovor. První test s vašimi díly je zdarma."}}, {"@type": "Question", "name": "Jaké svorky a vodiče?", "acceptedAnswer": {"@type": "Answer", "text": "Začínáme se svorkami push-in a jedním průřezem s dutinkou. Další typy přidáme, až první poběží spolehlivě."}}, {"@type": "Question", "name": "Potřebuji Eplan nebo 3D data?", "acceptedAnswer": {"@type": "Answer", "text": "Pro první test ne. Stačí seznam spojů (vodič, svorka). Napište nám, jak vaše data vypadají dnes, i když je to PDF."}}, {"@type": "Question", "name": "Nahradí to moje elektrikáře?", "acceptedAnswer": {"@type": "Answer", "text": "Ne. Robot má převzít vodiče, které se opakují. Vše neobvyklé a závěrečná zkouška zůstává na odbornících."}}, {"@type": "Question", "name": "Čím se to liší od dostupných zapojovacích strojů?", "acceptedAnswer": {"@type": "Answer", "text": "Dostupná zařízení jsou stavěná pro větší objemy. My míříme na malé série: kompaktní buňka, jednoduchý seznam spojů, měsíční pronájem."}}, {"@type": "Question", "name": "Kdo stojí za Gleipnirem?", "acceptedAnswer": {"@type": "Answer", "text": "Ivan Voloshyn, zakladatel, Vídeň. Gleipnir začal natáčením elektrikářů při práci pro trénování robotů. Tyto záběry nabízíme dál."}}, {"@type": "Question", "name": "Kde sídlíte?", "acceptedAnswer": {"@type": "Answer", "text": "Vídeň, Rakousko. První dílny: Rakousko, Německo, Česko, Slovensko."}}]}</script>
 </head>
@@ -75,8 +76,20 @@
 <section id="how">
   <div class="wrap">
     <p class="kicker rv">Jak to má fungovat</p>
-    <h2 class="h2 rv">Svorkovnice na stole, <em>vodič po vodiči.</em></h2>
+    <h2 class="h2 rv">Deska na stole, <em>vodič po vodiči.</em></h2>
     <p class="lede rv">Takto má buňka pracovat, zde jako simulace: jeden vodič, oba konce, uložený do žlabu.</p>
+  </div>
+  <div class="film" id="film">
+    <div class="film-in">
+      <canvas role="img" aria-label="Simulace: rameno robota připojí jeden vodič na obou koncích a uloží ho do žlabu"></canvas>
+      <span class="film-tag">simulace</span>
+      <div class="wrap film-text">
+        <ol class="steps"><li><span class="n">01 / VLOŽIT</span><h3>Vložíte desku</h3><p>Osazená montážní deska nebo DIN lišta, připravené vodiče v zásobníku a seznam: který vodič odkud kam.</p></li><li><span class="n">02 / PŘIPOJIT</span><h3>Robot připojí</h3><p>Uchopí vodič, kamerou najde svorku a připojí první konec. Sílu měří pokaždé.</p></li><li><span class="n">03 / ULOŽIT</span><h3>Uloží vodič</h3><p>Vodič jde do žlabu a vede k druhé svorce. Tam robot připojí druhý konec.</p></li><li><span class="n">04 / ZKONTROLOVAT</span><h3>Každý vodič se kontroluje</h3><p>Krátká zkouška tahem na obou koncích. Neobvyklé vodiče a závěrečná zkouška zůstávají na vašem elektrikáři.</p></li></ol>
+        <div class="film-bar" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      </div>
+    </div>
+  </div>
+  <div class="wrap">
     <figure class="console rv">
       <div class="console-bar">
         <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
@@ -96,7 +109,6 @@
       <video class="simvid" controls muted loop playsinline preload="none" poster="/assets/media/sim_lapse_en.jpg" aria-label="Časosběrná simulace: rameno zapojí celou malou desku se 129 vodiči, řadu po řadě" data-inview data-src="/assets/media/sim_lapse_en.mp4"></video>
       <figcaption class="note">Časosběrná simulace celé malé desky se 129 vodiči. Pohyb ramene je zjednodušený a vypočítaný je jen poslední vodič. Délka videa neříká nic o skutečné době výroby.</figcaption>
     </figure>
-    <ol class="steps"><li class="rv"><span class="n">01 / VLOŽIT</span><h3>Vložíte desku</h3><p>Osazená montážní deska nebo DIN lišta, připravené vodiče v zásobníku a seznam: který vodič odkud kam.</p></li><li class="rv"><span class="n">02 / PŘIPOJIT</span><h3>Robot připojí</h3><p>Uchopí vodič, kamerou najde svorku a připojí první konec. Sílu měří pokaždé.</p></li><li class="rv"><span class="n">03 / ULOŽIT</span><h3>Uloží vodič</h3><p>Vodič jde do žlabu a vede k druhé svorce. Tam robot připojí druhý konec.</p></li><li class="rv"><span class="n">04 / ZKONTROLOVAT</span><h3>Každý vodič se kontroluje</h3><p>Krátká zkouška tahem na obou koncích. Neobvyklé vodiče a závěrečná zkouška zůstávají na vašem elektrikáři.</p></li></ol>
   </div>
 </section>
 

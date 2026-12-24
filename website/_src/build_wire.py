@@ -36,7 +36,7 @@ T["en"] = dict(
     facts=[("Every cabinet is different", "Small series and one-offs. Classic automation needs repetition, so the work stays manual."),
            ("Existing machines are built for large shops", "Wire processing machines and wiring robots exist. They are sized and priced for high volumes."),
            ("Data often arrives as a PDF", "Many solutions expect complete 3D data. We start with a simple connection list.")],
-    h_k="How it should work", h_h="A terminal strip on the table, <em>wire by wire.</em>",
+    h_k="How it should work", h_h="A panel on the table, <em>wire by wire.</em>",
     h_l="This is how the cell is meant to work, shown in a simulation: one wire, both ends, laid into the duct.",
     bar="cell_01 / one wire / both ends", pill="simulation", sim_label="Simulation: a robot arm connects one wire at both ends and lays it into the cable duct",
     sim_note="Simulation, not a recording of a real robot. The arm shown is a Franka. The movement of the wire is calculated and has not been checked against a real wire yet. The video shows the goal. The first cell starts with push-in terminals.",
@@ -96,7 +96,7 @@ T["de"] = dict(
     facts=[("Jeder Schrank ist anders", "Kleinserie und Losgröße 1. Klassische Automatisierung braucht Wiederholung, deshalb bleibt die Arbeit Handarbeit."),
            ("Vorhandene Maschinen sind für große Betriebe gebaut", "Drahtkonfektionierung und Verdrahtungsroboter gibt es. Ausgelegt und bepreist sind sie für hohe Stückzahlen."),
            ("Daten kommen oft als PDF", "Viele Lösungen setzen vollständige 3D-Daten voraus. Wir beginnen mit einer einfachen Verbindungsliste.")],
-    h_k="So soll es funktionieren", h_h="Eine Klemmleiste auf dem Tisch, <em>Draht für Draht.</em>",
+    h_k="So soll es funktionieren", h_h="Eine Platte auf dem Tisch, <em>Draht für Draht.</em>",
     h_l="So soll die Zelle arbeiten, hier als Simulation: ein Draht, beide Enden, verlegt im Kanal.",
     bar="zelle_01 / ein Draht / beide Enden", pill="Simulation", sim_label="Simulation: Ein Roboterarm schließt einen Draht an beiden Enden an und legt ihn in den Verdrahtungskanal",
     sim_note="Simulation, keine Aufnahme eines echten Roboters. Gezeigt ist ein Arm von Franka. Die Bewegung des Drahts ist berechnet und noch nicht mit einem echten Draht abgeglichen. Das Video zeigt das Ziel. Die erste Zelle beginnt mit Push-in-Klemmen.",
@@ -156,7 +156,7 @@ T["cs"] = dict(
     facts=[("Každý rozváděč je jiný", "Malé série a kusová výroba. Klasická automatizace potřebuje opakování, proto práce zůstává ruční."),
            ("Dostupné stroje jsou stavěné pro velké výrobce", "Stroje na přípravu vodičů i zapojovací roboty existují. Velikostí i cenou jsou určené pro velké objemy."),
            ("Data často přicházejí jako PDF", "Mnoho řešení vyžaduje kompletní 3D data. My začínáme s jednoduchým seznamem spojů.")],
-    h_k="Jak to má fungovat", h_h="Svorkovnice na stole, <em>vodič po vodiči.</em>",
+    h_k="Jak to má fungovat", h_h="Deska na stole, <em>vodič po vodiči.</em>",
     h_l="Takto má buňka pracovat, zde jako simulace: jeden vodič, oba konce, uložený do žlabu.",
     bar="bunka_01 / jeden vodič / oba konce", pill="simulace", sim_label="Simulace: rameno robota připojí jeden vodič na obou koncích a uloží ho do žlabu",
     sim_note="Simulace, ne záznam skutečného robota. Zobrazené rameno je Franka. Pohyb vodiče je vypočítaný a zatím není ověřený se skutečným vodičem. Video ukazuje cíl. První buňka začíná se svorkami push-in.",
@@ -216,7 +216,7 @@ T["sk"] = dict(
     facts=[("Každý rozvádzač je iný", "Malé série a kusová výroba. Klasická automatizácia potrebuje opakovanie, preto práca zostáva ručná."),
            ("Dostupné stroje sú stavané pre veľkých výrobcov", "Stroje na prípravu vodičov aj zapájacie roboty existujú. Veľkosťou aj cenou sú určené pre veľké objemy."),
            ("Dáta často prichádzajú ako PDF", "Mnohé riešenia vyžadujú kompletné 3D dáta. My začíname s jednoduchým zoznamom spojov.")],
-    h_k="Ako to má fungovať", h_h="Svorkovnica na stole, <em>vodič po vodiči.</em>",
+    h_k="Ako to má fungovať", h_h="Doska na stole, <em>vodič po vodiči.</em>",
     h_l="Takto má bunka pracovať, tu ako simulácia: jeden vodič, oba konce, uložený do žľabu.",
     bar="bunka_01 / jeden vodič / oba konce", pill="simulácia", sim_label="Simulácia: rameno robota pripojí jeden vodič na oboch koncoch a uloží ho do žľabu",
     sim_note="Simulácia, nie záznam skutočného robota. Zobrazené rameno je Franka. Pohyb vodiča je vypočítaný a zatiaľ nie je overený so skutočným vodičom. Video ukazuje cieľ. Prvá bunka začína so svorkami push-in.",
@@ -304,7 +304,9 @@ CSS = """/* Gleipnir wiring-robot pages: additions on top of data.css */
 .clips-sim .clip .corner::before{background:var(--hv)}
 
 /* header: text stays in the left half, the arm in the right half */
-@media(min-width:1000px){.hero-body{padding-top:150px;padding-bottom:7vh}.hero h1{font-size:clamp(2.6rem,4.9vw,5.2rem);line-height:.98}.hero .status{max-width:34rem}.hero-media video{object-position:100% 50%;transform:translateX(12%);-webkit-mask-image:linear-gradient(90deg,transparent,#000 30%);mask-image:linear-gradient(90deg,transparent,#000 30%)}}
+@media(min-width:1000px){.hero-body{padding-top:150px;padding-bottom:7vh}.hero h1{font-size:clamp(2.6rem,4.9vw,5.2rem);line-height:.98}.hero .status{max-width:34rem}.hero-media video{object-position:100% 50%}}
+@media(max-width:1020px){.nav{display:none}}
+.nav a{white-space:nowrap}
 .hero-stack{flex-direction:column;align-items:flex-start;gap:28px;margin-top:26px}
 /* about */
 .about4{list-style:none;padding:0;margin:56px 0 0;display:grid;grid-template-columns:repeat(2,1fr);gap:0 56px;border-top:1px solid var(--line)}
@@ -312,6 +314,24 @@ CSS = """/* Gleipnir wiring-robot pages: additions on top of data.css */
 .about4 h3{font-size:1.25rem;font-weight:700;letter-spacing:-.01em}
 .about4 p{color:var(--fg-2);margin-top:10px;max-width:34rem}
 @media(max-width:760px){.about4{grid-template-columns:1fr}}
+
+/* film that follows the scroll position (film.js adds .film-on) */
+.film canvas,.film-tag,.film-bar{display:none}
+.film-on{height:520vh;margin-top:56px}
+.film-on .film-in{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#050607}
+.film-on canvas{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.film-on .film-in::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(8,9,11,.95),rgba(8,9,11,.80) 26%,rgba(8,9,11,.30) 46%,transparent 62%),linear-gradient(180deg,var(--bg),transparent 16%,transparent 84%,var(--bg))}
+.film-on .film-tag{display:block;position:absolute;z-index:2;right:28px;top:96px;font-family:var(--mono);font-size:.78rem;color:var(--fg);background:rgba(8,9,11,.6);border:1px solid var(--line-2);border-radius:999px;padding:6px 12px}
+.film-on .film-text{position:absolute;z-index:2;left:0;right:0;bottom:11vh}
+.film-on .steps{position:relative;display:block;border:0;margin:0;min-height:15rem;max-width:27rem}
+.film-on .steps li,.film-on .steps li+li{position:absolute;left:0;right:0;bottom:0;padding:0;border:0;opacity:0;transform:translateY(22px);transition:opacity .12s,transform 0s .12s}
+.film-on .steps li.on{opacity:1;transform:none;transition:opacity .35s .12s,transform .5s .12s cubic-bezier(.2,.7,.2,1)}
+.film-on .steps h3{font-size:clamp(1.9rem,3.6vw,3.1rem);font-weight:800;letter-spacing:-.035em;line-height:1.02;margin-top:14px}
+.film-on .steps p{font-size:1.08rem;color:var(--fg)}
+.film-on .film-bar{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;max-width:27rem;margin-top:30px}
+.film-bar i{height:3px;border-radius:2px;transform-origin:0 50%;transform:scaleX(0);background:var(--hv)}
+@media(max-width:760px){.film-on{height:420vh}.film-on canvas{bottom:auto;top:76px;height:auto;aspect-ratio:4/3}.film-on .film-in::after{background:linear-gradient(180deg,transparent 42%,var(--bg) calc(76px + 75vw))}.film-on .film-text{bottom:7vh}.film-on .film-tag{top:90px;right:14px}}
+.film-on+.wrap{padding-top:40px}
 
 /* own footage */
 .clips-wide{margin-top:56px;gap:14px}
@@ -341,7 +361,7 @@ def page(lang, canonical_path):
     mq = "".join("<span>%s</span>" % e(m) for m in t["marquee"]) * 2
     stats = "".join("<div><b>%s%s</b><span>%s</span></div>" % (e(a), ("<small>%s</small>" % e(u)) if u else "", e(d)) for a, u, d in t["stats"])
     facts = "".join('<li class="rv"><span class="n">0%d</span><h3>%s</h3><p>%s</p></li>' % (i + 1, e(h), e(p)) for i, (h, p) in enumerate(t["facts"]))
-    steps = "".join('<li class="rv"><span class="n">%s</span><h3>%s</h3><p>%s</p></li>' % (e(n), e(h), e(p)) for n, h, p in t["steps"])
+    steps = "".join('<li><span class="n">%s</span><h3>%s</h3><p>%s</p></li>' % (e(n), e(h), e(p)) for n, h, p in t["steps"])
     plans = "".join('<div class="plan%s rv"><span class="t">%s</span><b>%s</b><p>%s</p></div>' % (" feat" if i == 1 else "", e(a), e(b), e(c)) for i, (a, b, c) in enumerate(t["plans"]))
     clips = "".join('<figure class="clip" data-src="/assets/media/clip_%d.mp4"><video muted loop playsinline preload="none"></video><span class="corner">0%d</span><span class="ph">…</span><figcaption class="cap"><b>0%d</b> %s</figcaption></figure>' % (n, i + 1, i + 1, e(c)) for i, (n, c) in enumerate(zip([1, 3, 5], t["caps"])))
     vl = "de" if lang == "de" else "en"    # the captions inside the videos exist in German and English
@@ -372,6 +392,7 @@ def page(lang, canonical_path):
 <link rel="stylesheet" href="/assets/data.css">
 <link rel="stylesheet" href="/assets/wire.css">
 <script src="/assets/data.js"></script>
+<script src="/assets/film.js" defer></script>
 <script type="application/ld+json">{json.dumps(org, ensure_ascii=False)}</script>
 <script type="application/ld+json">{json.dumps(faqld, ensure_ascii=False)}</script>
 </head>
@@ -432,6 +453,18 @@ def page(lang, canonical_path):
     <p class="kicker rv">{e(t['h_k'])}</p>
     <h2 class="h2 rv">{t['h_h']}</h2>
     <p class="lede rv">{e(t['h_l'])}</p>
+  </div>
+  <div class="film" id="film">
+    <div class="film-in">
+      <canvas role="img" aria-label="{e(t['sim_label'])}"></canvas>
+      <span class="film-tag">{e(t['pill'])}</span>
+      <div class="wrap film-text">
+        <ol class="steps">{steps}</ol>
+        <div class="film-bar" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      </div>
+    </div>
+  </div>
+  <div class="wrap">
     <figure class="console rv">
       <div class="console-bar">
         <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
@@ -451,7 +484,6 @@ def page(lang, canonical_path):
       <video class="simvid" controls muted loop playsinline preload="none" poster="/assets/media/sim_lapse_{vl}.jpg" aria-label="{e(t['lapse_label'])}" data-inview data-src="/assets/media/sim_lapse_{vl}.mp4"></video>
       <figcaption class="note">{e(t['lapse_note'])}</figcaption>
     </figure>
-    <ol class="steps">{steps}</ol>
   </div>
 </section>
 
