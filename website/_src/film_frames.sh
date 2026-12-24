@@ -1,5 +1,5 @@
 # frames.sh <clean main video> : pictures for the scroll film, 36 per step (desktop 1280 px, phone 72 pictures 720 px)
-O=/home/user/agent-mandate/website/public/assets/film; mkdir -p $O/d $O/m /tmp/site/fr
+export O=$(cd "$(dirname "$0")/../public/assets" && pwd)/film; mkdir -p $O/d $O/m /tmp/site/fr
 python3 - "$1" <<'P'
 import subprocess,sys
 S=[(0,4.6),(4.6,10.6),(10.6,24.2),(24.2,32.2)]; fps=24; idx=[round((a+(b-a)*i/36)*fps) for a,b in S for i in range(36)]
@@ -10,7 +10,7 @@ P
 ls /tmp/site/fr/*.jpg | wc -l
 python3 - <<'P'
 from PIL import Image; from concurrent.futures import ThreadPoolExecutor as T
-O='/home/user/agent-mandate/website/public/assets/film/'
+import os; O=os.environ["O"]+"/"
 def f(i):
     im=Image.open('/tmp/site/fr/%03d.jpg'%(i+1)).convert('RGB'); im.resize((1280,720),Image.LANCZOS).save(O+'d/%03d.webp'%i,quality=58,method=4)
     if i%2==0:
