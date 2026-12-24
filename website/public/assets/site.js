@@ -47,6 +47,37 @@
   menu.addEventListener("click", function (ev) { if (ev.target.closest("a")) menu.open = false; });
   addEventListener("keydown", function (ev) { if (ev.key === "Escape" && menu.open) { menu.open = false; menu.firstElementChild.focus(); } });
 
+  /* ---------- the whole wire: plays when it is in view, steps jump to their moment ---------- */
+  (function () {
+    var v = $("[data-film]"), btn = $(".film-btn"), steps = all(".steps li"), AT = [0, 4.6, 10.6, 24.2, 32.2], held = calm, raf = 0;
+    function show() {
+      var t = v.currentTime;
+      if (t >= AT[4] - 0.05 && !v.paused) { v.currentTime = t = 0; }
+      steps.forEach(function (li, i) {
+        li.classList.toggle("on", t >= AT[i] && (t < AT[i + 1] || i === 3));
+        li.firstChild.firstChild.style.setProperty("--p", Math.max(0, Math.min(1, (t - AT[i]) / (AT[i + 1] - AT[i]))));
+      });
+    }
+    function tick() { show(); raf = v.paused ? 0 : requestAnimationFrame(tick); }
+    function play() { if (!v.src) v.src = v.dataset.film; var p = v.play(); if (p) p.catch(function () {}); }
+    v.addEventListener("play", function () { btn.textContent = btn.dataset.stop; if (!raf) tick(); });
+    v.addEventListener("pause", function () { btn.textContent = btn.dataset.play; });
+    v.addEventListener("ended", function () { v.currentTime = 0; if (!held) play(); });
+    v.addEventListener("seeked", show);
+    btn.addEventListener("click", function () { held = !v.paused; if (held) v.pause(); else play(); });
+    steps.forEach(function (li, i) {
+      li.lastChild.dataset.h = li.firstChild.textContent;
+      li.firstChild.addEventListener("click", function () {
+        held = false;
+        if (!v.src) v.src = v.dataset.film;
+        if (v.readyState) v.currentTime = AT[i]; else v.addEventListener("loadedmetadata", function () { v.currentTime = AT[i]; }, { once: true });
+        play();
+      });
+    });
+    near(v, function (on) { if (on) { if (!v.src && !calm) { v.preload = "auto"; v.src = v.dataset.film; } } }, "600px 0px");
+    new IntersectionObserver(function (es) { es.forEach(function (x) { if (x.intersectionRatio >= 0.45) { if (!held) play(); } else v.pause(); }); }, { threshold: [0, 0.45] }).observe(v);
+  })();
+
   /* ---------- 500 wires ---------- */
   var curtain = (function () {
     var cv = $(".curtain canvas"), N = 500, HOURS = 54, wires, view, back, shown = -1, target = 0, now = 0, raf = 0;

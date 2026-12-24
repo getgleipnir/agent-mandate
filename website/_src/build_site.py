@@ -4,7 +4,7 @@
 Run from website/:  python3 _src/build_wire.py && python3 _src/build_site.py
 Shared copy comes from build_wire.T, new copy from X below. Only languages that
 have an entry in X get the new page, the others keep the page from build_wire.py.
-Styles: public/assets/site.css. Scripts: public/assets/site.js, film.js.
+Styles: public/assets/site.css. Script: public/assets/site.js.
 """
 import json
 from urllib.parse import quote
@@ -26,6 +26,7 @@ X["de"] = dict(
     how_h="Draht für Draht, von der Ablage bis zur Prüfung",
     lapse_h="Und dann der nächste.",
     lapse_p="Eine kleine Platte mit 129 Drähten, Reihe für Reihe.",
+    film_play="Abspielen", film_stop="Anhalten",
     close_h="Drei Stellen, an denen es schwierig wird",
     close=[("pushin", "Push-in-Klemme", "Die Hülse muss die Öffnung treffen. Damit fängt die erste Zelle an."),
            ("screw", "Schraubklemme am Schütz", "Zwei Bewegungen zugleich: den Draht halten und die Schraube anziehen."),
@@ -36,9 +37,6 @@ X["de"] = dict(
     list_note="Vereinfachtes Beispiel, keine Kundendaten. Die Länge ist aus dem gezeichneten Weg gerechnet.",
     list_label="Montageplatte von oben mit Netzteil, Steuerung, Relais und Klemmleiste",
     play="Weiterlegen", pause="Anhalten", reset="Platte leeren", laid="gelegt",
-    foot_h="Zuerst haben wir Elektrikern zugesehen",
-    foot_p="Bevor wir einen Roboter bauen, haben wir Elektriker bei der Arbeit gefilmt, aus ihrer eigenen Sicht. So wissen wir, was die Hände dabei wirklich tun.",
-    foot_n=[("12 Stunden", "eigenes Videomaterial"), ("10.479", "beschriftete Arbeitsschritte")],
     start_h="Wir suchen Betriebe für die ersten Tests",
     start_p="Der erste Test mit Ihren Klemmleisten ist kostenlos. Wir wollen lernen, ob es mit Ihren Teilen funktioniert.",
     start=[("Zuerst ein Gespräch", "20 Minuten darüber, wie bei Ihnen verdrahtet wird: Mengen, Daten, was Sie schon probiert haben."),
@@ -67,6 +65,7 @@ X["en"] = dict(
     how_h="Wire by wire, from the tray to the pull test",
     lapse_h="And then the next one.",
     lapse_p="A small panel with 129 wires, row by row.",
+    film_play="Play", film_stop="Pause",
     close_h="Three places where it gets difficult",
     close=[("pushin", "Push-in terminal", "The ferrule has to meet the opening. This is where the first cell starts."),
            ("screw", "Screw terminal on a contactor", "Two movements at once: hold the wire and tighten the screw."),
@@ -77,9 +76,6 @@ X["en"] = dict(
     list_note="Simplified example, no customer data. The length is calculated from the route drawn here.",
     list_label="Mounting plate from above with power supply, controller, relays and terminal strip",
     play="Keep laying", pause="Pause", reset="Clear the plate", laid="laid",
-    foot_h="First we watched electricians",
-    foot_p="Before building a robot, we filmed electricians at work, from their own eyes. That is how we know what the hands really do.",
-    foot_n=[("12 hours", "of our own footage"), ("10,479", "labelled work steps")],
     start_h="We are looking for shops for the first tests",
     start_p="The first test with your terminal strips is free. We want to learn whether it works with your parts.",
     start=[("First a conversation", "20 minutes about how wiring works in your shop: volumes, data, what you have already tried."),
@@ -124,14 +120,13 @@ def page(lang, canonical_path):
     alts += '<link rel="alternate" hreflang="x-default" href="%s/">' % BASE
     langs = "".join('<a href="%s" lang="%s" hreflang="%s"%s>%s</a>' % (PATHS[l], l, l, ' aria-current="page"' if l == lang else "", LABEL[l]) for l in ["de", "en", "cs", "sk"])
     nav = "".join('<a href="#%s">%s</a>' % (i, e(n)) for i, n in x["nav"])
+    film = "sim_wire"  # the whole wire, without captions
     vl = "de" if lang == "de" else "en"
     facts = "".join("<li><h3>%s</h3><p>%s</p></li>" % (e(h), e(p)) for h, p in t["facts"])
-    steps = "".join("<li><h3>%s</h3><p>%s</p></li>" % (e(h), e(p)) for _, h, p in t["steps"])
+    steps = "".join('<li%s><button type="button"><i></i>%s</button><p>%s</p></li>' % (' class="on"' if i == 0 else "", e(h), e(p)) for i, (_, h, p) in enumerate(t["steps"]))
     close = "".join(
         '<figure class="shot shot-%s"><video muted loop playsinline preload="none" poster="/assets/media/sim_%s.jpg" data-src="/assets/media/sim_%s.mp4" aria-label="%s: %s"></video>'
         "<figcaption><b>%s</b> %s</figcaption></figure>" % (n, n, n, e(t["pill"]), e(h), e(h), e(p)) for n, h, p in x["close"])
-    clips = "".join('<figure><video muted loop playsinline preload="none" poster="/assets/media/clip_%d.jpg" data-src="/assets/media/clip_%d.mp4" aria-label="%s"></video><figcaption>%s</figcaption></figure>' % (n, n, e(c), e(c)) for n, c in zip([1, 3, 5], t["caps"]))
-    nums = "".join("<div><dt>%s</dt><dd>%s</dd></div>" % (e(d), e(n)) for n, d in x["foot_n"])
     start = "".join("<li><h3>%s</h3><p>%s</p></li>" % (e(h), e(p)) for h, p in x["start"])
     road = "".join('<li%s>%s<div><span class="when">%s</span><h3>%s</h3><p>%s</p></div></li>' % (' class="now"' if i == 0 else "", BLOCK, e(w), e(h), e(p)) for i, (w, h, p, _) in enumerate(t["rungs"]))
     about = "".join("<div><h3>%s</h3><p>%s</p></div>" % (e(h), e(p)) for h, p in t["about"][1:] + [(x["name_h"], x["name_p"])])
@@ -162,7 +157,6 @@ def page(lang, canonical_path):
 <link rel="preload" href="/assets/fonts/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
 <script src="/assets/site.js" defer></script>
-<script src="/assets/film.js" defer></script>
 <script type="application/ld+json">{json.dumps(org, ensure_ascii=False)}</script>
 <script type="application/ld+json">{json.dumps(faqld, ensure_ascii=False)}</script>
 </head>
@@ -203,12 +197,11 @@ def page(lang, canonical_path):
 
 <section class="how" id="how">
   <div class="wrap"><h2>{e(x['how_h'])}</h2></div>
-  <div class="film" id="film"><div class="film-in">
-    <canvas role="img" aria-label="{e(t['sim_label'])}"></canvas>
-    <video class="film-plain" controls muted playsinline preload="none" poster="/assets/media/sim_main_{vl}.jpg" aria-label="{e(t['sim_label'])}" src="/assets/media/sim_main_{vl}.mp4"></video>
-    <div class="wrap film-text"><ol class="steps">{steps}</ol><div class="film-bar" aria-hidden="true"><i></i><i></i><i></i><i></i></div></div>
-    <span class="film-tag">{e(t['pill'])}</span>
-  </div></div>
+  <div class="film" id="film">
+    <div class="film-pic"><video muted playsinline preload="none" poster="/assets/media/{film}.jpg" aria-label="{e(t['sim_label'])}" data-film="/assets/media/{film}.mp4"></video>
+      <span class="film-tag">{e(t['pill'])}</span><button type="button" class="film-btn" data-play="{e(x['film_play'])}" data-stop="{e(x['film_stop'])}">{e(x['film_play'])}</button></div>
+    <ol class="wrap steps">{steps}</ol>
+  </div>
   <div class="wrap lapse">
     <div><h2>{e(x['lapse_h'])}</h2><p class="lede">{e(x['lapse_p'])}</p></div>
     <figure><video muted loop playsinline preload="none" poster="/assets/media/sim_lapse_{vl}.jpg" aria-label="{e(t['lapse_label'])}" data-src="/assets/media/sim_lapse_{vl}.mp4"></video></figure>
@@ -238,9 +231,6 @@ def page(lang, canonical_path):
   <div class="rail"><ol class="wrap">{road}</ol></div>
 </section>
 {duct('right')}
-<section class="foot-age" id="footage">
-  <div class="wrap fgrid"><div><h2>{e(x['foot_h'])}</h2><p class="lede">{e(x['foot_p'])}</p><dl>{nums}</dl><a class="link" href="/data/">{e(t['f_link'])}</a></div><div class="clips">{clips}</div></div>
-</section>
 <section class="about" id="about">
   <div class="wrap"><h2>{e(x['about_h'])}</h2><p class="lede">{e(x['about_p'])}</p><div class="about-grid">{about}</div></div>
 </section>
