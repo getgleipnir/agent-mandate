@@ -158,4 +158,8 @@ details:not(.menu) p{padding:0 0 22px;color:var(--ink-2)}
 .strip{height:300px;margin-top:clamp(56px,7vw,100px)}
 .foot{position:relative;z-index:3;background:var(--night);color:var(--paper-2);padding-block:34px;font-size:1rem}
 .foot .wrap,.foot nav{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}.foot a{padding:8px 0}
+/* imprint, privacy, 404 */
+.plain .top{position:static;background:var(--night)}.plain .top .langs{margin-left:auto}
+.prose{padding-block:clamp(56px,8vw,110px)}.prose h1{font-size:clamp(2.4rem,5vw,4rem);margin-bottom:.5em}.prose h2{font-size:1.5rem;line-height:1.2;margin:1.8em 0 .4em}.muted{color:var(--ink-2)}
+.toast{position:fixed;inset:auto 0 28px;margin:auto;width:fit-content;z-index:40;padding:14px 20px;border-radius:4px;background:var(--night);color:var(--paper);font-weight:600;box-shadow:0 6px 24px rgba(16,19,20,.35);max-width:calc(100vw - 32px);overflow-wrap:anywhere}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}

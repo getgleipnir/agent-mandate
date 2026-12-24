@@ -11,6 +11,12 @@ from urllib.parse import quote
 
 from build_wire import BASE, LABEL, LANGS, MAIL, PATHS, PUB, T, e
 
+LINKEDIN = "https://www.linkedin.com/company/getgleipnir"
+STUDY = "https://www.rittal.com/imf/none/24_3105"  # ISW study, 54 h on p. 22, 49 % on p. 27
+LOCALE = {"en": "en_GB", "de": "de_AT", "cs": "cs_CZ", "sk": "sk_SK"}
+UPDATED = "2026-12-24"  # change it when the copy changes
+SHARE = "2026-12"  # version of the link preview pictures, see _src/share/share.cjs
+
 X = {}
 
 X["de"] = dict(
@@ -173,7 +179,14 @@ X["sk"] = dict(
 # said once, in the roadmap and in the FAQ. The word "simulation" stays on every simulated picture.
 NEW = {}
 NEW["en"] = dict(
-    desc="Gleipnir builds a robot cell that wires control cabinets: it connects both ends of a wire, lays it into the duct and checks every connection. Made for small series. Pilot shops wanted for 2027.",
+    title="Gleipnir: robot cell for control cabinet wiring",
+    desc="Robot cell that wires control cabinets: connects both ends of a wire, lays it into the duct, checks every connection. For small series. Pilot shops for 2027.",
+    source="Source: ISW, University of Stuttgart, study “Schaltschrankbau 4.0”, 2017 (PDF, in German).",
+    gap=" Your skilled people are missing that time elsewhere.",
+    c_p="Two lines are enough: how many cabinets you build a month and which terminals you use. We reply within a day.",
+    body="Hello Ivan,\n\ncabinets per month: \nterminals we use: \nour wiring data (Eplan, Excel, PDF): \n\n",
+    copied="Address copied",
+    videos=("One wire, both ends", "Time-lapse: a small panel with 129 wires"),
     lead="It connects both ends of a wire, lays it into the duct and checks every connection. Made for small series.",
     status="Pilot places for 2027: we are looking for shops in Austria, Germany, the Czech Republic and Slovakia.",
     how="How it works",
@@ -189,7 +202,14 @@ NEW["en"] = dict(
     who="Ivan Voloshyn, founder. The company is Gleipnir e.U., registered in Vienna under FN 694892a.",
 )
 NEW["de"] = dict(
-    desc="Gleipnir baut eine Roboterzelle, die Schaltschränke verdrahtet: Sie schließt beide Enden eines Drahts an, legt ihn in den Kanal und prüft jeden Anschluss. Für Kleinserien. Pilotbetriebe für 2027 gesucht.",
+    title="Gleipnir: Roboterzelle für Schaltschrankverdrahtung",
+    desc="Roboterzelle, die Schaltschränke verdrahtet: beide Drahtenden anschließen, in den Kanal legen, jeden Anschluss prüfen. Für Kleinserien. Pilotbetriebe 2027.",
+    source="Quelle: ISW, Universität Stuttgart, Studie „Schaltschrankbau 4.0“, 2017 (PDF).",
+    gap=" Diese Zeit fehlt Ihren Fachkräften an anderer Stelle.",
+    c_p="Zwei Zeilen genügen: wie viele Schränke Sie im Monat bauen und welche Klemmen Sie verwenden. Wir antworten innerhalb eines Tages.",
+    body="Hallo Herr Voloshyn,\n\nSchränke pro Monat: \nKlemmen, die wir verwenden: \nUnsere Verdrahtungsdaten (Eplan, Excel, PDF): \n\n",
+    copied="Adresse kopiert",
+    videos=("Ein Draht, beide Enden", "Zeitraffer: eine kleine Platte mit 129 Drähten"),
     lead="Sie schließt beide Enden eines Drahts an, legt ihn in den Kanal und prüft jeden Anschluss. Gebaut für Kleinserien.",
     status="Pilotplätze für 2027: Wir suchen Betriebe in Österreich, Deutschland, Tschechien und der Slowakei.",
     how="So funktioniert es",
@@ -205,7 +225,14 @@ NEW["de"] = dict(
     who="Ivan Voloshyn, Gründer. Das Unternehmen ist die Gleipnir e.U., eingetragen in Wien unter FN 694892a.",
 )
 NEW["cs"] = dict(
-    desc="Gleipnir staví robotickou buňku, která zapojuje rozváděče: připojí oba konce vodiče, uloží ho do žlabu a zkontroluje každý spoj. Pro malé série. Hledáme pilotní dílny pro rok 2027.",
+    title="Gleipnir: robotická buňka na zapojování rozváděčů",
+    desc="Robotická buňka, která zapojuje rozváděče: připojí oba konce vodiče, uloží ho do žlabu a zkontroluje každý spoj. Pro malé série. Pilotní dílny 2027.",
+    source="Zdroj: ISW, Univerzita Stuttgart, studie „Schaltschrankbau 4.0“, 2017 (PDF, německy).",
+    gap=" Ten čas vašim odborníkům chybí jinde.",
+    c_p="Stačí dva řádky: kolik rozváděčů měsíčně vyrobíte a jaké svorky používáte. Odpovíme do jednoho dne.",
+    body="Dobrý den,\n\nrozváděčů za měsíc: \nsvorky, které používáme: \nnaše data pro zapojení (Eplan, Excel, PDF): \n\n",
+    copied="Adresa zkopírována",
+    videos=("Jeden vodič, oba konce", "Časosběr: malá deska se 129 vodiči"),
     lead="Připojí oba konce vodiče, uloží ho do žlabu a zkontroluje každý spoj. Je určená pro malé série.",
     status="Pilotní místa na rok 2027: hledáme dílny v Rakousku, Německu, Česku a na Slovensku.",
     how="Jak to funguje",
@@ -221,7 +248,14 @@ NEW["cs"] = dict(
     who="Ivan Voloshyn, zakladatel. Firma je Gleipnir e.U., zapsaná ve Vídni pod číslem FN 694892a.",
 )
 NEW["sk"] = dict(
-    desc="Gleipnir stavia robotickú bunku, ktorá zapája rozvádzače: pripojí oba konce vodiča, uloží ho do žľabu a skontroluje každý spoj. Pre malé série. Hľadáme pilotné dielne na rok 2027.",
+    title="Gleipnir: robotická bunka na zapájanie rozvádzačov",
+    desc="Robotická bunka, ktorá zapája rozvádzače: pripojí oba konce vodiča, uloží ho do žľabu a skontroluje každý spoj. Pre malé série. Pilotné dielne 2027.",
+    source="Zdroj: ISW, Univerzita Stuttgart, štúdia „Schaltschrankbau 4.0“, 2017 (PDF, po nemecky).",
+    gap=" Ten čas vašim odborníkom chýba inde.",
+    c_p="Stačia dva riadky: koľko rozvádzačov mesačne vyrobíte a aké svorky používate. Odpovieme do jedného dňa.",
+    body="Dobrý deň,\n\nrozvádzačov za mesiac: \nsvorky, ktoré používame: \nnaše dáta na zapojenie (Eplan, Excel, PDF): \n\n",
+    copied="Adresa skopírovaná",
+    videos=("Jeden vodič, oba konce", "Časozber: malá doska so 129 vodičmi"),
     lead="Pripojí oba konce vodiča, uloží ho do žľabu a skontroluje každý spoj. Je určená pre malé série.",
     status="Pilotné miesta na rok 2027: hľadáme dielne v Rakúsku, Nemecku, Česku a na Slovensku.",
     how="Ako to funguje",
@@ -238,8 +272,9 @@ NEW["sk"] = dict(
 )
 for _l, _n in NEW.items():
     _t = T[_l]
+    _t.update(og_title=_t["title"], title=_n["title"], source=_n["source"], c_p=_n["c_p"], body=_n["body"], copied=_n["copied"], videos=_n["videos"])
     _t.update(desc=_n["desc"], status=_n["status"], cta2=_n["how"], sim_note=_n["sim_note"], lapse_note=_n["lapse_note"])
-    X[_l].update(lead=_n["lead"], start_p=_n["start_p"])
+    X[_l].update(why_p=X[_l]["why_p"] + _n["gap"], lead=_n["lead"], start_p=_n["start_p"])
     _r, _a, _q = list(_t["rungs"]), list(_t["about"]), list(_t["faq"])
     _r[1] = (_r[1][0], _r[1][1], _n["test"], _r[1][3])
     _a[2] = (_a[2][0], _n["have"])
@@ -269,8 +304,9 @@ def duct(side):
 
 def page(lang, canonical_path):
     t, x = T[lang], X[lang]
-    mail = "mailto:%s?subject=%s" % (MAIL, quote(t["subject"]))
+    mail = "mailto:%s?subject=%s" % (MAIL, quote(t["subject"])) + "&body=" + quote(t["body"].replace("\n", "\r\n"))
     canon = BASE + canonical_path
+    share = "%s/assets/share/%s-%s.jpg" % (BASE, lang, SHARE)
     alts = "".join('<link rel="alternate" hreflang="%s" href="%s%s">' % (l, BASE, "/" if l == "en" else PATHS[l]) for l in LANGS)
     alts += '<link rel="alternate" hreflang="x-default" href="%s/">' % BASE
     langs = "".join('<a href="%s" lang="%s" hreflang="%s"%s>%s</a>' % (PATHS[l], l, l, ' aria-current="page"' if l == lang else "", LABEL[l]) for l in ["de", "en", "cs", "sk"])
@@ -289,13 +325,23 @@ def page(lang, canonical_path):
     cols = "".join("<th scope=\"col\">%s</th>" % e(c) for c in x["list_cols"])
     ui = {k: x[k] for k in ("play", "pause", "laid", "wire", "of", "hour")}
     ui["lang"] = lang
-    org = {"@context": "https://schema.org", "@type": "Organization", "name": "Gleipnir", "url": BASE + "/", "logo": BASE + "/assets/icons/icon-512.png", "email": MAIL,
-           "description": T["en"]["desc"], "legalName": "Gleipnir e.U.", "foundingDate": "2026", "founder": {"@type": "Person", "name": "Ivan Voloshyn"},
+    ui["copied"] = t["copied"]
+    org_id, site_id = BASE + "/#organization", BASE + "/#website"
+    org = {"@type": "Organization", "@id": org_id, "name": "Gleipnir", "legalName": "Gleipnir e.U.", "url": BASE + "/", "logo": BASE + "/assets/icons/icon-512.png",
+           "description": t["desc"], "foundingDate": "2026", "founder": {"@type": "Person", "@id": BASE + "/#founder", "name": "Ivan Voloshyn", "jobTitle": "Founder", "worksFor": {"@id": org_id}},
            "address": {"@type": "PostalAddress", "addressLocality": "Vienna", "addressCountry": "AT"}, "areaServed": ["AT", "DE", "CZ", "SK"],
+           "email": MAIL, "contactPoint": {"@type": "ContactPoint", "contactType": "sales", "email": MAIL, "availableLanguage": ["de", "en"]}, "sameAs": [LINKEDIN],
            "knowsAbout": ["control cabinet wiring", "Schaltschrankverdrahtung", "robotic wire insertion", "push-in terminals"],
            "disambiguatingDescription": "Gleipnir (getgleipnir.com) is a Vienna-based company that builds robot cells for control cabinet wiring."}
-    faqld = {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": lang,
+    site = {"@type": "WebSite", "@id": site_id, "url": BASE + "/", "name": "Gleipnir", "publisher": {"@id": org_id}, "inLanguage": LANGS}
+    web = {"@type": "WebPage", "@id": canon + "#webpage", "url": canon, "name": t["title"], "description": t["desc"], "inLanguage": lang, "isPartOf": {"@id": site_id}, "about": {"@id": org_id},
+           "datePublished": "2026-12-24", "dateModified": UPDATED, "primaryImageOfPage": share}
+    videos = [{"@type": "VideoObject", "name": n + " (" + t["pill"] + ")", "description": d, "thumbnailUrl": BASE + "/assets/media/" + f + ".jpg", "contentUrl": BASE + "/assets/media/" + f + ".mp4",
+               "uploadDate": "2026-12-24T11:27:00+01:00", "duration": s, "inLanguage": lang, "publisher": {"@id": org_id}}
+              for n, d, f, s in ((t["videos"][0], t["sim_label"], film, "PT32S"), (t["videos"][1], t["lapse_label"], "sim_lapse_" + vl, "PT19S"))]
+    faqld = {"@type": "FAQPage", "@id": canon + "#faq", "inLanguage": lang, "isPartOf": {"@id": canon + "#webpage"},
              "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in t["faq"]]}
+    ld = {"@context": "https://schema.org", "@graph": [org, site, web, *videos, faqld]}
     return f"""<!doctype html>
 <html lang="{lang}">
 <head>
@@ -307,16 +353,16 @@ def page(lang, canonical_path):
 <meta name="theme-color" content="#101314">
 <link rel="canonical" href="{canon}">
 {alts}
-<meta property="og:type" content="website"><meta property="og:site_name" content="Gleipnir"><meta property="og:url" content="{canon}"><meta property="og:title" content="{e(t['title'])}"><meta property="og:description" content="{e(t['desc'])}"><meta property="og:image" content="{BASE}/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Gleipnir"><meta property="og:url" content="{canon}"><meta property="og:title" content="{e(t['og_title'])}"><meta property="og:description" content="{e(t['desc'])}"><meta property="og:image" content="{share}"><meta property="og:image:alt" content="{e(x['h1'])}"><meta property="og:locale" content="{LOCALE[lang]}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest">
 <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM summary">
 <link rel="preload" href="/assets/fonts/barlow-semi-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/media/sim_hero.jpg" as="image" fetchpriority="high">
 <link rel="stylesheet" href="/assets/site.css">
 <script src="/assets/site.js" defer></script>
-<script type="application/ld+json">{json.dumps(org, ensure_ascii=False)}</script>
-<script type="application/ld+json">{json.dumps(faqld, ensure_ascii=False)}</script>
+<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 </head>
 <body data-ui="{e(json.dumps(ui, ensure_ascii=False))}">
 <a class="skip" href="#main">{e(t['skip'])}</a>
@@ -349,7 +395,7 @@ def page(lang, canonical_path):
     <p class="lede">{e(x['why_p'])}</p>
   </div>
   <div class="curtain" role="img" aria-label="{e(x['why_label'])}"><canvas></canvas></div>
-  <div class="wrap why-count"><p class="count"><span id="n-wire">{e(x['wire'])} 500 {e(x['of'])} 500</span><span id="n-hour">{e(x['hour'])} 54 {e(x['of'])} 54</span></p><p class="fine">{e(t['source'])}</p></div>
+  <div class="wrap why-count"><p class="count"><span id="n-wire">{e(x['wire'])} 500 {e(x['of'])} 500</span><span id="n-hour">{e(x['hour'])} 54 {e(x['of'])} 54</span></p><p class="fine"><a href="{STUDY}" rel="noopener">{e(t['source'])}</a></p></div>
   <div class="wrap"><ul class="facts">{facts}</ul></div>
 </section>
 
@@ -400,13 +446,50 @@ def page(lang, canonical_path):
 </section>
 </div>
 </main>
-<footer class="foot"><div class="wrap"><span>© 2026 {e(x['tz'])}</span><nav aria-label="Footer"><a href="/data/">{e(t['foot'][0])}</a><a href="/imprint">{e(t['foot'][1])}</a><a href="/privacy">{e(t['foot'][2])}</a></nav></div></footer>
+<footer class="foot"><div class="wrap"><span>© 2026 {e(x['tz'])}</span><nav aria-label="Footer"><a href="/data/">{e(t['foot'][0])}</a><a href="{LINKEDIN}" rel="noopener me">LinkedIn</a><a href="/imprint">{e(t['foot'][1])}</a><a href="/privacy">{e(t['foot'][2])}</a></nav></div></footer>
+</body>
+</html>
+"""
+
+
+def plain(name, body):
+    """Imprint, privacy and 404: legal text from _src/plain/, header and footer of the home page."""
+    title, desc, main_html = body.split("\n", 2)
+    robots, canon = ("noindex, follow", "") if name == "404" else ("index, follow", '<link rel="canonical" href="%s/%s">' % (BASE, name))
+    og = "" if name == "404" else (
+        '<meta property="og:type" content="website"><meta property="og:site_name" content="Gleipnir"><meta property="og:url" content="%s/%s"><meta property="og:title" content="%s"><meta property="og:description" content="%s">'
+        '<meta property="og:image" content="%s/assets/share/en-%s.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">'
+        % (BASE, name, e(title), e(desc), BASE, SHARE))
+    langs = "".join('<a href="%s" lang="%s">%s</a>' % (PATHS[l], l, LABEL[l]) for l in ["de", "en", "cs", "sk"])
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{e(title)}</title>
+<meta name="description" content="{e(desc)}">
+<meta name="robots" content="{robots}">
+<meta name="theme-color" content="#101314">
+{canon}
+{og}
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="plain">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Gleipnir home">{LOGO}Gleipnir</a><nav class="langs" aria-label="Language">{langs}</nav></div></header>
+<main id="main" class="wrap prose">
+{main_html.strip()}
+</main>
+<footer class="foot"><div class="wrap"><span>© 2026 Gleipnir e.U., Vienna</span><nav aria-label="Footer"><a href="/data/">Training data</a><a href="{LINKEDIN}" rel="noopener me">LinkedIn</a><a href="/imprint">Imprint</a><a href="/privacy">Privacy</a></nav></div></footer>
 </body>
 </html>
 """
 
 
 def main():
+    for f in sorted((PUB.parent / "_src/plain").glob("*.html")):
+        (PUB / f.name).write_text(plain(f.stem, f.read_text(encoding="utf-8")), encoding="utf-8")
     for l in X:
         (PUB / l / "index.html").write_text(page(l, "/" if l == "en" else PATHS[l]), encoding="utf-8")
     if "en" in X:
