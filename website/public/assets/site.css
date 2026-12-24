@@ -64,7 +64,7 @@ p{text-wrap:pretty;max-width:66ch}
 .simnote{position:absolute;right:var(--gut);bottom:22px;font-size:.95rem;color:var(--paper-2)}
 @media(max-width:1000px){
 .hero{display:block;min-height:0}.hero-media{position:relative;height:56svh;min-height:330px;z-index:0}
-.hero-media video{object-position:78% 50%}.hero-media::after{background:linear-gradient(180deg,rgba(16,19,20,.7),rgba(16,19,20,0) 26%,rgba(16,19,20,0) 60%,var(--night))}
+.hero-media video{object-position:100% 50%}.hero-media::after{background:linear-gradient(180deg,rgba(16,19,20,.7),rgba(16,19,20,0) 26%,rgba(16,19,20,0) 60%,var(--night))}
 .hero .wrap{padding-block:0 48px;margin-top:-46px;position:relative}.simnote{position:static;padding:0 var(--gut) 24px}}
 
 /* 500 wires */
