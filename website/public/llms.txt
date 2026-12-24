@@ -1,12 +1,15 @@
 # Gleipnir
 
-> Gleipnir (getgleipnir.com) is a Vienna-based startup building a table-top robot cell that inserts wires into terminal strips, for small-series control cabinet (panel) shops. Status, December 2026: test bench in progress; looking for pilot shops in Austria, Germany, the Czech Republic and Slovakia for the first tests in 2027. Gleipnir also offers first-person video of skilled work as training data for robots.
+> Gleipnir (getgleipnir.com) is a company in Vienna, Austria, that builds a robot cell for wiring control cabinets (electrical panels). The cell is designed to connect both ends of a wire, lay it into the wire duct and check every connection. It is made for panel shops with small series and one-offs. Tests with pilot shops in Austria, Germany, the Czech Republic and Slovakia are planned for 2027.
 
-## Wiring robot
+## Robot cell for control cabinet wiring
 - Problem: an average control cabinet has about 500 wires and 54 hours of wiring, 49% of the build time (ISW, University of Stuttgart, study "Schaltschrankbau 4.0", 2017).
-- First scope: push-in terminal blocks, one wire size with ferrules, a terminal strip lying flat on a table.
-- Intended workflow: the shop places a populated DIN rail, prepared wires and a connection list; the robot inserts wire by wire, measures force and does a pull test; the electrician does routing, remaining wires and the final test.
-- Planned model: a cell in the shop, billed per inserted wire. No price published.
+- How it works: the shop places a populated mounting plate or DIN rail, prepared wires and a connection list. The robot connects the first end, lays the wire into the duct, connects the second end and does a pull test. Unusual wires and the final test stay with the electrician.
+- Data needed for the first test: a connection list (which wire goes from where to where). No Eplan or 3D data.
+- First scope: push-in terminal blocks and one wire size with ferrules.
+- Stage: test bench in Vienna and a full simulation. The videos on the site are simulations.
+- Commercial model: the cell is rented by the month. The first test with a shop's own parts is free. No price published.
+- Company: Gleipnir e.U., Vienna, FN 694892a, founded in 2026 by Ivan Voloshyn.
 - Pages: English https://getgleipnir.com/ , German https://getgleipnir.com/de/ , Czech https://getgleipnir.com/cs/ , Slovak https://getgleipnir.com/sk/
 
 ## Training data (https://getgleipnir.com/data/)

@@ -169,6 +169,83 @@ X["sk"] = dict(
     mail="Napísať e-mail", tz="Gleipnir e.U., Viedeň",
 )
 
+# Copy that replaces the text from build_wire.T on the new page. The stage of the project is
+# said once, in the roadmap and in the FAQ. The word "simulation" stays on every simulated picture.
+NEW = {}
+NEW["en"] = dict(
+    desc="Gleipnir builds a robot cell that wires control cabinets: it connects both ends of a wire, lays it into the duct and checks every connection. Made for small series. Pilot shops wanted for 2027.",
+    lead="It connects both ends of a wire, lays it into the duct and checks every connection. Made for small series.",
+    status="Pilot places for 2027: we are looking for shops in Austria, Germany, the Czech Republic and Slovakia.",
+    how="How it works",
+    sim_note="Simulation. The arm shown is a Franka. The first cell starts with push-in terminals.",
+    lapse_note="Time-lapse simulation. The length of the video is not the build time.",
+    start_p="The first test with your terminal strips is free. You see how the robot copes with your own parts.",
+    test="Your terminal strips and your wires on our bench. You get every measurement.",
+    have="A simulation of the whole wire, from the first terminal to the second, and of a small panel with 129 wires. A test bench in Vienna with real push-in terminals.",
+    faq=[("What is Gleipnir?", "Gleipnir is a company in Vienna that builds a robot cell for wiring control cabinets. The cell is designed to connect both ends of each wire, lay the wire into the duct and check every connection with a pull test. It is made for panel shops with small series and one-offs."),
+         ("How long does it take to wire a control cabinet?", "About 54 hours for an average cabinet with 500 wires. That is 49% of the total build time, according to the study “Schaltschrankbau 4.0” by ISW, University of Stuttgart, 2017."),
+         ("When can I get a cell?", "Tests with pilot shops are planned for 2027. First we test your terminal strips on our bench, then a cell comes to your shop. It is rented by the month.")],
+    take="It starts with a 20-minute conversation. Then you send us a terminal strip and wires. The first test with your parts is free.",
+    who="Ivan Voloshyn, founder. The company is Gleipnir e.U., registered in Vienna under FN 694892a.",
+)
+NEW["de"] = dict(
+    desc="Gleipnir baut eine Roboterzelle, die Schaltschränke verdrahtet: Sie schließt beide Enden eines Drahts an, legt ihn in den Kanal und prüft jeden Anschluss. Für Kleinserien. Pilotbetriebe für 2027 gesucht.",
+    lead="Sie schließt beide Enden eines Drahts an, legt ihn in den Kanal und prüft jeden Anschluss. Gebaut für Kleinserien.",
+    status="Pilotplätze für 2027: Wir suchen Betriebe in Österreich, Deutschland, Tschechien und der Slowakei.",
+    how="So funktioniert es",
+    sim_note="Simulation. Gezeigt ist ein Arm von Franka. Die erste Zelle beginnt mit Push-in-Klemmen.",
+    lapse_note="Simulation im Zeitraffer. Die Länge des Videos ist nicht die Bauzeit.",
+    start_p="Der erste Test mit Ihren Klemmleisten ist kostenlos. Sie sehen, wie der Roboter mit Ihren eigenen Teilen zurechtkommt.",
+    test="Ihre Klemmleisten und Ihre Drähte auf unserem Prüfstand. Sie bekommen alle Messwerte.",
+    have="Eine Simulation des ganzen Drahts, von der ersten Klemme bis zur zweiten, und einer kleinen Platte mit 129 Drähten. Einen Prüfstand in Wien mit echten Push-in-Klemmen.",
+    faq=[("Was ist Gleipnir?", "Gleipnir ist ein Unternehmen aus Wien und baut eine Roboterzelle für die Verdrahtung von Schaltschränken. Die Zelle ist dafür ausgelegt, beide Enden jedes Drahts anzuschließen, den Draht in den Kanal zu legen und jeden Anschluss mit einer Auszugsprüfung zu prüfen. Sie ist für Schaltschrankbauer mit Kleinserien und Losgröße 1 gedacht."),
+         ("Wie lange dauert die Verdrahtung eines Schaltschranks?", "Rund 54 Stunden bei einem durchschnittlichen Schrank mit 500 Drähten. Das sind 49 % der gesamten Fertigungszeit, laut der Studie „Schaltschrankbau 4.0“ des ISW, Universität Stuttgart, 2017."),
+         ("Wann bekomme ich eine Zelle?", "Tests mit Pilotbetrieben sind für 2027 geplant. Zuerst testen wir Ihre Klemmleisten auf unserem Prüfstand, danach kommt eine Zelle in Ihren Betrieb. Sie wird monatlich gemietet.")],
+    take="Am Anfang steht ein Gespräch von 20 Minuten. Danach schicken Sie uns eine Klemmleiste und Drähte. Der erste Test mit Ihren Teilen ist kostenlos.",
+    who="Ivan Voloshyn, Gründer. Das Unternehmen ist die Gleipnir e.U., eingetragen in Wien unter FN 694892a.",
+)
+NEW["cs"] = dict(
+    desc="Gleipnir staví robotickou buňku, která zapojuje rozváděče: připojí oba konce vodiče, uloží ho do žlabu a zkontroluje každý spoj. Pro malé série. Hledáme pilotní dílny pro rok 2027.",
+    lead="Připojí oba konce vodiče, uloží ho do žlabu a zkontroluje každý spoj. Je určená pro malé série.",
+    status="Pilotní místa na rok 2027: hledáme dílny v Rakousku, Německu, Česku a na Slovensku.",
+    how="Jak to funguje",
+    sim_note="Simulace. Zobrazené rameno je Franka. První buňka začíná se svorkami push-in.",
+    lapse_note="Časosběrná simulace. Délka videa není doba výroby.",
+    start_p="První test s vašimi svorkovnicemi je zdarma. Uvidíte, jak si robot poradí s vašimi vlastními díly.",
+    test="Vaše svorkovnice a vaše vodiče na našem stanovišti. Dostanete všechny naměřené hodnoty.",
+    have="Simulaci celého vodiče, od první svorky ke druhé, a malé desky se 129 vodiči. Zkušební stanoviště ve Vídni se skutečnými svorkami push-in.",
+    faq=[("Co je Gleipnir?", "Gleipnir je firma z Vídně, která staví robotickou buňku na zapojování rozváděčů. Buňka je navržená tak, aby připojila oba konce každého vodiče, uložila vodič do žlabu a každý spoj zkontrolovala zkouškou tahem. Je určená výrobcům rozváděčů s malými sériemi a kusovou výrobou."),
+         ("Jak dlouho trvá zapojení rozváděče?", "Asi 54 hodin u průměrného rozváděče s 500 vodiči. To je 49 % celkového času výroby podle studie „Schaltschrankbau 4.0“, ISW, Univerzita Stuttgart, 2017."),
+         ("Kdy můžu buňku dostat?", "Testy s pilotními dílnami plánujeme na rok 2027. Nejdřív vyzkoušíme vaše svorkovnice na našem stanovišti, potom přijde buňka do vaší dílny. Pronajímá se měsíčně.")],
+    take="Začíná se rozhovorem na 20 minut. Potom nám pošlete svorkovnici a vodiče. První test s vašimi díly je zdarma.",
+    who="Ivan Voloshyn, zakladatel. Firma je Gleipnir e.U., zapsaná ve Vídni pod číslem FN 694892a.",
+)
+NEW["sk"] = dict(
+    desc="Gleipnir stavia robotickú bunku, ktorá zapája rozvádzače: pripojí oba konce vodiča, uloží ho do žľabu a skontroluje každý spoj. Pre malé série. Hľadáme pilotné dielne na rok 2027.",
+    lead="Pripojí oba konce vodiča, uloží ho do žľabu a skontroluje každý spoj. Je určená pre malé série.",
+    status="Pilotné miesta na rok 2027: hľadáme dielne v Rakúsku, Nemecku, Česku a na Slovensku.",
+    how="Ako to funguje",
+    sim_note="Simulácia. Zobrazené rameno je Franka. Prvá bunka začína so svorkami push-in.",
+    lapse_note="Časozberná simulácia. Dĺžka videa nie je čas výroby.",
+    start_p="Prvý test s vašimi svorkovnicami je zadarmo. Uvidíte, ako si robot poradí s vašimi vlastnými dielmi.",
+    test="Vaše svorkovnice a vaše vodiče na našom pracovisku. Dostanete všetky namerané hodnoty.",
+    have="Simuláciu celého vodiča, od prvej svorky k druhej, a malej dosky so 129 vodičmi. Skúšobné pracovisko vo Viedni so skutočnými svorkami push-in.",
+    faq=[("Čo je Gleipnir?", "Gleipnir je firma z Viedne, ktorá stavia robotickú bunku na zapájanie rozvádzačov. Bunka je navrhnutá tak, aby pripojila oba konce každého vodiča, uložila vodič do žľabu a každý spoj skontrolovala skúškou ťahom. Je určená výrobcom rozvádzačov s malými sériami a kusovou výrobou."),
+         ("Ako dlho trvá zapojenie rozvádzača?", "Asi 54 hodín pri priemernom rozvádzači s 500 vodičmi. To je 49 % celkového času výroby podľa štúdie „Schaltschrankbau 4.0“, ISW, Univerzita Stuttgart, 2017."),
+         ("Kedy môžem bunku dostať?", "Testy s pilotnými dielňami plánujeme na rok 2027. Najprv vyskúšame vaše svorkovnice na našom pracovisku, potom príde bunka do vašej dielne. Prenajíma sa mesačne.")],
+    take="Začína sa rozhovorom na 20 minút. Potom nám pošlete svorkovnicu a vodiče. Prvý test s vašimi dielmi je zadarmo.",
+    who="Ivan Voloshyn, zakladateľ. Firma je Gleipnir e.U., zapísaná vo Viedni pod číslom FN 694892a.",
+)
+for _l, _n in NEW.items():
+    _t = T[_l]
+    _t.update(desc=_n["desc"], status=_n["status"], cta2=_n["how"], sim_note=_n["sim_note"], lapse_note=_n["lapse_note"])
+    X[_l].update(lead=_n["lead"], start_p=_n["start_p"])
+    _r, _a, _q = list(_t["rungs"]), list(_t["about"]), list(_t["faq"])
+    _r[1] = (_r[1][0], _r[1][1], _n["test"], _r[1][3])
+    _a[2] = (_a[2][0], _n["have"])
+    _q[0], _q[5] = (_q[0][0], _n["take"]), (_q[5][0], _n["who"])
+    _t.update(rungs=_r, about=_a, faq=_n["faq"] + _q)
+
 LOGO = ('<svg viewBox="0 0 34 30" aria-hidden="true"><g fill="none" stroke="#F26A1B" stroke-linecap="round">'
         '<path d="M3 23 C 9 5, 16 30, 21 13 S 31 8, 31 8" stroke-width="3"/>'
         '<path d="M3 27 C 9 11, 16 34, 21 18 S 31 13, 31 13" stroke-opacity=".5" stroke-width="1.8"/></g></svg>')
@@ -213,7 +290,10 @@ def page(lang, canonical_path):
     ui = {k: x[k] for k in ("play", "pause", "laid", "wire", "of", "hour")}
     ui["lang"] = lang
     org = {"@context": "https://schema.org", "@type": "Organization", "name": "Gleipnir", "url": BASE + "/", "logo": BASE + "/assets/icons/icon-512.png", "email": MAIL,
-           "description": T["en"]["desc"], "disambiguatingDescription": "Gleipnir (getgleipnir.com) is a Vienna-based startup."}
+           "description": T["en"]["desc"], "legalName": "Gleipnir e.U.", "foundingDate": "2026", "founder": {"@type": "Person", "name": "Ivan Voloshyn"},
+           "address": {"@type": "PostalAddress", "addressLocality": "Vienna", "addressCountry": "AT"}, "areaServed": ["AT", "DE", "CZ", "SK"],
+           "knowsAbout": ["control cabinet wiring", "Schaltschrankverdrahtung", "robotic wire insertion", "push-in terminals"],
+           "disambiguatingDescription": "Gleipnir (getgleipnir.com) is a Vienna-based company that builds robot cells for control cabinet wiring."}
     faqld = {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": lang,
              "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in t["faq"]]}
     return f"""<!doctype html>
