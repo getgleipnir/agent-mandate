@@ -44,6 +44,16 @@
 .clips-sim .clip .corner{background:rgba(8,9,11,.72);border-radius:6px;padding:4px 7px;color:var(--fg)}
 .clips-sim .clip .corner::before{background:var(--hv)}
 
+/* header: text stays in the left half, the arm in the right half */
+@media(min-width:1000px){.hero-body{padding-top:150px;padding-bottom:7vh}.hero h1{font-size:clamp(2.6rem,4.9vw,5.2rem);line-height:.98}.hero .status{max-width:34rem}.hero-media video{object-position:100% 50%;transform:translateX(12%);-webkit-mask-image:linear-gradient(90deg,transparent,#000 30%);mask-image:linear-gradient(90deg,transparent,#000 30%)}}
+.hero-stack{flex-direction:column;align-items:flex-start;gap:28px;margin-top:26px}
+/* about */
+.about4{list-style:none;padding:0;margin:56px 0 0;display:grid;grid-template-columns:repeat(2,1fr);gap:0 56px;border-top:1px solid var(--line)}
+.about4 li{padding:30px 0;border-bottom:1px solid var(--line)}
+.about4 h3{font-size:1.25rem;font-weight:700;letter-spacing:-.01em}
+.about4 p{color:var(--fg-2);margin-top:10px;max-width:34rem}
+@media(max-width:760px){.about4{grid-template-columns:1fr}}
+
 /* own footage */
 .clips-wide{margin-top:56px;gap:14px}
 .clips-wide .clip{border-radius:14px}
